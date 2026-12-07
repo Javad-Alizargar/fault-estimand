@@ -1,0 +1,82 @@
+[
+  {
+    "design": "priority8",
+    "tool": "yowasp-yosys",
+    "tool_package": "0.71.0.0.post1285",
+    "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+    "utc": "2026-12-07T02:09:30.411749+00:00",
+    "elapsed_seconds": 1.0929874000139534,
+    "command": [
+      "yowasp-yosys",
+      "-Q",
+      "-T",
+      "-p",
+      "read_verilog \"rtl/vendor/verilog-axis/priority_encoder.v\" \"rtl/priority8.v\"; hierarchy -top priority8; proc; flatten; opt; techmap; opt; abc -g simple; clean; write_json \"generated/priority8.json\""
+    ],
+    "cells": 37,
+    "cell_types": [
+      "$_AND_",
+      "$_NOT_",
+      "$_OR_",
+      "$scopeinfo"
+    ],
+    "files": [
+      {
+        "path": "rtl/vendor/verilog-axis/priority_encoder.v",
+        "sha256": "df28220d95b47df349a72803a9751aad331eb8e1435416e8686d00572a974dd5",
+        "bytes": 3253
+      },
+      {
+        "path": "rtl/priority8.v",
+        "sha256": "c8a627416d7b8b360dc1b86b17d92213eaabddaed7d68179c69d3237321104ed",
+        "bytes": 600
+      },
+      {
+        "path": "generated/priority8.json",
+        "sha256": "9746978b15686109cb21e9884924d5aa9ae7aba289fc49ed63a4090a121d6ace",
+        "bytes": 20690
+      }
+    ]
+  },
+  {
+    "design": "aes_byte",
+    "tool": "yowasp-yosys",
+    "tool_package": "0.71.0.0.post1285",
+    "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+    "utc": "2026-12-07T02:09:40.790382+00:00",
+    "elapsed_seconds": 10.374366300064139,
+    "command": [
+      "yowasp-yosys",
+      "-Q",
+      "-T",
+      "-p",
+      "read_verilog \"rtl/vendor/aes/aes_sbox.v\" \"rtl/aes_byte.v\"; hierarchy -top aes_byte; proc; flatten; opt; techmap; opt; abc -g simple; clean; write_json \"generated/aes_byte.json\""
+    ],
+    "cells": 698,
+    "cell_types": [
+      "$_AND_",
+      "$_MUX_",
+      "$_NOT_",
+      "$_OR_",
+      "$_XOR_",
+      "$scopeinfo"
+    ],
+    "files": [
+      {
+        "path": "rtl/vendor/aes/aes_sbox.v",
+        "sha256": "0b7ef082cd5dd4700d570d0bb8cbe7f033338f90f8d94765762fc75251d08763",
+        "bytes": 4964
+      },
+      {
+        "path": "rtl/aes_byte.v",
+        "sha256": "18553c922e6cf7b0ac266e6b35a5653a5918d9784a6f2cf805d3d77773b4eb1c",
+        "bytes": 302
+      },
+      {
+        "path": "generated/aes_byte.json",
+        "sha256": "1741a04eb92d7990a5f74471d9d7f387e1ccaea7ef3c0c9e9eca1cfa7d82d369",
+        "bytes": 387469
+      }
+    ]
+  }
+]

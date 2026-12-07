@@ -1,0 +1,50 @@
+{
+  "status": "pass",
+  "completed_utc": "2026-12-07T02:19:16.332477+00:00",
+  "scope": "Same-information supported-count numerical comparator; not an end-to-end log adapter or human usability comparison",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "scipy_version": "1.16.3",
+  "numpy_version": "2.5.5",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "input_path": "benchmarks/cases.csv (path supplied by --cases)",
+  "input_sha256": "48470b05ad9ece04d67e954b31aa922a28b573783336956dffba56f06a1dd48e",
+  "production_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+  "comparator_sha256": "c473c3d0a304ee928e8ff385c2ad64cdfdd6b19f1ff615dc186044eb90eabc81",
+  "pilot_rows_compared": 4800,
+  "full_count_endpoint_checks": 516,
+  "threshold_decisions_compared": 38400,
+  "mismatches": [],
+  "equality_boundary": {
+    "N": 80,
+    "n": 1,
+    "x": 0,
+    "error": "1/40",
+    "exact": [
+      0,
+      78
+    ],
+    "scipy": [
+      0,
+      78
+    ],
+    "excluded_K79_tail": "1/80"
+  },
+  "evaluator": "AI-assisted developer-side numerical comparison; not an unfamiliar-human reproduction",
+  "assistance": "Developed after a mathematical review clarified the common confidence budget. It uses existing inference and does not establish new mathematics.",
+  "timing_seconds": {
+    "configured_scipy": 1.96301940002013,
+    "production_integer_exact": 8.245234099915251
+  },
+  "input_information": "Identical N,n,known failures,unresolved,recovery n,recovery failures and row nominal_error; recovery uses alpha=.025 beta=.025; standalone same-labels95 uses .05",
+  "native_scipy": "hypergeom.cdf and hypergeom.sf; floating-point evaluation",
+  "added_custom_code": "Input validation; integer endpoint search; completion projection; two-stage composition; threshold rules",
+  "limitations": [
+    "Agreement is limited to tested conditions; SciPy floating-point tails are not exact rational arithmetic",
+    "Planned-completion, both .025 and standalone .05 same-labels completion, and randomized-recovery rows were compared; saved rows lack complete-sample failure counts",
+    "All x=0..128 complete intervals at errors .025 and .05 were additionally checked at both N as analytical parameter cases",
+    "Standalone same-labels .05 intervals and the common-base .025 intervals have different confidence-budget roles; their joint trajectory is not automatically .05",
+    "One timing pass per implementation with initially cold caches; not a replicated performance benchmark",
+    "Context, provenance, installation and log parsing are not assessed by this count-only comparator",
+    "The intentionally unsupported resolved-only policy is not attributed to SciPy or another package"
+  ]
+}

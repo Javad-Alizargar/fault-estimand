@@ -1,0 +1,31 @@
+read_verilog "generated/spotchecks.v"
+proc
+opt
+eval -set input_word 0 -show output_word priority8_spot_0
+eval -set input_word 4 -show output_word priority8_spot_0
+eval -set input_word 255 -show output_word priority8_spot_0
+eval -set input_word 0 -show output_word priority8_spot_2
+eval -set input_word 16 -show output_word priority8_spot_2
+eval -set input_word 255 -show output_word priority8_spot_2
+eval -set input_word 0 -show output_word priority8_spot_12
+eval -set input_word 64 -show output_word priority8_spot_12
+eval -set input_word 255 -show output_word priority8_spot_12
+eval -set input_word 0 -show output_word priority8_spot_35
+eval -set input_word 255 -show output_word priority8_spot_35
+eval -set input_word 0 -show output_word aes_byte_spot_0
+eval -set input_word 2 -show output_word aes_byte_spot_0
+eval -set input_word 255 -show output_word aes_byte_spot_0
+eval -set input_word 0 -show output_word aes_byte_spot_2
+eval -set input_word 27 -show output_word aes_byte_spot_2
+eval -set input_word 255 -show output_word aes_byte_spot_2
+eval -set input_word 0 -show output_word aes_byte_spot_4
+eval -set input_word 4 -show output_word aes_byte_spot_4
+eval -set input_word 255 -show output_word aes_byte_spot_4
+eval -set input_word 0 -show output_word aes_byte_spot_6
+eval -set input_word 24 -show output_word aes_byte_spot_6
+eval -set input_word 255 -show output_word aes_byte_spot_6
+eval -set input_word 0 -show output_word aes_byte_spot_27
+eval -set input_word 80 -show output_word aes_byte_spot_27
+eval -set input_word 255 -show output_word aes_byte_spot_27
+eval -set input_word 0 -show output_word aes_byte_spot_696
+eval -set input_word 255 -show output_word aes_byte_spot_696

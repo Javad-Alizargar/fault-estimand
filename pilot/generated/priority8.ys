@@ -1,0 +1,1 @@
+read_verilog "rtl/vendor/verilog-axis/priority_encoder.v" "rtl/priority8.v"; hierarchy -top priority8; proc; flatten; opt; techmap; opt; abc -g simple; clean; write_json "generated/priority8.json"

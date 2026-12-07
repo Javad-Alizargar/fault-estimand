@@ -1,0 +1,82 @@
+{
+  "repository": "https://github.com/ChairImpSec/PROLEAD",
+  "commit": "2c8c8486d84f58b121b7198fc267ce520d29d39a",
+  "license": "BSD-3-Clause",
+  "license_path": "LICENSE",
+  "license_sha256": "78fb5355a68d71297e6d623313bf4278b5f345541f58a91e79bde3fa5b0df267",
+  "cases": [
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/all-cells/output_sampled_0.json",
+      "output_sha256": "be5abd3a4fb0ad5005d7e1d6c3df446b2c677b10c6bab1fa1a50f94bd3f767da",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/all-cells/config.json",
+      "config_sha256": "8450b785f969cf2b98174073fd17443c1f0f3b989975618412dfa64bf9828c6b"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/storage-cells/output_sampled_0.json",
+      "output_sha256": "7d9de287071520ff037874be175c30db39c7c6e61150f784dc72f1a1283dc71c",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/storage-cells/config.json",
+      "config_sha256": "e5c420481d66d5f0f82fc2763e1bd14c9cd9ee49afcbc694e7220853a1339fbd"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/all-cells/output_sampled_0.json",
+      "output_sha256": "486cb3857387a794342e5d9ff8ee2258a4dd294b7d2824e3113db7469c11acc1",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/all-cells/config.json",
+      "config_sha256": "c628aab3f3753ee85e26354b699a73df65463cd70fb9aeb955e42cce230c3500"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/storage-cells/output_sampled_0.json",
+      "output_sha256": "b0da7ddbad36b556a653d48764d6739ace30b1f3c2fea34f900bc2ce8af8a85f",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/storage-cells/config.json",
+      "config_sha256": "e7600adfb8812ee0f3339934057eb1b9d99602410c7e5ea3c4d72255c18dbdcd"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/all-cells/output_sampled_0.json",
+      "output_sha256": "3b27b6210c9941e51a066cc1a6312e2b27958cda5bc9562cfeeaa7c112e3afd6",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/all-cells/config.json",
+      "config_sha256": "3afec253a3185fd6de1e59f44b3063fb38fd3407db09cb769d0010684baf2fdd"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/storage-cells/output_sampled_0.json",
+      "output_sha256": "d2628160cfacb4ee2bf6b09dcde31444f6676ecf7e3bd2d40da5664fb1f08a67",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/storage-cells/config.json",
+      "config_sha256": "74593fe7035f2675959e097f211eae074bd77251efb14520008a1c5eb537643c"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/all-cells/output_sampled_0.json",
+      "output_sha256": "f0db4b84d8d310dcfe6e1131dc7cb8b1d5bfe03fb2b505c5259da6cf2158c862",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/all-cells/config.json",
+      "config_sha256": "b370779e1b39f9976b3755cf0aedba0d0d9c29697702b208ea48bb101b00828c"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/storage-cells/output_sampled_0.json",
+      "output_sha256": "118ab0117cce22e79106fc932294bffd4a9a0f1b42b983ea17920f78e9ceea7d",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/storage-cells/config.json",
+      "config_sha256": "03ca0aeb21bc2ccbce6e321041755158575e6a29cab06afd0582e19c97e2ca9c"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/all-cells/output_sampled_0.json",
+      "output_sha256": "1269d0a7b19c8722ed3ab1409a45f17c85dcb4418759d171052a8f6a8b199b5b",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/all-cells/config.json",
+      "config_sha256": "5540b3b7be6278c2df1b6ffed588b27cf2a36090f789bba1b5b92c35af9b1690"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/storage-cells/output_sampled_0.json",
+      "output_sha256": "247e9a24b1068ad8798456830d95d32eae57f6d5c748dc1f1769e4de663aac42",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/storage-cells/config.json",
+      "config_sha256": "4731e794f79663a6ca3fd07184c619aba179c15f073b37d86f873cf90a27f022"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/all-cells/output_sampled_0.json",
+      "output_sha256": "6bcb054da7f8f7f1f7829305bccdfa16ff9d5728c215acb4423b4dbc931dbc62",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/all-cells/config.json",
+      "config_sha256": "87149665dbebafdbeb0552eb7493783ce5790bddbcacf48b74194d5b7e444310"
+    },
+    {
+      "output_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/storage-cells/output_sampled_0.json",
+      "output_sha256": "338cd8ee3c1c30d7ef93199ae3cd6f12e258e98f8bee7b0d6261418346eae8eb",
+      "config_path": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/storage-cells/config.json",
+      "config_sha256": "6ed2f67b41593a7ba32f23af3249bfe0d1f83ec139220d68318cf019af24b0ed"
+    }
+  ],
+  "purpose": "Downloaded historical aggregate counts/configuration only; no FI rerun or event-level completion order."
+}

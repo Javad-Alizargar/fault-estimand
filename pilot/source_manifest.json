@@ -1,0 +1,13 @@
+{
+  "retrieved_date": "2026-12-07",
+  "source_files_unmodified": true,
+  "sources": [
+    {"name":"verilog-axis priority encoder","repository":"https://github.com/alexforencich/verilog-axis","commit":"48ff7a7e2ef782cf778d47910cf85835c64b1bce","upstream_path":"rtl/priority_encoder.v","bundled_path":"rtl/vendor/verilog-axis/priority_encoder.v","sha256":"df28220d95b47df349a72803a9751aad331eb8e1435416e8686d00572a974dd5","license":"MIT","license_path":"rtl/vendor/verilog-axis/COPYING","license_sha256":"8ea57f95365e9b16a5b516f422b71269183a1ae53bab5878ae6d69039e58fe77"},
+    {"name":"secworks AES S-box","repository":"https://github.com/secworks/aes","commit":"422caf0c7099b00fff748d903e5494812d4a1dde","upstream_path":"src/rtl/aes_sbox.v","bundled_path":"rtl/vendor/aes/aes_sbox.v","sha256":"0b7ef082cd5dd4700d570d0bb8cbe7f033338f90f8d94765762fc75251d08763","license":"BSD-2-Clause","license_path":"rtl/vendor/aes/LICENSE","license_sha256":"81899e14798bc6a06e02f48959e1825b9e631f0415bccf5b74e589dabd7c7f80"}
+  ],
+  "new_wrappers": ["rtl/priority8.v","rtl/aes_byte.v"],
+  "oracle_reference": {"title":"FIPS197, Advanced Encryption Standard, updated2023","doi":"10.6028/NIST.FIPS.197-upd1","url":"https://csrc.nist.gov/pubs/fips/197/final","locator":"Sections4.2,4.4 and5.1.1","copied_document_included":false},
+  "fault_model":"one primitive-output Boolean inversion in a settled combinational evaluation",
+  "population_selection":"exploratory feasibility pilot, all retained primitive output sites crossed with all256 input bytes",
+  "physical_validation":false
+}

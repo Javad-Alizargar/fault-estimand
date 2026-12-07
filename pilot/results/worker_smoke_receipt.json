@@ -1,0 +1,91 @@
+{
+  "utc": "2026-12-07T02:10:33.542482+00:00",
+  "status": "passed",
+  "description": "Actual scalar gate evaluation from JSON;32 initial selected events,10 recovery re-executions; controlled halts7/32 and4/10; resumed to completion; repeated resume executes0 new jobs.",
+  "missingness_status": "Artificial clean stop using --max-jobs; no evidence about natural worker outages or execution-time bias.",
+  "recovery_agreement": 10,
+  "foreign_plan_rejected": {
+    "status": "refused",
+    "reason": "Plan frame differs from this exact circuit fault frame"
+  },
+  "endpoint_change_rejected": {
+    "status": "refused",
+    "reason": "Plan endpoint/netlist/oracle binding differs from this worker"
+  },
+  "steps": [
+    {
+      "status": "controlled_halt",
+      "selected": 32,
+      "resolved": 7,
+      "new_jobs_executed": 7,
+      "unresolved": 25,
+      "elapsed_seconds": 0.20581469999160618,
+      "plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "execution_plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+      "netlist_sha256": "9746978b15686109cb21e9884924d5aa9ae7aba289fc49ed63a4090a121d6ace",
+      "worker_sha256": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+      "engine_sha256": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+    },
+    {
+      "status": "controlled_halt",
+      "selected": 10,
+      "resolved": 4,
+      "new_jobs_executed": 4,
+      "unresolved": 6,
+      "elapsed_seconds": 0.0979653000831604,
+      "plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "execution_plan_sha256": "374e00e3079bb5cd505fa2f76dc930424c7819a12975289668e14fd0f3b6a4cf",
+      "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+      "netlist_sha256": "9746978b15686109cb21e9884924d5aa9ae7aba289fc49ed63a4090a121d6ace",
+      "worker_sha256": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+      "engine_sha256": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+    },
+    {
+      "status": "completed",
+      "selected": 10,
+      "resolved": 10,
+      "new_jobs_executed": 6,
+      "unresolved": 0,
+      "elapsed_seconds": 0.1556725000264123,
+      "plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "execution_plan_sha256": "374e00e3079bb5cd505fa2f76dc930424c7819a12975289668e14fd0f3b6a4cf",
+      "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+      "netlist_sha256": "9746978b15686109cb21e9884924d5aa9ae7aba289fc49ed63a4090a121d6ace",
+      "worker_sha256": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+      "engine_sha256": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+    },
+    {
+      "status": "completed",
+      "selected": 32,
+      "resolved": 32,
+      "new_jobs_executed": 25,
+      "unresolved": 0,
+      "elapsed_seconds": 0.6777618000051007,
+      "plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "execution_plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+      "netlist_sha256": "9746978b15686109cb21e9884924d5aa9ae7aba289fc49ed63a4090a121d6ace",
+      "worker_sha256": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+      "engine_sha256": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+    },
+    {
+      "status": "completed",
+      "selected": 32,
+      "resolved": 32,
+      "new_jobs_executed": 0,
+      "unresolved": 0,
+      "elapsed_seconds": 0.00015470001380890608,
+      "plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "execution_plan_sha256": "677c93d4289b13a79a67d7be8b76e5c127b5b4f91f27ca388660650a27be4d50",
+      "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+      "netlist_sha256": "9746978b15686109cb21e9884924d5aa9ae7aba289fc49ed63a4090a121d6ace",
+      "worker_sha256": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+      "engine_sha256": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+    }
+  ],
+  "completed_outcome_counts": {
+    "pass": 16,
+    "fail": 16
+  }
+}

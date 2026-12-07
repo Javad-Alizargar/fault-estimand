@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "scope": "Independent exact finite-list subset enumeration; no RTL or physical experiment",
+  "completed_utc": "2026-12-07T02:16:19.759507+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "source_file": "faultestimand/exact.py",
+  "source_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+  "checker_sha256": "499790713f98858dcd9d70afa8900c4d0d441259e1c66eedfaafe0275b56318d",
+  "exact_equality_boundary": {
+    "N": 80,
+    "n": 1,
+    "x": 0,
+    "error": "1/40",
+    "expected": [
+      0,
+      78
+    ],
+    "excluded_K": 79,
+    "equal_tail": "1/80",
+    "status": "pass"
+  },
+  "evaluator": "AI-assisted developer-side check; not an unfamiliar-human reproduction",
+  "assistance": "A separate reviewer identified the equality case and the checker added it prospectively; it is not retroactively counted in earlier tests.",
+  "complete_endpoint_comparisons": 908,
+  "fixed_sample_coverage_conditions": 1636,
+  "partial_projection_conditions": 3638,
+  "fixed_sample_minimum_coverage": {
+    "1/20": "20/21",
+    "2/5": "3/5"
+  },
+  "recovery_realizations_checked": 68822,
+  "two_stage_minimum_coverage": {
+    "1/20": "1",
+    "2/5": "9/10"
+  },
+  "limits": [
+    "Complete-sample checks: N 1 through 12, all n, M and observed counts; alpha 0.05 and 0.4.",
+    "Recovery: N 1 through 7, all n and M; four outcome/site-dependent masks; r zero, floor(u/2), or u.",
+    "Recovery confidence errors 0.025+0.025 and 0.2+0.2; the latter is a numerical stress setting, not the proposed research confidence level.",
+    "Prefix containment was checked in ID order. The written proof covers arbitrary reveal order because all compatible complete counts are enclosed.",
+    "This checks arithmetic and finite cases, not log provenance, actual randomization, large-population performance or fault-model validity."
+  ]
+}

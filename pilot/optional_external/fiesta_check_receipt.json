@@ -1,0 +1,317 @@
+{
+  "utc": "2026-12-07T02:12:27.141002+00:00",
+  "scipy": "1.16.3",
+  "source": "https://github.com/ChairImpSec/PROLEAD",
+  "commit": "2c8c8486d84f58b121b7198fc267ce520d29d39a",
+  "scope": "Historical aggregate reanalysis only; no new FI simulations; no individual outcomes/reveal order.",
+  "all_match": true,
+  "cases": [
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/all-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 86151121,
+      "calculated": [
+        0.8613585821773302,
+        0.8616637413600138
+      ],
+      "reference": [
+        0.8613585821773162,
+        0.8616637413600278
+      ],
+      "max_abs_difference": 1.3988810110276972e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/storage-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 71998462,
+      "calculated": [
+        0.719786251737,
+        0.7201829295648114
+      ],
+      "reference": [
+        0.7197862517369638,
+        0.7201829295648116
+      ],
+      "max_abs_difference": 3.6193270602780103e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/all-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 95263374,
+      "calculated": [
+        0.9525398445481196,
+        0.9527275146712234
+      ],
+      "reference": [
+        0.9525398445481196,
+        0.9527275146712235
+      ],
+      "max_abs_difference": 1.1102230246251565e-16,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/storage-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 63585785,
+      "calculated": [
+        0.6356452774553694,
+        0.6360703862939373
+      ],
+      "reference": [
+        0.6356452774553695,
+        0.6360703862939374
+      ],
+      "max_abs_difference": 1.1102230246251565e-16,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/all-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 93290747,
+      "calculated": [
+        0.9327968974332639,
+        0.9330179270511784
+      ],
+      "reference": [
+        0.9327968974332639,
+        0.9330179270511885
+      ],
+      "max_abs_difference": 1.0103029524088925e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/storage-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 42836044,
+      "calculated": [
+        0.42814186464731396,
+        0.4285790344681161
+      ],
+      "reference": [
+        0.42814186464731396,
+        0.4285790344681162
+      ],
+      "max_abs_difference": 5.551115123125783e-17,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/all-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 80109731,
+      "calculated": [
+        0.8009209424657985,
+        0.8012735971923921
+      ],
+      "reference": [
+        0.8009209424657985,
+        0.8012735971924082
+      ],
+      "max_abs_difference": 1.609823385706477e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/storage-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 24723497,
+      "calculated": [
+        0.24704443988350636,
+        0.2474255675615413
+      ],
+      "reference": [
+        0.24704443988350633,
+        0.24742556756157613
+      ],
+      "max_abs_difference": 3.4833247397614286e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/all-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 56894663,
+      "calculated": [
+        0.5687278669838467,
+        0.5691653746193122
+      ],
+      "reference": [
+        0.5687278669838068,
+        0.5691653746193123
+      ],
+      "max_abs_difference": 3.985700658404312e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/storage-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 13205003,
+      "calculated": [
+        0.13190053282964,
+        0.13219962535117666
+      ],
+      "reference": [
+        0.13190053282962638,
+        0.13219962535119034
+      ],
+      "max_abs_difference": 1.3683498778505054e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/all-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 34535847,
+      "calculated": [
+        0.3451484556659511,
+        0.3455685255967345
+      ],
+      "reference": [
+        0.3451484556659894,
+        0.34556852559673457
+      ],
+      "max_abs_difference": 3.83026943495679e-14,
+      "pass": true
+    },
+    {
+      "upstream_output": "examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/storage-cells/output_sampled_0.json",
+      "n": 100000000,
+      "k": 6818224,
+      "calculated": [
+        0.06807095405696803,
+        0.06829364116774841
+      ],
+      "reference": [
+        0.06807095405696803,
+        0.06829364116774848
+      ],
+      "max_abs_difference": 6.938893903907228e-17,
+      "pass": true
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/LICENSE",
+      "sha256": "78fb5355a68d71297e6d623313bf4278b5f345541f58a91e79bde3fa5b0df267",
+      "bytes": 1519
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/all-cells/output_sampled_0.json",
+      "sha256": "be5abd3a4fb0ad5005d7e1d6c3df446b2c677b10c6bab1fa1a50f94bd3f767da",
+      "bytes": 174
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/all-cells/config.json",
+      "sha256": "8450b785f969cf2b98174073fd17443c1f0f3b989975618412dfa64bf9828c6b",
+      "bytes": 2988
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/storage-cells/output_sampled_0.json",
+      "sha256": "7d9de287071520ff037874be175c30db39c7c6e61150f784dc72f1a1283dc71c",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e001/storage-cells/config.json",
+      "sha256": "e5c420481d66d5f0f82fc2763e1bd14c9cd9ee49afcbc694e7220853a1339fbd",
+      "bytes": 2988
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/all-cells/output_sampled_0.json",
+      "sha256": "486cb3857387a794342e5d9ff8ee2258a4dd294b7d2824e3113db7469c11acc1",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/all-cells/config.json",
+      "sha256": "c628aab3f3753ee85e26354b699a73df65463cd70fb9aeb955e42cce230c3500",
+      "bytes": 2988
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/storage-cells/output_sampled_0.json",
+      "sha256": "b0da7ddbad36b556a653d48764d6739ace30b1f3c2fea34f900bc2ce8af8a85f",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e002/storage-cells/config.json",
+      "sha256": "e7600adfb8812ee0f3339934057eb1b9d99602410c7e5ea3c4d72255c18dbdcd",
+      "bytes": 2989
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/all-cells/output_sampled_0.json",
+      "sha256": "3b27b6210c9941e51a066cc1a6312e2b27958cda5bc9562cfeeaa7c112e3afd6",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/all-cells/config.json",
+      "sha256": "3afec253a3185fd6de1e59f44b3063fb38fd3407db09cb769d0010684baf2fdd",
+      "bytes": 2989
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/storage-cells/output_sampled_0.json",
+      "sha256": "d2628160cfacb4ee2bf6b09dcde31444f6676ecf7e3bd2d40da5664fb1f08a67",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e003/storage-cells/config.json",
+      "sha256": "74593fe7035f2675959e097f211eae074bd77251efb14520008a1c5eb537643c",
+      "bytes": 2990
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/all-cells/output_sampled_0.json",
+      "sha256": "f0db4b84d8d310dcfe6e1131dc7cb8b1d5bfe03fb2b505c5259da6cf2158c862",
+      "bytes": 174
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/all-cells/config.json",
+      "sha256": "b370779e1b39f9976b3755cf0aedba0d0d9c29697702b208ea48bb101b00828c",
+      "bytes": 2990
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/storage-cells/output_sampled_0.json",
+      "sha256": "118ab0117cce22e79106fc932294bffd4a9a0f1b42b983ea17920f78e9ceea7d",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e004/storage-cells/config.json",
+      "sha256": "03ca0aeb21bc2ccbce6e321041755158575e6a29cab06afd0582e19c97e2ca9c",
+      "bytes": 2991
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/all-cells/output_sampled_0.json",
+      "sha256": "1269d0a7b19c8722ed3ab1409a45f17c85dcb4418759d171052a8f6a8b199b5b",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/all-cells/config.json",
+      "sha256": "5540b3b7be6278c2df1b6ffed588b27cf2a36090f789bba1b5b92c35af9b1690",
+      "bytes": 2991
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/storage-cells/output_sampled_0.json",
+      "sha256": "247e9a24b1068ad8798456830d95d32eae57f6d5c748dc1f1769e4de663aac42",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e005/storage-cells/config.json",
+      "sha256": "4731e794f79663a6ca3fd07184c619aba179c15f073b37d86f873cf90a27f022",
+      "bytes": 2992
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/all-cells/output_sampled_0.json",
+      "sha256": "6bcb054da7f8f7f1f7829305bccdfa16ff9d5728c215acb4423b4dbc931dbc62",
+      "bytes": 174
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/all-cells/config.json",
+      "sha256": "87149665dbebafdbeb0552eb7493783ce5790bddbcacf48b74194d5b7e444310",
+      "bytes": 2992
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/storage-cells/output_sampled_0.json",
+      "sha256": "338cd8ee3c1c30d7ef93199ae3cd6f12e258e98f8bee7b0d6261418346eae8eb",
+      "bytes": 175
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChairImpSec/PROLEAD/2c8c8486d84f58b121b7198fc267ce520d29d39a/examples/fiesta/asic/nang45/1-1-sinina/original-results/03-experiments-100mio/sa0-p2e006/storage-cells/config.json",
+      "sha256": "6ed2f67b41593a7ba32f23af3249bfe0d1f83ec139220d68318cf019af24b0ed",
+      "bytes": 2993
+    }
+  ]
+}

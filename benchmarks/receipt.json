@@ -1,0 +1,41 @@
+{
+  "scope": "Exploratory controlled replay from executed combinational logical-fault censuses",
+  "not_demonstrated": [
+    "natural missingness",
+    "physical radiation response",
+    "fresh execution of recovery events",
+    "human usability",
+    "confirmatory or exhaustive calibration"
+  ],
+  "repetitions": 200,
+  "planned_n": 128,
+  "recovery_cap": 32,
+  "inputs": [
+    {
+      "circuit": "priority8",
+      "path": "priority8_events.csv.gz",
+      "sha256": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc",
+      "N": 9216,
+      "K": 5536
+    },
+    {
+      "circuit": "aes_byte",
+      "path": "aes_byte_events.csv.gz",
+      "sha256": "d8e20cae693cee0dbcdf5d169189eaad06fe70691b10819efd3e96f33121324c",
+      "N": 178432,
+      "K": 25940
+    }
+  ],
+  "total_error": "0.05",
+  "initial_error": "0.025",
+  "recovery_error": "0.025",
+  "comparison": "Resolved-only is an explicitly unsupported analysis policy, not an upstream-tool defect",
+  "methods": "Integer-exact hypergeometric inversion; exact bounds, empirical Monte Carlo coverage frequency",
+  "randomization": "Deterministic separate-seed PRNG replay; seeds recorded; hashes/seed replay do not establish outcome-independent sampling in a field campaign",
+  "elapsed_seconds": 23.292846900061704,
+  "script_sha256": "6b3be4c691d6a81da179885d835e374dc1b0fa3968492fca1e6747f4c4166012",
+  "outputs": {
+    "cases.csv": "48470b05ad9ece04d67e954b31aa922a28b573783336956dffba56f06a1dd48e",
+    "summary.csv": "ade59b2da0cbb623678e0ec0dfbc5b831898c85dbd691653db702fd4ce4cf3a5"
+  }
+}

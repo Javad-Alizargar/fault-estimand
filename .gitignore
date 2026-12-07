@@ -1,0 +1,11 @@
+.env*
+*api_key*
+*api-key*
+*.key
+*.pem
+.venv*/
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/

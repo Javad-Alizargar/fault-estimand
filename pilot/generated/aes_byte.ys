@@ -1,0 +1,1 @@
+read_verilog "rtl/vendor/aes/aes_sbox.v" "rtl/aes_byte.v"; hierarchy -top aes_byte; proc; flatten; opt; techmap; opt; abc -g simple; clean; write_json "generated/aes_byte.json"

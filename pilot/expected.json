@@ -1,0 +1,6 @@
+{
+  "priority8": {"primitive_sites":36,"population_size":9216,"failed_events":5536,"event_sha256":"05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc"},
+  "aes_byte": {"primitive_sites":697,"population_size":178432,"failed_events":25940,"event_sha256":"d8e20cae693cee0dbcdf5d169189eaad06fe70691b10819efd3e96f33121324c"},
+  "golden_matches_per_design":256,
+  "yosys_fault_spotchecks":28
+}

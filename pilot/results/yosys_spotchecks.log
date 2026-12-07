@@ -1,0 +1,439 @@
+
+-- Executing script file `generated/spotchecks.ys' --
+
+1. Executing Verilog-2005 frontend: generated/spotchecks.v
+Parsing Verilog input from `generated/spotchecks.v' to AST representation.
+Generating RTLIL representation for module `\priority8_spot_0'.
+Generating RTLIL representation for module `\priority8_spot_2'.
+Generating RTLIL representation for module `\priority8_spot_12'.
+Generating RTLIL representation for module `\priority8_spot_35'.
+Generating RTLIL representation for module `\aes_byte_spot_0'.
+Generating RTLIL representation for module `\aes_byte_spot_2'.
+Generating RTLIL representation for module `\aes_byte_spot_4'.
+Generating RTLIL representation for module `\aes_byte_spot_6'.
+Generating RTLIL representation for module `\aes_byte_spot_27'.
+Generating RTLIL representation for module `\aes_byte_spot_696'.
+Successfully finished Verilog frontend.
+
+2. Executing PROC pass (convert processes to netlists).
+
+2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aes_byte_spot_696.
+<suppressed ~33 debug messages>
+Optimizing module aes_byte_spot_27.
+<suppressed ~33 debug messages>
+Optimizing module aes_byte_spot_6.
+<suppressed ~33 debug messages>
+Optimizing module aes_byte_spot_4.
+<suppressed ~33 debug messages>
+Optimizing module aes_byte_spot_2.
+<suppressed ~33 debug messages>
+Optimizing module aes_byte_spot_0.
+<suppressed ~33 debug messages>
+Optimizing module priority8_spot_35.
+Optimizing module priority8_spot_12.
+Optimizing module priority8_spot_2.
+<suppressed ~1 debug messages>
+Optimizing module priority8_spot_0.
+<suppressed ~1 debug messages>
+
+3. Executing OPT pass (performing simple optimizations).
+
+3.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aes_byte_spot_696.
+Optimizing module aes_byte_spot_27.
+Optimizing module aes_byte_spot_6.
+Optimizing module aes_byte_spot_4.
+Optimizing module aes_byte_spot_2.
+Optimizing module aes_byte_spot_0.
+Optimizing module priority8_spot_35.
+Optimizing module priority8_spot_12.
+Optimizing module priority8_spot_2.
+Optimizing module priority8_spot_0.
+
+3.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aes_byte_spot_696'.
+Computing hashes of 698 cells of `\aes_byte_spot_696'.
+Finding duplicate cells in `\aes_byte_spot_696'.
+Finding identical cells in module `\aes_byte_spot_27'.
+Computing hashes of 698 cells of `\aes_byte_spot_27'.
+Finding duplicate cells in `\aes_byte_spot_27'.
+Finding identical cells in module `\aes_byte_spot_6'.
+Computing hashes of 698 cells of `\aes_byte_spot_6'.
+Finding duplicate cells in `\aes_byte_spot_6'.
+Finding identical cells in module `\aes_byte_spot_4'.
+Computing hashes of 698 cells of `\aes_byte_spot_4'.
+Finding duplicate cells in `\aes_byte_spot_4'.
+Finding identical cells in module `\aes_byte_spot_2'.
+Computing hashes of 698 cells of `\aes_byte_spot_2'.
+Finding duplicate cells in `\aes_byte_spot_2'.
+Finding identical cells in module `\aes_byte_spot_0'.
+Computing hashes of 697 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+Computing hashes of 687 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+Computing hashes of 677 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+Computing hashes of 674 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+Computing hashes of 673 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+<suppressed ~72 debug messages>
+Finding identical cells in module `\priority8_spot_35'.
+Computing hashes of 37 cells of `\priority8_spot_35'.
+Finding duplicate cells in `\priority8_spot_35'.
+Finding identical cells in module `\priority8_spot_12'.
+Computing hashes of 37 cells of `\priority8_spot_12'.
+Finding duplicate cells in `\priority8_spot_12'.
+Finding identical cells in module `\priority8_spot_2'.
+Computing hashes of 36 cells of `\priority8_spot_2'.
+Finding duplicate cells in `\priority8_spot_2'.
+Finding identical cells in module `\priority8_spot_0'.
+Computing hashes of 36 cells of `\priority8_spot_0'.
+Finding duplicate cells in `\priority8_spot_0'.
+Removed a total of 24 cells.
+
+3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aes_byte_spot_696..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_27..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_6..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \priority8_spot_35..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority8_spot_12..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority8_spot_2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority8_spot_0..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~606 debug messages>
+
+3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aes_byte_spot_696.
+  Optimizing cells in module \aes_byte_spot_27.
+  Optimizing cells in module \aes_byte_spot_6.
+  Optimizing cells in module \aes_byte_spot_4.
+  Optimizing cells in module \aes_byte_spot_2.
+  Optimizing cells in module \aes_byte_spot_0.
+  Optimizing cells in module \priority8_spot_35.
+  Optimizing cells in module \priority8_spot_12.
+  Optimizing cells in module \priority8_spot_2.
+  Optimizing cells in module \priority8_spot_0.
+Performed a total of 0 changes.
+
+3.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aes_byte_spot_696'.
+Computing hashes of 698 cells of `\aes_byte_spot_696'.
+Finding duplicate cells in `\aes_byte_spot_696'.
+Finding identical cells in module `\aes_byte_spot_27'.
+Computing hashes of 698 cells of `\aes_byte_spot_27'.
+Finding duplicate cells in `\aes_byte_spot_27'.
+Finding identical cells in module `\aes_byte_spot_6'.
+Computing hashes of 698 cells of `\aes_byte_spot_6'.
+Finding duplicate cells in `\aes_byte_spot_6'.
+Finding identical cells in module `\aes_byte_spot_4'.
+Computing hashes of 698 cells of `\aes_byte_spot_4'.
+Finding duplicate cells in `\aes_byte_spot_4'.
+Finding identical cells in module `\aes_byte_spot_2'.
+Computing hashes of 698 cells of `\aes_byte_spot_2'.
+Finding duplicate cells in `\aes_byte_spot_2'.
+Finding identical cells in module `\aes_byte_spot_0'.
+Computing hashes of 673 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+Computing hashes of 672 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\priority8_spot_35'.
+Computing hashes of 37 cells of `\priority8_spot_35'.
+Finding duplicate cells in `\priority8_spot_35'.
+Finding identical cells in module `\priority8_spot_12'.
+Computing hashes of 37 cells of `\priority8_spot_12'.
+Finding duplicate cells in `\priority8_spot_12'.
+Finding identical cells in module `\priority8_spot_2'.
+Computing hashes of 36 cells of `\priority8_spot_2'.
+Finding duplicate cells in `\priority8_spot_2'.
+Finding identical cells in module `\priority8_spot_0'.
+Computing hashes of 36 cells of `\priority8_spot_0'.
+Finding duplicate cells in `\priority8_spot_0'.
+Removed a total of 1 cells.
+
+3.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aes_byte_spot_696..
+Finding unused cells or wires in module \aes_byte_spot_27..
+Finding unused cells or wires in module \aes_byte_spot_6..
+Finding unused cells or wires in module \aes_byte_spot_4..
+Finding unused cells or wires in module \aes_byte_spot_2..
+Finding unused cells or wires in module \aes_byte_spot_0..
+Finding unused cells or wires in module \priority8_spot_35..
+Finding unused cells or wires in module \priority8_spot_12..
+Finding unused cells or wires in module \priority8_spot_2..
+Finding unused cells or wires in module \priority8_spot_0..
+Removed 2 unused cells and 4329 unused wires.
+<suppressed ~12 debug messages>
+
+3.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aes_byte_spot_696.
+Optimizing module aes_byte_spot_27.
+Optimizing module aes_byte_spot_6.
+Optimizing module aes_byte_spot_4.
+Optimizing module aes_byte_spot_2.
+Optimizing module aes_byte_spot_0.
+Optimizing module priority8_spot_35.
+Optimizing module priority8_spot_12.
+Optimizing module priority8_spot_2.
+Optimizing module priority8_spot_0.
+
+3.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aes_byte_spot_696..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_27..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_6..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aes_byte_spot_0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \priority8_spot_35..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority8_spot_12..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority8_spot_2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority8_spot_0..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~604 debug messages>
+
+3.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aes_byte_spot_696.
+  Optimizing cells in module \aes_byte_spot_27.
+  Optimizing cells in module \aes_byte_spot_6.
+  Optimizing cells in module \aes_byte_spot_4.
+  Optimizing cells in module \aes_byte_spot_2.
+  Optimizing cells in module \aes_byte_spot_0.
+  Optimizing cells in module \priority8_spot_35.
+  Optimizing cells in module \priority8_spot_12.
+  Optimizing cells in module \priority8_spot_2.
+  Optimizing cells in module \priority8_spot_0.
+Performed a total of 0 changes.
+
+3.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aes_byte_spot_696'.
+Computing hashes of 698 cells of `\aes_byte_spot_696'.
+Finding duplicate cells in `\aes_byte_spot_696'.
+Finding identical cells in module `\aes_byte_spot_27'.
+Computing hashes of 698 cells of `\aes_byte_spot_27'.
+Finding duplicate cells in `\aes_byte_spot_27'.
+Finding identical cells in module `\aes_byte_spot_6'.
+Computing hashes of 698 cells of `\aes_byte_spot_6'.
+Finding duplicate cells in `\aes_byte_spot_6'.
+Finding identical cells in module `\aes_byte_spot_4'.
+Computing hashes of 698 cells of `\aes_byte_spot_4'.
+Finding duplicate cells in `\aes_byte_spot_4'.
+Finding identical cells in module `\aes_byte_spot_2'.
+Computing hashes of 698 cells of `\aes_byte_spot_2'.
+Finding duplicate cells in `\aes_byte_spot_2'.
+Finding identical cells in module `\aes_byte_spot_0'.
+Computing hashes of 671 cells of `\aes_byte_spot_0'.
+Finding duplicate cells in `\aes_byte_spot_0'.
+Finding identical cells in module `\priority8_spot_35'.
+Computing hashes of 37 cells of `\priority8_spot_35'.
+Finding duplicate cells in `\priority8_spot_35'.
+Finding identical cells in module `\priority8_spot_12'.
+Computing hashes of 37 cells of `\priority8_spot_12'.
+Finding duplicate cells in `\priority8_spot_12'.
+Finding identical cells in module `\priority8_spot_2'.
+Computing hashes of 36 cells of `\priority8_spot_2'.
+Finding duplicate cells in `\priority8_spot_2'.
+Finding identical cells in module `\priority8_spot_0'.
+Computing hashes of 35 cells of `\priority8_spot_0'.
+Finding duplicate cells in `\priority8_spot_0'.
+Removed a total of 0 cells.
+
+3.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aes_byte_spot_696..
+Finding unused cells or wires in module \aes_byte_spot_27..
+Finding unused cells or wires in module \aes_byte_spot_6..
+Finding unused cells or wires in module \aes_byte_spot_4..
+Finding unused cells or wires in module \aes_byte_spot_2..
+Finding unused cells or wires in module \aes_byte_spot_0..
+Finding unused cells or wires in module \priority8_spot_35..
+Finding unused cells or wires in module \priority8_spot_12..
+Finding unused cells or wires in module \priority8_spot_2..
+Finding unused cells or wires in module \priority8_spot_0..
+
+3.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aes_byte_spot_696.
+Optimizing module aes_byte_spot_27.
+Optimizing module aes_byte_spot_6.
+Optimizing module aes_byte_spot_4.
+Optimizing module aes_byte_spot_2.
+Optimizing module aes_byte_spot_0.
+Optimizing module priority8_spot_35.
+Optimizing module priority8_spot_12.
+Optimizing module priority8_spot_2.
+Optimizing module priority8_spot_0.
+
+3.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'000100000010.
+
+5. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'101000000100.
+
+6. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'111110000000.
+
+7. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'101000000100.
+
+8. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'110000010000.
+
+9. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'111110000000.
+
+10. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'000000010000.
+
+11. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'111001000000.
+
+12. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'111110000000.
+
+13. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'000000001000.
+
+14. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 12'111110001000.
+
+15. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'11100010.
+
+16. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01110111.
+
+17. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'00010111.
+
+18. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01100011.
+
+19. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'11101111.
+
+20. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'00010110.
+
+21. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01100011.
+
+22. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'11100010.
+
+23. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'00010110.
+
+24. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01100011.
+
+25. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'10111101.
+
+26. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'10010110.
+
+27. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01100011.
+
+28. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01000011.
+
+29. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'00010110.
+
+30. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'01110011.
+
+31. Executing EVAL pass (evaluate the circuit given an input).
+Eval result: \output_word = 8'00000110.
