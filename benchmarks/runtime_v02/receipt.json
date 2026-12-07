@@ -1,0 +1,27 @@
+{
+  "repetitions": 5,
+  "conditions": 30,
+  "methods": "Integer exact versus configured SciPy hypergeom CDF/SF endpoint inversion",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+    "numpy": "2.3.2",
+    "scipy": "1.16.3"
+  },
+  "limitations": [
+    "Shared host; indicative costs, not a controlled cross-hardware performance contest",
+    "CPU time and wall time both recorded; other processes may affect wall time",
+    "Memory is Python-traced allocation only, not process RSS or native-library memory",
+    "Exact warm calls use production memoization; conventional calls are intentionally uncached, so warm difference is cache behavior not algorithm superiority",
+    "Thirty warm calls per timing row; method order and condition order deterministically shuffled"
+  ],
+  "endpoint_mismatches": [],
+  "tail_decision_mismatches": 0,
+  "script_sha256": "d2619b53f273e592b07c30de8ae388f3bbdaa2d11f5be160e8ad963c724095b8",
+  "outputs": {
+    "representation.csv": "95d8d3c9485cf354cdad96a5f2ff8c1ff0050c510f6d914c298049bc811c93de",
+    "tails.csv": "dd3613d26c5d73388bf9a374d03d95eacdab8d496fe86667cb4a99d86162fc9d",
+    "timings.csv": "fcc9227b4f20c66c925d8f250ae2ca1ddae1b19ca0a722c80920b62a5980c2e1"
+  }
+}

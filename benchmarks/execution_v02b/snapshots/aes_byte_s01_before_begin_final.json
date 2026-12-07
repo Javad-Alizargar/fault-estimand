@@ -1,0 +1,266 @@
+{
+  "schema": "faultestimand.snapshot.v1",
+  "plan_sha256": "5e7d0de5b5cb59a2c435854a0ec6a9f8e2030c7ef0676fe8eedf8f233eb2792f",
+  "endpoint_sha256": "0d6d9b4eb834a912bd4c5d7bd421bf67606894bb00b4870aeeecc7b07e08d3dd",
+  "execution_sha256": "8e2e1ae073d38efcf00d6e666a756f422d75fd1d1c513279e421100a7d0e1561",
+  "snapshot_sha256": "69160d5e251f2a8457cfefff2404dd82e37996b2726f285fa920aaf7ee28191c",
+  "records": [
+    {
+      "event_id": "aes_byte:site0007:stim143",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0382:stim057",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0289:stim206",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0212:stim120",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0620:stim217",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0105:stim198",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0538:stim067",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0502:stim117",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0014:stim046",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0150:stim163",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0386:stim045",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0344:stim198",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0269:stim135",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0337:stim159",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0292:stim067",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0441:stim142",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0286:stim245",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0024:stim239",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0062:stim055",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0580:stim117",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0549:stim102",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0635:stim178",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0654:stim019",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0387:stim083",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0209:stim167",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0187:stim136",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0053:stim126",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0672:stim126",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0129:stim086",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0449:stim012",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0451:stim048",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0483:stim226",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0381:stim219",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0294:stim235",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0143:stim171",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0590:stim192",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0293:stim196",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0016:stim001",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0509:stim067",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0330:stim135",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0196:stim224",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0025:stim175",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0046:stim110",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0582:stim067",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0671:stim212",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0150:stim246",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0426:stim100",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0315:stim060",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0677:stim023",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0615:stim106",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0390:stim216",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0436:stim201",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0585:stim029",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0457:stim139",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0300:stim124",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0532:stim135",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0028:stim167",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0363:stim004",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0525:stim040",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0660:stim059",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0077:stim014",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0359:stim188",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0019:stim194",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0232:stim008",
+      "outcome": "pass"
+    }
+  ],
+  "envelope_sha256": "4d25932227bb8abfb7368618c12f3e5ffbe11df669e9253a62c5549fc6bc17d9"
+}

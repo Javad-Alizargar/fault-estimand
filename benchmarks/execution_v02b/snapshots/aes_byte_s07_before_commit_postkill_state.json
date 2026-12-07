@@ -1,0 +1,40 @@
+{
+  "expected": [
+    15,
+    1,
+    16
+  ],
+  "actual": [
+    15,
+    1,
+    16
+  ],
+  "target_event": {
+    "event_id": "aes_byte:site0054:stim157",
+    "selected_order": 15,
+    "verdict": null,
+    "payload": null,
+    "committed_attempt": null
+  },
+  "target_attempts": [
+    {
+      "attempt_id": "interrupted:15",
+      "event_id": "aes_byte:site0054:stim157",
+      "state": "running",
+      "started_utc": "2026-12-07T05:17:37.075334+00:00",
+      "finished_utc": null,
+      "reason": null,
+      "payload": null
+    }
+  ],
+  "target_transitions": [
+    {
+      "sequence": 31,
+      "attempt_id": "interrupted:15",
+      "event_id": "aes_byte:site0054:stim157",
+      "transition": "attempt_started",
+      "utc": "2026-12-07T05:17:37.077352+00:00",
+      "details": "{}"
+    }
+  ]
+}

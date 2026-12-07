@@ -1,0 +1,266 @@
+{
+  "schema": "faultestimand.snapshot.v1",
+  "plan_sha256": "c99b48355744f450df74a8679e7c5a6b88b8f4cdd8e7a2531dec67be5d6373c4",
+  "endpoint_sha256": "0d6d9b4eb834a912bd4c5d7bd421bf67606894bb00b4870aeeecc7b07e08d3dd",
+  "execution_sha256": "8e2e1ae073d38efcf00d6e666a756f422d75fd1d1c513279e421100a7d0e1561",
+  "snapshot_sha256": "116c0d723c40cea92f5bb7546c09304d4e241f71a1f3124c28b14e1e65263990",
+  "records": [
+    {
+      "event_id": "aes_byte:site0677:stim134",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0017:stim234",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0365:stim073",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0421:stim091",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0374:stim235",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0608:stim227",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0327:stim157",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0284:stim230",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0237:stim200",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0545:stim230",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0109:stim075",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0573:stim152",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0620:stim197",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0213:stim255",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0234:stim091",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0112:stim054",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0551:stim020",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0545:stim137",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0308:stim018",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0027:stim080",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0586:stim129",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0372:stim083",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0482:stim194",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0352:stim219",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0259:stim029",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0473:stim122",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0403:stim179",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0542:stim022",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0223:stim221",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0331:stim053",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0562:stim160",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0633:stim019",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0569:stim198",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0215:stim170",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0597:stim021",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0422:stim048",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0048:stim059",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0431:stim174",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0388:stim170",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0086:stim246",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0606:stim104",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0072:stim211",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0565:stim179",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0459:stim112",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0498:stim178",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0557:stim132",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0548:stim167",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0002:stim011",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0008:stim082",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0677:stim171",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0164:stim026",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0670:stim036",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0394:stim052",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0649:stim150",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0458:stim150",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0324:stim197",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0116:stim119",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0150:stim021",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0474:stim127",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0462:stim103",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0591:stim224",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0650:stim195",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0086:stim159",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0279:stim030",
+      "outcome": "pass"
+    }
+  ],
+  "envelope_sha256": "0e3c354e82a2a045f5febea4b9cd3a38b2a270cf8a1ddedfa002d85196bbd316"
+}

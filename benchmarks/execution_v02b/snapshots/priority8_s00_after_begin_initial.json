@@ -1,0 +1,42 @@
+{
+  "schema": "faultestimand.snapshot.v1",
+  "plan_sha256": "fc0b29e4bf5412fca777f7fd2baf11ea3ac56894657fce4440e832f47373cc15",
+  "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+  "execution_sha256": "e52dd1d92fd18e313b8fa54a7a56b32f5043d40d0b6b7913c1fda0580a6c2878",
+  "snapshot_sha256": "41985c67b646849f4edaecbc7fe5df6eb9e243d3426fedc303ebcd1b4544e5fd",
+  "records": [
+    {
+      "event_id": "priority8:site0001:stim030",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0022:stim212",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0026:stim085",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0023:stim110",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0020:stim121",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0017:stim206",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0014:stim220",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0034:stim030",
+      "outcome": "fail"
+    }
+  ],
+  "envelope_sha256": "b61331ea378190f2deb1b54a87284bf6de434083d1b8f43d5dff8f5ed65213d6"
+}

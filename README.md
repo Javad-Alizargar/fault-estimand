@@ -1,8 +1,10 @@
 # FaultEstimand
 
-**Research alpha (0.0.1a1).** Fixed-plan analysis and randomized recovery of
-incomplete logical fault-injection campaigns. This is a feasibility prototype,
-not a physical radiation-reliability certificate or a finished journal release.
+**Research alpha (0.0.2a1).** Fixed-plan analysis and randomized recovery of
+incomplete logical fault-injection campaigns, with exact inference, provenance
+checks and a local event/attempt ledger. The repository contains reproducible
+computational studies; it is not a physical radiation-reliability certificate
+or a finished journal release.
 
 The workflow preserves a finite population, a fixed uniform sample without
 replacement, and a binary outcome definition. Planned events without a reliable
@@ -18,6 +20,16 @@ The tested environment is Python 3.12.10 on Windows.
 ```sh
 python -m pip install .
 python examples/quickstart.py
+python -m unittest discover -s tests -p test_exact.py -v
+python -m unittest discover -s tests -p test_campaign.py -v
+python -m unittest discover -s tests -p test_ledger.py -v
+```
+
+The full test discovery also includes analysis tests requiring SciPy. Install
+the numerical-analysis dependencies before running it:
+
+```sh
+python -m pip install -r requirements-comparator.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -42,6 +54,11 @@ print(report["population_failure_total_limits"])
 The integer limits refer to the total number of failures in all 20 population
 events. Dividing by 20 gives a population fraction. They do not estimate the
 probability of a physical radiation event.
+
+A fresh installed-wheel developer reproduction, including compatible census
+record import and wrong-ID/endpoint/engine refusals, is documented in
+[the sanitized receipt and replay instructions](docs/installed_reproduction_v02.md).
+It is disclosed AI-assisted verification, not an unfamiliar-human usability study.
 
 ## Real RTL pilot
 
@@ -114,27 +131,74 @@ completed subset as if it were the original uniform sample.
 
 ## Reproduce the exploratory calibration
 
+The expanded v0.2 study uses the two executed censuses, sample sizes 32–256,
+six incomplete-visibility mechanisms, explicit null controls, recovery budgets
+and incomplete recovery. It has 4,000 original Monte Carlo plans and 316,000
+paired scenario rows. Those rows are not independent campaigns. Full commands,
+environment separation and verification are in
+[REPRODUCE_V02.md](REPRODUCE_V02.md).
+
 ```sh
-python -m pip install -r analysis/requirements.txt
-python analysis/calibrate_census.py --census-dir pilot/results --output replay-new --repetitions 200
+python -m pip install -r requirements-comparator.txt
+python analysis/expanded_simulation.py --census-dir pilot/results --output replay-v02-new --repetitions 500
+python analysis/check_expanded_outputs.py --folder replay-v02-new
+python analysis/expanded_recovery_paths.py --cases replay-v02-new/paired_cases.csv.gz --census-dir pilot/results --output replay-v02-new/joint_paths
+python analysis/clarify_expanded_fields.py --source replay-v02-new --output replay-v02-new/clarified
 ```
 
-`replay-new` must not already exist. The experiment deliberately masks known
+The new output directories must not already exist. The experiment masks known
 census labels and replays recovery; it does not execute fresh recovery jobs.
-It compares the initial envelope, completion with the same recovered labels
-(both the common 97.5% base and a standalone 95% path guarantee),
-randomized recovery, complete-data reference, and an explicitly unsupported
-completed-only policy. This last policy is a stress control, not a defect claim
-about another package. Expected feasibility outputs are in `benchmarks/`.
-`analysis/plot_feasibility.py` generates plots from saved numerical results.
-Final manuscript artwork and the manuscript itself are maintained privately.
+Its main comparison is randomized-recovery joint95 versus standalone95
+completion using the **same observed labels**. The initial97.5 base and a
+complete-data95 reference have explicitly different roles. Width targets are
+precision qualifications, not circuit acceptance. Recovery can be wider; the
+data retain those cases. Do not select the narrower method after viewing results.
+
+Frozen outputs and their receipts are in `benchmarks/expanded_v02/`. The
+`clarified/` derivative supplies the field dictionary and effective bias
+denominators without changing any inference. In particular, the legacy
+`initial_resolved_fraction` is the failure fraction among observed outcomes,
+not the fraction of outcomes observed. Read the data README before plotting.
+The earlier 200-replicate pilot is preserved at `benchmarks/`; it is separate
+from the expanded study.
+
+The [width decomposition](docs/recovery_width_decomposition_v02.md) explains
+the paired result as recovery information minus the width cost of reserving
+error for recovery. Exact checks retain all 316,000 cases and report zero/full
+recovery boundaries separately. This is explanatory reanalysis, not permission
+to choose the narrowest observed interval after seeing results.
+
+`analysis/census_characterization.py` describes the actual circuit populations;
+`analysis/benchmark_exact.py` measures exact/float computation with recorded
+environment and shared-host limitations. The figure generator exports to a
+user-chosen directory. Publication artwork and the manuscript are maintained
+privately and are not bundled in this repository.
+
+## Execution ledger and controlled interruptions
+
+The SQLite adapter distinguishes logical events from execution attempts, binds
+endpoint/execution metadata and registers one recovery plan per ledger. See
+[`pilot/LEDGER_README.txt`](pilot/LEDGER_README.txt) for its API and limits.
+
+The corrected v02b process study is run with:
+
+```sh
+python pilot/interruption_study.py run --output execution-v02b-new --seeds 10 --sample-size 64
+```
+
+Its final receipt is pending at this documentation update. Earlier
+`execution_v02` and smoke artifacts are development history and must not be
+substituted as final evidence. The study kills only child processes it creates;
+it is not a power-loss, disk-corruption or concurrent-writer test. Recovery
+keeps the same event/oracle. A saved recovery-seed manifest supports replay;
+see the full reproduction guide.
 
 ## Established methods and current limits
 
 Statistical fault injection, confidence intervals, completion unions, double
 sampling and recovery with bounds are established. See [REFERENCES.md](REFERENCES.md).
-The candidate contribution is specialized execution and inference integration;
-novelty and practical impact remain under evaluation against existing tools.
+The contribution under evaluation is specialized execution and inference
+integration, with transparent limits and conventional comparators.
 No unfamiliar-human benefit, physical reliability improvement, journal
 acceptance, or archival DOI is claimed. Read the receipts for the exact scope
 of implemented tests and computational checks.

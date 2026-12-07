@@ -1,0 +1,266 @@
+{
+  "schema": "faultestimand.snapshot.v1",
+  "plan_sha256": "8be52b84cc41d888f578906d6a651da6a587e1911054318931255d60ab70dcdd",
+  "endpoint_sha256": "0d6d9b4eb834a912bd4c5d7bd421bf67606894bb00b4870aeeecc7b07e08d3dd",
+  "execution_sha256": "8e2e1ae073d38efcf00d6e666a756f422d75fd1d1c513279e421100a7d0e1561",
+  "snapshot_sha256": "dd7cdd019907ea94c893990d4f1b3ef4869876a81d2d70c6af29b8397e2657d4",
+  "records": [
+    {
+      "event_id": "aes_byte:site0381:stim222",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0238:stim208",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0198:stim062",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0012:stim199",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0259:stim130",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0366:stim249",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0018:stim134",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0041:stim142",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0618:stim142",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0195:stim135",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0343:stim103",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0133:stim070",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0382:stim044",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0530:stim252",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0553:stim106",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0470:stim250",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0272:stim062",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0207:stim228",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0619:stim007",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0113:stim177",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0527:stim198",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0374:stim092",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0523:stim022",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0490:stim236",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0601:stim129",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0111:stim183",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0335:stim183",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0172:stim122",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0159:stim013",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0597:stim053",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0082:stim104",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0509:stim226",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0240:stim203",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0270:stim200",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0418:stim105",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0133:stim006",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0236:stim220",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0545:stim002",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0280:stim115",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0597:stim105",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0076:stim088",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0506:stim014",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0482:stim182",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0570:stim178",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0327:stim070",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0543:stim007",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0005:stim117",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0041:stim102",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0499:stim078",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0679:stim132",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0065:stim099",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0463:stim110",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0031:stim251",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0475:stim087",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0665:stim072",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0573:stim236",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0411:stim124",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0555:stim077",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0618:stim181",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0183:stim226",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0396:stim247",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0226:stim055",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0240:stim132",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0632:stim142",
+      "outcome": "fail"
+    }
+  ],
+  "envelope_sha256": "5c6a0215fe3003bdb7d63033c766a7854626750e7602be724c2ab559e970ddaa"
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "faultestimand.snapshot.v1",
+  "plan_sha256": "642f1672f2572d93e50e79270597e88182ec28b0fb8f1b6edc2e6ad7bdac59bf",
+  "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+  "execution_sha256": "e52dd1d92fd18e313b8fa54a7a56b32f5043d40d0b6b7913c1fda0580a6c2878",
+  "snapshot_sha256": "a52a85a933d7bcbdac8178d6a76914e28526d269da1b4c290d6f355e520b062e",
+  "records": [
+    {
+      "event_id": "priority8:site0005:stim094",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0002:stim085",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0034:stim022",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0018:stim016",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0020:stim245",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0034:stim025",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0000:stim060",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0017:stim018",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0029:stim175",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0029:stim208",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0025:stim061",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0008:stim132",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0014:stim057",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0031:stim100",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0000:stim020",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0021:stim205",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0003:stim057",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0013:stim182",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0012:stim105",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0006:stim055",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0002:stim152",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0014:stim175",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0022:stim077",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0035:stim131",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0031:stim019",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0010:stim016",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0021:stim100",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0002:stim009",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0001:stim196",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0016:stim123",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0020:stim189",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0000:stim156",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0034:stim227",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0002:stim001",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0013:stim090",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0021:stim211",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0003:stim148",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0033:stim052",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0019:stim071",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0017:stim205",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0008:stim072",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0025:stim150",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0022:stim060",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0016:stim078",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0018:stim072",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0008:stim204",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0015:stim037",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0031:stim059",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0032:stim056",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0023:stim024",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0034:stim117",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0029:stim238",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0026:stim073",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0006:stim062",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0008:stim213",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0004:stim063",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0007:stim073",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0010:stim035",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0028:stim253",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0005:stim147",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0027:stim125",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0024:stim208",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "priority8:site0030:stim029",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "priority8:site0028:stim057",
+      "outcome": "fail"
+    }
+  ],
+  "envelope_sha256": "56788a74bdd7453c6324ba36481ff10657e689ee4f2740ed4eba09d880d9e350"
+}

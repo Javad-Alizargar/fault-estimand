@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "completed_utc": "2026-12-07T04:39:11.530300+00:00",
+  "source_sha256": "0f5b0ecf6428e18775bd5c63c1faea3723331d4589e55c09d5323a626211aa6e",
+  "original_hashes": {
+    "protocol.json": "50d07bea299d6c2eb8e876e80cbdda940ec5935cd35876687ca3b5ccc783c272",
+    "receipt.json": "88f97e01bc4f8910141406c17f0df9a5232c40c337b22a96051a5deded600317",
+    "paired_cases.csv.gz": "992a2af56687780911fa8c362c440b1563690c4fa025c6e56a5db7e1d09afd14",
+    "main_summary.csv": "8b7960d05225073a7bb581b5e6ccb46fb5c47707e9d7fb780faf345bd5ced630"
+  },
+  "originals_unchanged": true,
+  "inferential_values_changed": false,
+  "paired_case_rows": 316000,
+  "unique_initial_campaign_mask_cases": 28000,
+  "all_hidden_paired_rows": 0,
+  "all_hidden_unique_initial_cases": 0,
+  "bias_denominator_groups": 632,
+  "summary_rows": 2528,
+  "outputs": {
+    "bias_effective_replicates.csv": "b013cd56b3b8f5d0586ba6ad14f0f72d3e9e6039b969ea4e5fb02e601cef5c25",
+    "field_dictionary.json": "51876229c4849f8fdad113c6d311089b8931222ed51ac07cd02e9d6368e6a54f",
+    "initial_mask_status.csv": "b5ff7cbff639ddc0169bcafc6f0815b224cfc0c2bd855c8b18f404ef604c18ac",
+    "main_summary_clarified.csv": "54cc7357573c27e8512a4d423a7ae117161c1a3fff0214568462ce05b8702672",
+    "README.md": "c54be7cc9ed08398c4d6120794beb7c94af85be59f211f6ca69fd8eb01d48624"
+  }
+}

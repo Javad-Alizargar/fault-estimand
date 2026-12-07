@@ -1,0 +1,34 @@
+{
+  "schema": "faultestimand.joint_paths.exploratory.v02",
+  "created_utc": "2026-12-07T04:32:40.582844+00:00",
+  "scope": "Exploratory controlled initial-plus-recovery label replay; circuits and prior outcomes already known",
+  "original_cases_sha256": "992a2af56687780911fa8c362c440b1563690c4fa025c6e56a5db7e1d09afd14",
+  "main_protocol_sha256": "50d07bea299d6c2eb8e876e80cbdda940ec5935cd35876687ca3b5ccc783c272",
+  "n": 128,
+  "masks": [
+    "random30",
+    "failure_enriched",
+    "site_stratum"
+  ],
+  "recovery_fraction": "1/2",
+  "recovery_visibility": "complete",
+  "reveal_orders": [
+    "selection_order",
+    "failures_first",
+    "passes_first"
+  ],
+  "initial_error": ".025",
+  "recovery_error": ".025",
+  "whole_trajectory_error": ".05",
+  "precision_targets": [
+    "1/10",
+    "1/5",
+    "3/10"
+  ],
+  "monte_carlo_unit": "One original selected campaign and its fixed recovery set; alternative orders are paired, not independent samples",
+  "reporting_rule": "Every initial and recovery reveal is inspected; one all-look coverage indicator per campaign/order",
+  "qualification": "Precision width only; no hardware acceptance or conditional coverage guarantee",
+  "source_sha256": "8aed26710baf3ab934cfb8a65505bcfeb8dcc1b823f8a89d04b7eab296704c95",
+  "helper_sha256": "154237c49383d0d7b548f1f98d00f5b44db91923c1d384851cc1b597b1a79c41",
+  "engine_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec"
+}

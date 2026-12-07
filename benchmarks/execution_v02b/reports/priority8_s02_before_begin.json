@@ -1,0 +1,219 @@
+{
+  "initial": {
+    "status": "accepted_under_declared_fixed_plan",
+    "mode": "compatible_completion_envelope",
+    "plan_sha256": "f9066f3edfd4fe9f1e4eb8f22d5a7755277bd3d152d849e03e5193e94a089184",
+    "outcomes_sha256": "bca1a6dce17ab6302e254a7cd7cc095e8ac617a1ba1362085525f60bee763083",
+    "sample_size": 64,
+    "error_budget": {
+      "total": "1/20",
+      "initial": "1/40",
+      "recovery": "1/40"
+    },
+    "counts": {
+      "failures": 7,
+      "passes": 3,
+      "unresolved": 54
+    },
+    "simultaneous_scope": "Every reveal time within this same fixed selected set; not adaptive addition of new IDs",
+    "population_size": 9216,
+    "population_failure_total_limits": [
+      363,
+      9146
+    ],
+    "failure_fraction_limits_exact": [
+      "121/3072",
+      "4573/4608"
+    ],
+    "failure_fraction_limits_display": [
+      0.039388020833333336,
+      0.9924045138888888
+    ],
+    "nominal_error_allowance": "1/40",
+    "guarantee": "Marginal over the declared probability sampling design, not conditional on the observed missingness pattern",
+    "limitations": [
+      "Correct deterministic labels and fixed population/endpoint required",
+      "No physical radiation-rate, mission-risk or human-usability inference",
+      "A saved seed/hash cannot prove independence from unseen or previously inspected outcomes"
+    ]
+  },
+  "initial_joint": {
+    "status": "accepted_under_declared_two_stage_plan",
+    "mode": "randomized_recovery_projection",
+    "plan_sha256": "f9066f3edfd4fe9f1e4eb8f22d5a7755277bd3d152d849e03e5193e94a089184",
+    "recovery_sha256": "7ed732db0accc0cbd827f243e51a37c21a28c0be22d4ece7be3fa51446391722",
+    "initial_outcomes_sha256": "bca1a6dce17ab6302e254a7cd7cc095e8ac617a1ba1362085525f60bee763083",
+    "recovery_outcomes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "error_budget": {
+      "total": "1/20",
+      "initial": "1/40",
+      "recovery": "1/40"
+    },
+    "simultaneous_scope": "Initial and single recovery reveal paths under the error split fixed in the original plan",
+    "initial_counts": {
+      "failures": 7,
+      "passes": 3,
+      "unresolved": 54
+    },
+    "recovery_counts": {
+      "failures": 0,
+      "passes": 0,
+      "unresolved": 16
+    },
+    "population_size": 9216,
+    "population_failure_total_limits": [
+      363,
+      9146
+    ],
+    "failure_fraction_limits_exact": [
+      "121/3072",
+      "4573/4608"
+    ],
+    "failure_fraction_limits_display": [
+      0.039388020833333336,
+      0.9924045138888888
+    ],
+    "nominal_error_allowance": "1/20",
+    "guarantee": "Marginal over the declared probability sampling design, not conditional on the observed missingness pattern",
+    "limitations": [
+      "Correct deterministic labels and fixed population/endpoint required",
+      "No physical radiation-rate, mission-risk or human-usability inference",
+      "A saved seed/hash cannot prove independence from unseen or previously inspected outcomes"
+    ]
+  },
+  "after_recovery": {
+    "status": "accepted_under_declared_fixed_plan",
+    "mode": "compatible_completion_envelope",
+    "plan_sha256": "f9066f3edfd4fe9f1e4eb8f22d5a7755277bd3d152d849e03e5193e94a089184",
+    "outcomes_sha256": "935ebde404590eb6dfe017e5f0e4614f85c115c67425d48f2326c061a436872e",
+    "sample_size": 64,
+    "error_budget": {
+      "total": "1/20",
+      "initial": "1/40",
+      "recovery": "1/40"
+    },
+    "counts": {
+      "failures": 19,
+      "passes": 7,
+      "unresolved": 38
+    },
+    "simultaneous_scope": "Every reveal time within this same fixed selected set; not adaptive addition of new IDs",
+    "population_size": 9216,
+    "population_failure_total_limits": [
+      1630,
+      8853
+    ],
+    "failure_fraction_limits_exact": [
+      "815/4608",
+      "2951/3072"
+    ],
+    "failure_fraction_limits_display": [
+      0.17686631944444445,
+      0.9606119791666666
+    ],
+    "nominal_error_allowance": "1/40",
+    "guarantee": "Marginal over the declared probability sampling design, not conditional on the observed missingness pattern",
+    "limitations": [
+      "Correct deterministic labels and fixed population/endpoint required",
+      "No physical radiation-rate, mission-risk or human-usability inference",
+      "A saved seed/hash cannot prove independence from unseen or previously inspected outcomes"
+    ]
+  },
+  "after_recovery_joint": {
+    "status": "accepted_under_declared_two_stage_plan",
+    "mode": "randomized_recovery_projection",
+    "plan_sha256": "f9066f3edfd4fe9f1e4eb8f22d5a7755277bd3d152d849e03e5193e94a089184",
+    "recovery_sha256": "7ed732db0accc0cbd827f243e51a37c21a28c0be22d4ece7be3fa51446391722",
+    "initial_outcomes_sha256": "bca1a6dce17ab6302e254a7cd7cc095e8ac617a1ba1362085525f60bee763083",
+    "recovery_outcomes_sha256": "76844fc99cc38273b0965c5102599d5b723c54ddbf2ad6cfc26171b0a71c2e9b",
+    "error_budget": {
+      "total": "1/20",
+      "initial": "1/40",
+      "recovery": "1/40"
+    },
+    "simultaneous_scope": "Initial and single recovery reveal paths under the error split fixed in the original plan",
+    "initial_counts": {
+      "failures": 7,
+      "passes": 3,
+      "unresolved": 54
+    },
+    "recovery_counts": {
+      "failures": 12,
+      "passes": 4,
+      "unresolved": 0
+    },
+    "population_size": 9216,
+    "population_failure_total_limits": [
+      3557,
+      8763
+    ],
+    "failure_fraction_limits_exact": [
+      "3557/9216",
+      "2921/3072"
+    ],
+    "failure_fraction_limits_display": [
+      0.3859592013888889,
+      0.9508463541666666
+    ],
+    "nominal_error_allowance": "1/20",
+    "guarantee": "Marginal over the declared probability sampling design, not conditional on the observed missingness pattern",
+    "limitations": [
+      "Correct deterministic labels and fixed population/endpoint required",
+      "No physical radiation-rate, mission-risk or human-usability inference",
+      "A saved seed/hash cannot prove independence from unseen or previously inspected outcomes"
+    ]
+  },
+  "final": {
+    "status": "accepted_under_declared_fixed_plan",
+    "mode": "compatible_completion_envelope",
+    "plan_sha256": "f9066f3edfd4fe9f1e4eb8f22d5a7755277bd3d152d849e03e5193e94a089184",
+    "outcomes_sha256": "2461f9396ed2b6b5499c6687884f1d0ade1023ecf752b446249199d7a8f56f95",
+    "sample_size": 64,
+    "error_budget": {
+      "total": "1/20",
+      "initial": "1/40",
+      "recovery": "1/40"
+    },
+    "counts": {
+      "failures": 40,
+      "passes": 24,
+      "unresolved": 0
+    },
+    "simultaneous_scope": "Every reveal time within this same fixed selected set; not adaptive addition of new IDs",
+    "population_size": 9216,
+    "population_failure_total_limits": [
+      4406,
+      6977
+    ],
+    "failure_fraction_limits_exact": [
+      "2203/4608",
+      "6977/9216"
+    ],
+    "failure_fraction_limits_display": [
+      0.4780815972222222,
+      0.7570529513888888
+    ],
+    "nominal_error_allowance": "1/40",
+    "guarantee": "Marginal over the declared probability sampling design, not conditional on the observed missingness pattern",
+    "limitations": [
+      "Correct deterministic labels and fixed population/endpoint required",
+      "No physical radiation-rate, mission-risk or human-usability inference",
+      "A saved seed/hash cannot prove independence from unseen or previously inspected outcomes"
+    ]
+  },
+  "standalone95_limits": {
+    "initial": [
+      418,
+      9125
+    ],
+    "after_recovery": [
+      1746,
+      8798
+    ],
+    "final": [
+      4567,
+      6843
+    ]
+  },
+  "final_matches_uninterrupted_numeric_report": true
+}

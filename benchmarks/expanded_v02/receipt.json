@@ -1,0 +1,103 @@
+{
+  "schema": "faultestimand.expanded.receipt.v02",
+  "status": "completed",
+  "completed_utc": "2026-12-07T04:32:28.537559+00:00",
+  "scope": "Exploratory sensitivity/calibration; known circuits and prior outcomes; not confirmatory",
+  "protocol_sha256": "50d07bea299d6c2eb8e876e80cbdda940ec5935cd35876687ca3b5ccc783c272",
+  "source_sha256": "154237c49383d0d7b548f1f98d00f5b44db91923c1d384851cc1b597b1a79c41",
+  "engine_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "scipy": "1.16.3",
+    "numpy": "2.5.5"
+  },
+  "inputs": [
+    {
+      "circuit": "priority8",
+      "N": 9216,
+      "K": 5536,
+      "sha256": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc"
+    },
+    {
+      "circuit": "aes_byte",
+      "N": 178432,
+      "K": 25940,
+      "sha256": "d8e20cae693cee0dbcdf5d169189eaad06fe70691b10819efd3e96f33121324c"
+    }
+  ],
+  "repetitions": 500,
+  "paired_cases": 316000,
+  "alpha_cases": 20000,
+  "reveal_paths": 16000,
+  "elapsed_seconds": 371.1300511000445,
+  "timings": [
+    {
+      "circuit": "priority8",
+      "main_exact_precompute_seconds": 56.21424539992586,
+      "split_precompute_seconds": 5.408620600006543
+    },
+    {
+      "circuit": "aes_byte",
+      "main_exact_precompute_seconds": 122.92867739999201,
+      "split_precompute_seconds": 14.562996699940413
+    }
+  ],
+  "endpoint_pair_cache": {
+    "hits": 5874654,
+    "misses": 28963,
+    "maxsize": null,
+    "currsize": 28963
+  },
+  "production_tail_cache": {
+    "hits": 58735,
+    "misses": 187875,
+    "maxsize": 100000,
+    "currsize": 100000
+  },
+  "main_gates": {
+    "groups": 2528,
+    "coverage_gate_failures": 0,
+    "minimum_observed_coverage": 0.938,
+    "mc_gate": "one-sided binomial undercoverage test; Bonferroni .01 across exported groups"
+  },
+  "alpha_gates": {
+    "groups": 40,
+    "coverage_gate_failures": 0,
+    "minimum_observed_coverage": 0.996,
+    "mc_gate": "one-sided binomial undercoverage test; Bonferroni .01 across exported groups"
+  },
+  "finite_gates": {
+    "conditions": 240,
+    "failed_gates": 0,
+    "equality_N80_n1_x0_alpha025": [
+      0,
+      78
+    ]
+  },
+  "outputs": {
+    "alpha_split_cases.csv.gz": "784a7d0986c622acfd7be1b3d66e6b8e71bb07a6f7c032f03dcee094cd482eb0",
+    "alpha_split_decisions.csv": "d631b8d00e41f7d3b1c78f4e64182ed5fa90f4c1407bac73f596ed0f685c3477",
+    "alpha_split_precision.csv": "a4355067275159a4009e76c38f111803799e70d4189da3a42e35d137eb940760",
+    "alpha_split_summary.csv": "f78a5ba1834070970ec7aef50ea3eaf02559e015ce8dd40a1e85331a07004512",
+    "finite_population_exact.csv": "3eb67a48dbe360b4b7405a65bf1ca0ca928ac2f1379861900d141a5bd7bd6a42",
+    "main_decisions.csv": "6fc20df45940db6b1f1dca3f96e4a882ffafb6de5eed013ec6ec7b5c05584e1d",
+    "main_precision.csv": "d8f367f7ea3cd14ad9737db2bc850d84b263680930475283dba98e1954397bc2",
+    "main_summary.csv": "8b7960d05225073a7bb581b5e6ccb46fb5c47707e9d7fb780faf345bd5ced630",
+    "paired_cases.csv.gz": "992a2af56687780911fa8c362c440b1563690c4fa025c6e56a5db7e1d09afd14",
+    "protocol.json": "50d07bea299d6c2eb8e876e80cbdda940ec5935cd35876687ca3b5ccc783c272",
+    "README.md": "417c66681212064ab6d1bd34844e9d8c6090d31eeb3908cf4ee4aa4ceb08e660",
+    "reveal_path_details.csv.gz": "811f11b000b6d30096216f12d12d29b298c638893726b27ca3fbb0ed4862ac6a",
+    "reveal_path_summary.csv": "bb99c8b6ef6971454d8dc096c5b3bfe6fd0b696ab26ff7c2d2508b52c77dbe90",
+    "reveal_paths.csv.gz": "66c50e496733a9d3f4a509735cbf512b245bf7dc521b7aa952d751e9122bd130"
+  },
+  "limitations": [
+    "No natural missingness measurement",
+    "No physical radiation or timing claim",
+    "No unfamiliar-human evidence",
+    "No selection of favourable alpha split after results",
+    "Pointwise Monte Carlo intervals are not simultaneous across the grid",
+    "Recovery trials are replayed labels, not new process executions",
+    "Multiple prespecified r and alpha choices are sensitivity cases, not permission for adaptive post-outcome selection",
+    "A complete-data reference has additional labels and is not a same-information comparator"
+  ]
+}

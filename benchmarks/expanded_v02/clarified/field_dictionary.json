@@ -1,0 +1,39 @@
+{
+  "initial_resolved_fraction": {
+    "legacy_file": "paired_cases.csv.gz",
+    "actual_definition": "initial_failures / (n - initial_unknown)",
+    "precise_name": "initial_complete_case_failure_fraction",
+    "not_definition": "This is NOT the fraction of selected scenarios with observed outcomes",
+    "missing_rule": "Empty when all selected outcomes are hidden"
+  },
+  "initial_observed_fraction": {
+    "derived_definition": "(n - initial_unknown) / n",
+    "available_in": "clarified/initial_mask_status.csv"
+  },
+  "resolved_only_bias": {
+    "definition": "Mean initial complete-case failure fraction minus census failure fraction over replicates where n>initial_unknown",
+    "denominator": "bias_effective_replicates in main_summary_clarified.csv",
+    "qualification": "Conditional descriptive bias when undefined all-hidden cases exist; no blanket validity under selective missingness"
+  },
+  "mean_gain": {
+    "definition": "Mean same-label95 width minus randomized-recovery95 width",
+    "scope": "The identical paired case attribute is repeated on each method row. Plot once per case or use only the recovery method row."
+  },
+  "mean_unknown": {
+    "definition": "Mean initial unresolved planned scenario count",
+    "scope": "Case attribute shared across method rows"
+  },
+  "mean_recovery_n": {
+    "definition": "Mean planned size of the frozen randomized recovery sample",
+    "scope": "Case attribute, not the cost of each comparison method and not measured walltime"
+  },
+  "mean_recovery_v": {
+    "definition": "Mean unresolved count inside the frozen recovery sample",
+    "scope": "Case attribute shared across method rows"
+  },
+  "undercoverage_familywise_gate_failed": {
+    "definition": "One-sided binomial undercoverage screen at .01 divided by the number of groups in that exported family",
+    "scope": "Main and alpha-split families are adjusted separately; this is not a single global .01 guarantee across both families"
+  },
+  "publication_rule": "Original files are preserved. This derivative clarifies labels and denominators without changing confidence limits, widths, coverage or inference."
+}

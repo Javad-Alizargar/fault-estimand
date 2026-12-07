@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "completed_utc": "2026-12-07T04:32:57.408202+00:00",
+  "source_sha256": "0079f0d9bd31651133c3080a54b8c67cfa1951753e5a014d27a40544fa4385ae",
+  "main_receipt_sha256": "88f97e01bc4f8910141406c17f0df9a5232c40c337b22a96051a5deded600317",
+  "cases_checked": 316000,
+  "summary_groups_checked": 2528,
+  "production_spotchecks": 32,
+  "absolute_summary_tolerance": 1e-12,
+  "recovery_wider_scenarios": 218379,
+  "recovery_narrower_scenarios": 97435,
+  "equal_width_scenarios": 186,
+  "interpretation": "Counts of grid scenarios, not independent campaigns or probabilities for an external deployment",
+  "checks": [
+    "All original receipt artifact hashes",
+    "All case count identities and paired gains",
+    "Every main summary mean coverage and tail miss count",
+    "All groups retain full repetition count; no outcome-dependent null filtering",
+    "Systematic direct production-engine spotchecks"
+  ],
+  "limitations": [
+    "This is a data/summary reconciliation, not an independent new proof of the inference theory",
+    "Pointwise Monte Carlo intervals and decision/precision summaries are not recomputed by this script"
+  ]
+}

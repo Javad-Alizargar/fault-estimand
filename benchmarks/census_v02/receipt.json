@@ -1,0 +1,20 @@
+{
+  "scope": "Descriptive census quantities, no inferential sampling or physical reliability claim",
+  "inputs": {
+    "results\\priority8_events.csv.gz": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc",
+    "results\\priority8_sites.json": "533eaf793fe61202dc0384906a4e4679b818f7e9ddda15864b2aae83aea00658",
+    "results\\aes_byte_events.csv.gz": "d8e20cae693cee0dbcdf5d169189eaad06fe70691b10819efd3e96f33121324c",
+    "results\\aes_byte_sites.json": "bd25ca035ed243b9959e8057a22c402413cc58b185f13570b6e577d92e556462"
+  },
+  "fanout_definition": "Count downstream input pins plus observed output pins; not physical fanout load",
+  "depth_definition": "Longest path of primitive cells from primary inputs in the synthesized static DAG",
+  "uncertainty": "No sampling CI on fully enumerated census fractions; model/implementation validity remains conditional",
+  "script_sha256": "c4762969b10b8e34d179461da3a0c8668e8c2ca7c6a17bf74bb12e49d666f961",
+  "outputs": {
+    "census_overview.csv": "0bf6fa01757b122617162bb24480ad8d9ce9c4d9f7aebad1a68f38ae0c44dc45",
+    "hamming_distribution.csv": "ced325b1d0cf4cf09e4e45b044fff153c28cc7779419c78ded20cd0d549e3b7f",
+    "primitive_metrics.csv": "ce7b9e6db623d859e145e4ad2d78f4151579c3d1c24ac82d7ec58da0baca1607",
+    "site_metrics.csv": "0a56fc8b660e7d2bfde5e1c955c2eb93a8697a0d29487eabdea08c96af165a6b",
+    "stimulus_metrics.csv": "59e55c24d0d3aa038424f470fc43a6ac7b884d9c44ab5389d71c16dd1c55c8d4"
+  }
+}

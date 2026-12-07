@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "completed_utc": "2026-12-07T04:47:12.624278+00:00",
+  "source_sha256": "6043cbc1aa16d68fb4fb6a836b494cf444920152fe9346d094bd9e0229fceacc",
+  "absolute_numeric_tolerance": 1e-12,
+  "census_identities": [
+    {
+      "circuit": "priority8",
+      "values": {
+        "census_fraction": 0.6006944444444444,
+        "mean_site_fraction": 0.6006944444444444,
+        "mean_stimulus_fraction": 0.6006944444444444,
+        "site_weighted_primitive_fraction": 0.6006944444444444,
+        "event_weighted_primitive_fraction": 0.6006944444444444,
+        "one_minus_zero_hamming": 0.6006944444444444,
+        "site_weighted_depth_means": 0.6006944444444444
+      },
+      "max_absolute_discrepancy": 0.0,
+      "mean_hamming_distance_over_all_events": 0.8842230902777778,
+      "pass_all": true
+    },
+    {
+      "circuit": "aes_byte",
+      "values": {
+        "census_fraction": 0.14537751076040173,
+        "mean_site_fraction": 0.14537751076040173,
+        "mean_stimulus_fraction": 0.1453775107604017,
+        "site_weighted_primitive_fraction": 0.14537751076040173,
+        "event_weighted_primitive_fraction": 0.14537751076040173,
+        "one_minus_zero_hamming": 0.14537751076040173,
+        "site_weighted_depth_means": 0.14537751076040173
+      },
+      "max_absolute_discrepancy": 2.7755575615628914e-17,
+      "mean_hamming_distance_over_all_events": 0.16259415351506457,
+      "pass_all": true
+    }
+  ],
+  "raw_paired_cases_scanned": 316000,
+  "original_complete_plans": 4000,
+  "original_all_look_flags_checked": 16000,
+  "original_final_detail_limits_checked": 96,
+  "joint_all_look_flags_checked": 9000,
+  "timing_rows": 300,
+  "log_axis_walltime_checks": {
+    "cold_wall_ms": {
+      "minimum": 0.3227,
+      "nonpositive": 0
+    },
+    "warm_wall_ms": {
+      "minimum": 0.00885,
+      "nonpositive": 0
+    }
+  },
+  "zero_cpu_time_rows": 161,
+  "cpu_zeros_retained": true,
+  "tail_error_counts": [
+    {
+      "N": 9216,
+      "total": 85,
+      "positive_errors": 75,
+      "exact_zero_errors": 10,
+      "maximum_absolute_error": 2.886762587715407e-17,
+      "tail_decision_mismatches": 0
+    },
+    {
+      "N": 178432,
+      "total": 85,
+      "positive_errors": 75,
+      "exact_zero_errors": 10,
+      "maximum_absolute_error": 5.467908922606508e-13,
+      "tail_decision_mismatches": 0
+    }
+  ],
+  "input_receipts": {
+    "census_v02\\receipt.json": "37f7d768cd849467dea3f829e6b79e090d0487dd769d118719e0b0c23eeb0c1b",
+    "runtime_v02\\receipt.json": "653a052e390e99427fa51f5c4826fc5f8822217cb6e657b0d67ed6573a0dfbe0",
+    "expanded_v02\\receipt.json": "88f97e01bc4f8910141406c17f0df9a5232c40c337b22a96051a5deded600317",
+    "expanded_v02\\joint_paths\\receipt.json": "8e8529e5d0408c070ad7069c51f43025638638c80b70ab4d6286bcb13e290028"
+  },
+  "notes": [
+    "No inferential or descriptive source file was changed",
+    "Depth means are weighted by sites before comparing to the global site mean",
+    "Hamming distance is averaged over all events, including unchanged outputs",
+    "Nested-path all-look equality is an identity check, not independent extra coverage evidence",
+    "CPU quantization zeros are retained; plotted logarithmic walltime quantities were all positive",
+    "Plot timing bands pool tested count values and repetitions; they are not confidence intervals"
+  ]
+}

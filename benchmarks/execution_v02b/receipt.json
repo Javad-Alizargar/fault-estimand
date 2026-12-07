@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-07T05:22:08.031531+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "sqlite": "3.49.1",
+  "journal_mode": "DELETE",
+  "synchronous": "FULL",
+  "actual_killed_processes": 80,
+  "clean_campaigns": 20,
+  "final_label_comparisons": 5120,
+  "recovery_label_comparisons": 1280,
+  "final_label_disagreements": 0,
+  "recovery_label_disagreements": 0,
+  "expected_refusals": 140,
+  "observed_refusals": 140,
+  "alternative_recovery_refusals": 80,
+  "final_numeric_reports_matched": 80,
+  "total_lost_evaluated_jobs": 20,
+  "total_infrastructure_unknown_attempts": 40,
+  "elapsed_seconds": 2219.9050637000473,
+  "source_hashes": {
+    "interruption_study.py": "ed835417d55adc5dcb2677e5380808a63a06ccf6e78cd5acb0d05af112b4f7ee",
+    "ledger.py": "27e321fba221d30af02ab064ebb8de4c0c5eed488d2e17e45884d38ea6e16945",
+    "campaign.py": "44782203b6e71256415bbc0e309a3000cb9b60c86020d9c673a3a4b7ac5eb9c2",
+    "exact.py": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+    "campaign_worker.py": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+    "run_census.py": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+  },
+  "specifications_sha256": "36764e858b0f5e918d2e8d4de72953fe31fad9f4365750339be041d2e71fc872",
+  "limitations": [
+    "natural missingness",
+    "power-loss durability",
+    "storage corruption",
+    "cross-platform validation",
+    "runtime advantage",
+    "human usability",
+    "physical radiation response"
+  ],
+  "comparator": "Same selected event IDs and independent golden oracle under uninterrupted execution; not a claim that general SQLite or existing FI managers lack durability.",
+  "outputs": {
+    "clean_labels.csv": "6797b8031128e3a218c8728130aacd731a1e7787e20047a096c30f62681c86bb",
+    "execution_cases.csv": "88735208a133331dc3b792d6668bbda82e0fdab3f74c69f71b5bfed64178d917",
+    "inference_snapshots.csv": "e20c59db1bdb4b75310b203dc903c16621c831c0e0e1a1b4fb1ea1082ff41e68",
+    "negative_controls.csv": "112223b132eb3cdf083caf0572e6074638b31f7b7caf5b14f9a8a291ff4a0319",
+    "recovery_seed_manifest.json": "980be4a082d9e79d023539f34130009eeb1992d73e8fcae15b7418e24c76d70b",
+    "specification.json": "36764e858b0f5e918d2e8d4de72953fe31fad9f4365750339be041d2e71fc872",
+    "worker_runs.jsonl": "777c87623dfb57242ba68152fa7569c5c2846b532e0a9cfde6619b8b1f1fd9c2"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "faultestimand.snapshot.v1",
+  "plan_sha256": "676e89bbde60ede405545ebbfce752a98f9c437197c37275858c9b904631a5b3",
+  "endpoint_sha256": "0d6d9b4eb834a912bd4c5d7bd421bf67606894bb00b4870aeeecc7b07e08d3dd",
+  "execution_sha256": "8e2e1ae073d38efcf00d6e666a756f422d75fd1d1c513279e421100a7d0e1561",
+  "snapshot_sha256": "fe2e34d094b6e2e945f56e1cb5be42f926dc83e2ec6b234a77f51471e6610843",
+  "records": [
+    {
+      "event_id": "aes_byte:site0514:stim206",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0407:stim179",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0395:stim248",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0327:stim005",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0308:stim022",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0323:stim154",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0323:stim218",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0320:stim175",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0000:stim162",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0500:stim072",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0639:stim199",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0284:stim050",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0059:stim239",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0118:stim045",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0254:stim114",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0346:stim012",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0432:stim125",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0440:stim163",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0105:stim075",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0027:stim185",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0691:stim221",
+      "outcome": "fail"
+    },
+    {
+      "event_id": "aes_byte:site0237:stim064",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0275:stim060",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0501:stim005",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0499:stim127",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0469:stim243",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0234:stim247",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0165:stim226",
+      "outcome": "pass"
+    },
+    {
+      "event_id": "aes_byte:site0219:stim056",
+      "outcome": "pass"
+    }
+  ],
+  "envelope_sha256": "74ac5471ce143977cbccc7cb5f7a7f3e63202083ab8af14537e4c9aacffd5cd9"
+}

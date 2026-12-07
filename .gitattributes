@@ -1,0 +1,3 @@
+# Scientific receipts bind raw source/input bytes across operating systems.
+# Preserve checked-in bytes; do not normalize existing frozen files.
+* -text

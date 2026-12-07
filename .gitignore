@@ -9,3 +9,10 @@ __pycache__/
 build/
 dist/
 *.egg-info/
+# Superseded development runs; abrupt-worker-kill claims were invalid.
+benchmarks/execution_v02/
+benchmarks/execution_v02_smoke/
+benchmarks/execution_v02_smoke02/
+benchmarks/execution_v02b_smoke/
+benchmarks/execution_v02b_replaycheck/
+benchmarks/execution_v02b_replay_verification.json

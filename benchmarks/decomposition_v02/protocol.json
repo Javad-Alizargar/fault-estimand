@@ -1,0 +1,26 @@
+{
+  "schema": "faultestimand.width_decomposition.protocol.v02",
+  "frozen_utc": "2026-12-07T05:07:02.194193+00:00",
+  "status": "Post hoc explanatory analysis of existing exploratory outputs; no new observations",
+  "formulas": {
+    "restriction_gain": "W25-Wrec",
+    "budget_cost": "W25-W50",
+    "net_gain": "W50-Wrec=restriction_gain-budget_cost"
+  },
+  "alpha_base": ".025",
+  "alpha_standalone": ".05",
+  "checks": [
+    "Integer endpoints match frozen same-label95 output",
+    "Restriction gain and budget cost nonnegative",
+    "Exact integer additive identity on every case",
+    "All row and summary counts retain their original denominators"
+  ],
+  "worked_case_selection": "First saved priority8 n128 complete-visibility row matching F+ half-recovery positive gain; R10 half-recovery negative gain; F+ r0,u>0 zero-information. Selection is explanatory and post hoc, not a random or optimized result.",
+  "inputs": {
+    "paired_cases.csv.gz": "992a2af56687780911fa8c362c440b1563690c4fa025c6e56a5db7e1d09afd14",
+    "main_summary.csv": "8b7960d05225073a7bb581b5e6ccb46fb5c47707e9d7fb780faf345bd5ced630",
+    "receipt.json": "88f97e01bc4f8910141406c17f0df9a5232c40c337b22a96051a5deded600317"
+  },
+  "source_sha256": "fa4f64e6e7f601a476e6b95c8fa19cf697601bfbf82ad102c41d1046ff588b13",
+  "engine_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec"
+}

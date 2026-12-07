@@ -1,0 +1,48 @@
+{
+  "expected": [
+    9,
+    0,
+    9
+  ],
+  "actual": [
+    9,
+    0,
+    9
+  ],
+  "target_event": {
+    "event_id": "aes_byte:site0689:stim024",
+    "selected_order": 8,
+    "verdict": "fail",
+    "payload": "{\"circuit\":\"aes_byte\",\"faulted_output\":141,\"golden_output\":173,\"site_id\":689,\"stimulus\":24}",
+    "committed_attempt": "interrupted:8"
+  },
+  "target_attempts": [
+    {
+      "attempt_id": "interrupted:8",
+      "event_id": "aes_byte:site0689:stim024",
+      "state": "verified_fail",
+      "started_utc": "2026-12-07T05:19:55.354917+00:00",
+      "finished_utc": "2026-12-07T05:19:55.453724+00:00",
+      "reason": null,
+      "payload": "{\"circuit\":\"aes_byte\",\"faulted_output\":141,\"golden_output\":173,\"site_id\":689,\"stimulus\":24}"
+    }
+  ],
+  "target_transitions": [
+    {
+      "sequence": 17,
+      "attempt_id": "interrupted:8",
+      "event_id": "aes_byte:site0689:stim024",
+      "transition": "attempt_started",
+      "utc": "2026-12-07T05:19:55.356986+00:00",
+      "details": "{}"
+    },
+    {
+      "sequence": 18,
+      "attempt_id": "interrupted:8",
+      "event_id": "aes_byte:site0689:stim024",
+      "transition": "verdict_committed",
+      "utc": "2026-12-07T05:19:55.453724+00:00",
+      "details": "{\"outcome\":\"fail\",\"payload_sha256\":\"dfcb751fff23ca0a7d6f6362a60cfb2c3f70ea07609f7ca15ec52e4e5ecbd3e4\"}"
+    }
+  ]
+}

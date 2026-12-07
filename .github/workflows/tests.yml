@@ -12,5 +12,34 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m pip install .
-      - run: python -m unittest discover -s tests -v
+      - run: python -m unittest discover -s tests -p test_exact.py -v
+      - run: python -m unittest discover -s tests -p test_campaign.py -v
+      - run: python -m unittest discover -s tests -p test_ledger.py -v
       - run: python examples/quickstart.py
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install . scipy==1.16.3 numpy==2.3.2
+      - run: python -m unittest discover -s tests -v
+  interruption:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install .
+      - run: python pilot/interruption_study.py run --output interruption-ci --seeds 1 --sample-size 64
+      - run: python pilot/check_execution.py --run interruption-ci --output interruption-ci-verification.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interruption-${{ matrix.os }}
+          path: interruption-ci/

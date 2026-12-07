@@ -1,0 +1,77 @@
+{
+  "status": "pass",
+  "completed_utc": "2026-12-07T05:19:03.144235+00:00",
+  "scope": "Arithmetic exposition of three post hoc selected existing traces; no new observations",
+  "source_sha256": "128f1d981a290edeea97248011be5bf92240ce51351bde3cab74b0e8383a0fed",
+  "engine_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+  "input_sha256": "146cd8b639a2b75cb7792d193bf32b018fcc0dfb05c63fe34b371bd0a5a27123",
+  "parent_receipt_sha256": "46cb4fe1464c0ebc01d8ddebc5705c132277de36342a00522dee82f026f54cc1",
+  "steps": {
+    "budget_cost_exceeds_information_gain": {
+      "N": 9216,
+      "n": 128,
+      "f": 71,
+      "u": 14,
+      "r": 7,
+      "z": 6,
+      "v": 0,
+      "inner_population_failure_limits": [
+        7,
+        13
+      ],
+      "original_sample_failure_count_limits": [
+        78,
+        84
+      ],
+      "outer_population_failure_limits": [
+        4677,
+        6891
+      ],
+      "method": "Inner incomplete hypergeometric interval at error.025, then original-sample outer endpoints at error.025"
+    },
+    "zero_recovery_information": {
+      "N": 9216,
+      "n": 128,
+      "f": 22,
+      "u": 65,
+      "r": 0,
+      "z": 0,
+      "v": 0,
+      "inner_population_failure_limits": [
+        0,
+        65
+      ],
+      "original_sample_failure_count_limits": [
+        22,
+        87
+      ],
+      "outer_population_failure_limits": [
+        961,
+        7086
+      ],
+      "method": "Inner incomplete hypergeometric interval at error.025, then original-sample outer endpoints at error.025"
+    },
+    "information_gain_exceeds_budget_cost": {
+      "N": 9216,
+      "n": 128,
+      "f": 22,
+      "u": 65,
+      "r": 33,
+      "z": 30,
+      "v": 0,
+      "inner_population_failure_limits": [
+        51,
+        62
+      ],
+      "original_sample_failure_count_limits": [
+        73,
+        84
+      ],
+      "outer_population_failure_limits": [
+        4315,
+        6891
+      ],
+      "method": "Inner incomplete hypergeometric interval at error.025, then original-sample outer endpoints at error.025"
+    }
+  }
+}

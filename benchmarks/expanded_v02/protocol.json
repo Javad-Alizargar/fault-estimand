@@ -1,0 +1,150 @@
+{
+  "schema": "faultestimand.expanded.exploratory.v02",
+  "created_utc": "2026-12-07T04:26:17.452443+00:00",
+  "status": "Exploratory sensitivity/calibration; known circuits and prior outcomes; not confirmatory",
+  "repetitions": 500,
+  "sample_sizes": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "masks": [
+    "random10",
+    "random30",
+    "random50",
+    "failure_enriched",
+    "pass_enriched",
+    "site_stratum",
+    "complete_control"
+  ],
+  "initial_mask_parameters": {
+    "random10": 0.1,
+    "random30": 0.3,
+    "random50": 0.5,
+    "failure_enriched": {
+      "failure": 0.8,
+      "pass": 0.1
+    },
+    "pass_enriched": {
+      "failure": 0.1,
+      "pass": 0.8
+    },
+    "site_stratum": "site_id modulo 3 equals zero",
+    "complete_control": "none hidden"
+  },
+  "recovery_fractions": [
+    "0",
+    "1/4",
+    "1/2",
+    "1"
+  ],
+  "recovery_rounding": "ceiling(u*fraction)",
+  "recovery_masks": [
+    "complete",
+    "random25",
+    "random50",
+    "failure_enriched"
+  ],
+  "recovery_mask_parameters": {
+    "complete": 0,
+    "random25": 0.25,
+    "random50": 0.5,
+    "failure_enriched": {
+      "failure": 0.7,
+      "pass": 0.1
+    }
+  },
+  "total_error": ".05",
+  "initial_error": ".025",
+  "recovery_error": ".025",
+  "same_labels_standalone_error": ".05",
+  "precision_targets": [
+    "1/10",
+    "1/5",
+    "3/10"
+  ],
+  "decision_thresholds": [
+    "1/20",
+    "1/10",
+    "1/5",
+    "1/2",
+    "4/5"
+  ],
+  "alpha_sensitivity": {
+    "n": 128,
+    "masks": [
+      "random30",
+      "failure_enriched"
+    ],
+    "recovery_fraction": "1/2",
+    "recovery_visibility": [
+      "complete",
+      "random25"
+    ],
+    "initial_errors": [
+      "0.005",
+      "0.01",
+      "0.025",
+      "0.04",
+      "0.045"
+    ],
+    "total_error": ".05"
+  },
+  "reveal_paths": {
+    "orders": [
+      "selection_order",
+      "failures_first",
+      "passes_first",
+      "site_order"
+    ],
+    "all_original_replicates": true,
+    "detailed_first_replicates": 3,
+    "nominal_error": ".025",
+    "warning": "Policies using truth are controlled replay; not measured runtime scheduling"
+  },
+  "finite_population_grid": {
+    "N": [
+      10,
+      40,
+      80,
+      160
+    ],
+    "n": "unique 1,floor(N/4),floor(N/2),N",
+    "K": "unique 0,1,floor(N/2),N-1,N",
+    "masks": [
+      "complete",
+      "hide_failures",
+      "hide_passes"
+    ],
+    "error": ".05"
+  },
+  "computation": "Only integer-exact production hypergeometric endpoints; endpoint-pair cache; no approximated inference",
+  "monte_carlo": "Pointwise 95% Clopper-Pearson coverage/rate intervals; mean SE and explicitly approximate normal mean-gain interval; no simultaneous MC interval claim",
+  "gating": "Exact containment/equality checks mandatory; exploratory undercoverage screen uses Bonferroni familywise .01 per exported family",
+  "fair_comparison": "Same actually observed labels for standalone95 completion and recovery95; complete95 has extra oracle information and is labelled reference",
+  "reporting_rule": "Report the prespecified methods separately; never select the narrower observed 95% interval after seeing results",
+  "qualification": "Width targets .10/.20/.30 indicate precision qualification only, not circuit acceptance or conditional coverage. Fraction-threshold diagnostics are illustrative mathematical decisions, not engineering acceptance criteria.",
+  "randomization": "SHA256-derived separate deterministic PRNG seeds for selection, masking, recovery permutation and recovery visibility; no claim that seeds prove unseen-outcome independence",
+  "costs": "Planned recovery events and observed labels, not real execution walltime; this analysis replays census labels",
+  "exclusions": [
+    "No natural missingness measurement",
+    "No physical radiation or timing claim",
+    "No unfamiliar-human evidence",
+    "No selection of favourable alpha split after results"
+  ],
+  "inputs": [
+    {
+      "circuit": "priority8",
+      "path": "pilot/results/priority8_events.csv.gz",
+      "sha256": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc"
+    },
+    {
+      "circuit": "aes_byte",
+      "path": "pilot/results/aes_byte_events.csv.gz",
+      "sha256": "d8e20cae693cee0dbcdf5d169189eaad06fe70691b10819efd3e96f33121324c"
+    }
+  ],
+  "source_sha256": "154237c49383d0d7b548f1f98d00f5b44db91923c1d384851cc1b597b1a79c41",
+  "engine_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec"
+}

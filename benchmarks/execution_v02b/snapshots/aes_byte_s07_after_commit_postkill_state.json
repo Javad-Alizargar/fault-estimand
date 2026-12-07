@@ -1,0 +1,48 @@
+{
+  "expected": [
+    16,
+    0,
+    16
+  ],
+  "actual": [
+    16,
+    0,
+    16
+  ],
+  "target_event": {
+    "event_id": "aes_byte:site0054:stim157",
+    "selected_order": 15,
+    "verdict": "pass",
+    "payload": "{\"circuit\":\"aes_byte\",\"faulted_output\":94,\"golden_output\":94,\"site_id\":54,\"stimulus\":157}",
+    "committed_attempt": "interrupted:15"
+  },
+  "target_attempts": [
+    {
+      "attempt_id": "interrupted:15",
+      "event_id": "aes_byte:site0054:stim157",
+      "state": "verified_pass",
+      "started_utc": "2026-12-07T05:18:03.606206+00:00",
+      "finished_utc": "2026-12-07T05:18:03.742559+00:00",
+      "reason": null,
+      "payload": "{\"circuit\":\"aes_byte\",\"faulted_output\":94,\"golden_output\":94,\"site_id\":54,\"stimulus\":157}"
+    }
+  ],
+  "target_transitions": [
+    {
+      "sequence": 31,
+      "attempt_id": "interrupted:15",
+      "event_id": "aes_byte:site0054:stim157",
+      "transition": "attempt_started",
+      "utc": "2026-12-07T05:18:03.607190+00:00",
+      "details": "{}"
+    },
+    {
+      "sequence": 32,
+      "attempt_id": "interrupted:15",
+      "event_id": "aes_byte:site0054:stim157",
+      "transition": "verdict_committed",
+      "utc": "2026-12-07T05:18:03.743558+00:00",
+      "details": "{\"outcome\":\"pass\",\"payload_sha256\":\"406ff0464156aa9472cdd372ca1f9418d5a7d90b5d94c1cd703b8ba393d34b08\"}"
+    }
+  ]
+}

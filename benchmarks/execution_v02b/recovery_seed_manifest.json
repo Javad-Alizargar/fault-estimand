@@ -1,0 +1,482 @@
+{
+  "priority8_s00_before_begin": {
+    "seed": 69128279021291393739476367778659796482,
+    "initial_snapshot_sha256": "41985c67b646849f4edaecbc7fe5df6eb9e243d3426fedc303ebcd1b4544e5fd",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:45:25.842968+00:00"
+  },
+  "priority8_s00_after_begin": {
+    "seed": 7071627358765614289232072789085303968,
+    "initial_snapshot_sha256": "41985c67b646849f4edaecbc7fe5df6eb9e243d3426fedc303ebcd1b4544e5fd",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:45:41.386180+00:00"
+  },
+  "priority8_s00_before_commit": {
+    "seed": 296559289692331556639531818867256887674,
+    "initial_snapshot_sha256": "41985c67b646849f4edaecbc7fe5df6eb9e243d3426fedc303ebcd1b4544e5fd",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:45:58.383972+00:00"
+  },
+  "priority8_s00_after_commit": {
+    "seed": 231893719300783732377776644401167925174,
+    "initial_snapshot_sha256": "aff758f0b422db631a7ecafdb51ad48060f0cf290a1e320b6932c3f449dde739",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:46:15.206554+00:00"
+  },
+  "priority8_s01_before_begin": {
+    "seed": 198973406761559559099667431754395622155,
+    "initial_snapshot_sha256": "a1b3182e2de829044774224b426fb563d2c18835dc8aa1a2e54c06cef7b8c21a",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:47:04.872634+00:00"
+  },
+  "priority8_s01_after_begin": {
+    "seed": 289250367650545066252621099213804227172,
+    "initial_snapshot_sha256": "a1b3182e2de829044774224b426fb563d2c18835dc8aa1a2e54c06cef7b8c21a",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:47:35.702958+00:00"
+  },
+  "priority8_s01_before_commit": {
+    "seed": 183678028464314374048632812404910873666,
+    "initial_snapshot_sha256": "a1b3182e2de829044774224b426fb563d2c18835dc8aa1a2e54c06cef7b8c21a",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:48:08.106738+00:00"
+  },
+  "priority8_s01_after_commit": {
+    "seed": 59862487106721485220587557792648576851,
+    "initial_snapshot_sha256": "5410e206476b43acee9846b82999b87224ffbce94bd9b34d6f784c84bbdceb71",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:48:40.488973+00:00"
+  },
+  "priority8_s02_before_begin": {
+    "seed": 81120174672197830993117239886196799969,
+    "initial_snapshot_sha256": "bca1a6dce17ab6302e254a7cd7cc095e8ac617a1ba1362085525f60bee763083",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:49:38.449298+00:00"
+  },
+  "priority8_s02_after_begin": {
+    "seed": 144674552031232331239837156993962233407,
+    "initial_snapshot_sha256": "bca1a6dce17ab6302e254a7cd7cc095e8ac617a1ba1362085525f60bee763083",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:50:06.732139+00:00"
+  },
+  "priority8_s02_before_commit": {
+    "seed": 228447479283627117967703897260684243781,
+    "initial_snapshot_sha256": "bca1a6dce17ab6302e254a7cd7cc095e8ac617a1ba1362085525f60bee763083",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:50:34.255453+00:00"
+  },
+  "priority8_s02_after_commit": {
+    "seed": 265530125687671724077160546108615486459,
+    "initial_snapshot_sha256": "dd559f11a8e695f67022a90cbdde9a0d58add74b831aa7282524a07a6ead9dde",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:51:04.915252+00:00"
+  },
+  "priority8_s03_before_begin": {
+    "seed": 253320329461387714187451549091785356484,
+    "initial_snapshot_sha256": "8efb1d934ac8e5f3a14dc0368b00af9f8ce6bcfa8d44050dab54a6900b48d7c3",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:51:55.211340+00:00"
+  },
+  "priority8_s03_after_begin": {
+    "seed": 244636033230496560085599205762306543240,
+    "initial_snapshot_sha256": "8efb1d934ac8e5f3a14dc0368b00af9f8ce6bcfa8d44050dab54a6900b48d7c3",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:52:20.545974+00:00"
+  },
+  "priority8_s03_before_commit": {
+    "seed": 213006957095884420424611800119343337883,
+    "initial_snapshot_sha256": "8efb1d934ac8e5f3a14dc0368b00af9f8ce6bcfa8d44050dab54a6900b48d7c3",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:52:37.952596+00:00"
+  },
+  "priority8_s03_after_commit": {
+    "seed": 184739020391473939528209763916711987713,
+    "initial_snapshot_sha256": "234a06c94d00376caf8ec26ad9d2f94c5a56915dd031e7ae325fdebf3e2305ae",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:52:56.064728+00:00"
+  },
+  "priority8_s04_before_begin": {
+    "seed": 175923233758635883092540718342952847552,
+    "initial_snapshot_sha256": "9ff5bb83c2b6bdca70e8cb57e77e82c80f1fb618a0827e74079e7afb18db97f1",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:53:30.441660+00:00"
+  },
+  "priority8_s04_after_begin": {
+    "seed": 110975083945231480643701654631355150143,
+    "initial_snapshot_sha256": "9ff5bb83c2b6bdca70e8cb57e77e82c80f1fb618a0827e74079e7afb18db97f1",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:53:49.414191+00:00"
+  },
+  "priority8_s04_before_commit": {
+    "seed": 157622997846603524294148072918320619416,
+    "initial_snapshot_sha256": "9ff5bb83c2b6bdca70e8cb57e77e82c80f1fb618a0827e74079e7afb18db97f1",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:54:07.889251+00:00"
+  },
+  "priority8_s04_after_commit": {
+    "seed": 263049843479115830656726810848479243887,
+    "initial_snapshot_sha256": "660b5d405abb7ac6dd95a3fa97c11039a0fa118f2f83e1faedfdf3919ae30477",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:54:26.442141+00:00"
+  },
+  "priority8_s05_before_begin": {
+    "seed": 282985100064262493378590794785762771160,
+    "initial_snapshot_sha256": "105247eb655d96bbb65fb1c5a000868cb27cf9a6527086c0b4a0ec05b6e45273",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:55:01.694281+00:00"
+  },
+  "priority8_s05_after_begin": {
+    "seed": 1903953508030796216922395961355509283,
+    "initial_snapshot_sha256": "105247eb655d96bbb65fb1c5a000868cb27cf9a6527086c0b4a0ec05b6e45273",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:55:20.674930+00:00"
+  },
+  "priority8_s05_before_commit": {
+    "seed": 294964603516418926923894359153119950356,
+    "initial_snapshot_sha256": "105247eb655d96bbb65fb1c5a000868cb27cf9a6527086c0b4a0ec05b6e45273",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:55:40.348312+00:00"
+  },
+  "priority8_s05_after_commit": {
+    "seed": 78800759966311816823537336062083137032,
+    "initial_snapshot_sha256": "9efbd3135b24581963ed2af3e88cc60a6e21e4df6b18ab0a9569ebf0905faf3f",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:55:58.827170+00:00"
+  },
+  "priority8_s06_before_begin": {
+    "seed": 225777914481101145920015541445225078484,
+    "initial_snapshot_sha256": "0fa6ce6698115c464f658154adaff074a7b6326da852f0421a07badad668506f",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:56:32.689385+00:00"
+  },
+  "priority8_s06_after_begin": {
+    "seed": 19589418569069755415006352107216334287,
+    "initial_snapshot_sha256": "0fa6ce6698115c464f658154adaff074a7b6326da852f0421a07badad668506f",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:56:50.992864+00:00"
+  },
+  "priority8_s06_before_commit": {
+    "seed": 120952457228306718149394099953988899068,
+    "initial_snapshot_sha256": "0fa6ce6698115c464f658154adaff074a7b6326da852f0421a07badad668506f",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:57:10.034546+00:00"
+  },
+  "priority8_s06_after_commit": {
+    "seed": 249579618620102642658008656840802596850,
+    "initial_snapshot_sha256": "4c0c96c616c1b7ae90f4e25b3ec2dd944cac00ae96eb2649001e83b389f881d1",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:57:28.153783+00:00"
+  },
+  "priority8_s07_before_begin": {
+    "seed": 186866102223527257407503902006612705610,
+    "initial_snapshot_sha256": "c7109108873678645de8ef99dd3e757fa13adec265c6808f3b72d6e29457f302",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:58:03.240222+00:00"
+  },
+  "priority8_s07_after_begin": {
+    "seed": 170979495122866573442361029122685420139,
+    "initial_snapshot_sha256": "c7109108873678645de8ef99dd3e757fa13adec265c6808f3b72d6e29457f302",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:58:24.032041+00:00"
+  },
+  "priority8_s07_before_commit": {
+    "seed": 102868160778917355358604722820576904173,
+    "initial_snapshot_sha256": "c7109108873678645de8ef99dd3e757fa13adec265c6808f3b72d6e29457f302",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:58:45.535370+00:00"
+  },
+  "priority8_s07_after_commit": {
+    "seed": 253115756977142877007012916428821569052,
+    "initial_snapshot_sha256": "829233702255c1af83122befc24107a7cd2d6eca26a0714191e2755c914f9805",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:59:03.333794+00:00"
+  },
+  "priority8_s08_before_begin": {
+    "seed": 43733613531814893489179638538394571625,
+    "initial_snapshot_sha256": "4718c54e202db69de7b6bfa94165cf11a12151e9668d37e88eabb4a126a62ee6",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:59:32.803447+00:00"
+  },
+  "priority8_s08_after_begin": {
+    "seed": 38948843172905390062721332896690972065,
+    "initial_snapshot_sha256": "4718c54e202db69de7b6bfa94165cf11a12151e9668d37e88eabb4a126a62ee6",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T04:59:53.334560+00:00"
+  },
+  "priority8_s08_before_commit": {
+    "seed": 227600949099864511822354601902716300251,
+    "initial_snapshot_sha256": "4718c54e202db69de7b6bfa94165cf11a12151e9668d37e88eabb4a126a62ee6",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:00:10.710797+00:00"
+  },
+  "priority8_s08_after_commit": {
+    "seed": 208906482783588881685508171014948533558,
+    "initial_snapshot_sha256": "1596f88ba8612a02159d6f3374b78c9c03c982db2f715d853eaba49bad79ea7c",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:00:27.507914+00:00"
+  },
+  "priority8_s09_before_begin": {
+    "seed": 285826146041498546997079764440051775464,
+    "initial_snapshot_sha256": "675f4fbc011731c41fa7184c791751e972a6e66930cfa69b89b1eeb69e6f50d8",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:01:05.752640+00:00"
+  },
+  "priority8_s09_after_begin": {
+    "seed": 54258355666418329000718892580213969977,
+    "initial_snapshot_sha256": "675f4fbc011731c41fa7184c791751e972a6e66930cfa69b89b1eeb69e6f50d8",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:01:22.296149+00:00"
+  },
+  "priority8_s09_before_commit": {
+    "seed": 246751505371592754541163989120649151245,
+    "initial_snapshot_sha256": "675f4fbc011731c41fa7184c791751e972a6e66930cfa69b89b1eeb69e6f50d8",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:01:38.697981+00:00"
+  },
+  "priority8_s09_after_commit": {
+    "seed": 148212780967950974403903258960129473551,
+    "initial_snapshot_sha256": "0d788f1178778b5ebd4ceac9ebd6e6212068bfe68b012fd3633efad4353ece65",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:01:55.450206+00:00"
+  },
+  "aes_byte_s00_before_begin": {
+    "seed": 113243614519019090185724579767321352352,
+    "initial_snapshot_sha256": "38a59ca921d4dccf443f6584ff4aea0e7bb5fe4bb200843d6eba90b497c7dbc7",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:02:35.137149+00:00"
+  },
+  "aes_byte_s00_after_begin": {
+    "seed": 112308295755303012186363588256160846603,
+    "initial_snapshot_sha256": "38a59ca921d4dccf443f6584ff4aea0e7bb5fe4bb200843d6eba90b497c7dbc7",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:03:00.767720+00:00"
+  },
+  "aes_byte_s00_before_commit": {
+    "seed": 105475282251304232350066371872509746350,
+    "initial_snapshot_sha256": "38a59ca921d4dccf443f6584ff4aea0e7bb5fe4bb200843d6eba90b497c7dbc7",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:03:26.942496+00:00"
+  },
+  "aes_byte_s00_after_commit": {
+    "seed": 63536247001020771928229226623970003526,
+    "initial_snapshot_sha256": "4f7bec402423d41563c6f76ce16e5cb8ebc08f2547b5e3ca349beea7ae5a87ad",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:03:53.285583+00:00"
+  },
+  "aes_byte_s01_before_begin": {
+    "seed": 38003567870962996985311971433908746028,
+    "initial_snapshot_sha256": "c41521eb041303c77485202581a83a61e0920175704e5594cb9bb2b6db33edc7",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:04:38.115592+00:00"
+  },
+  "aes_byte_s01_after_begin": {
+    "seed": 106605592024046207850316348079720922721,
+    "initial_snapshot_sha256": "c41521eb041303c77485202581a83a61e0920175704e5594cb9bb2b6db33edc7",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:05:03.547734+00:00"
+  },
+  "aes_byte_s01_before_commit": {
+    "seed": 213337324500577220127885936412819615030,
+    "initial_snapshot_sha256": "c41521eb041303c77485202581a83a61e0920175704e5594cb9bb2b6db33edc7",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:05:28.564976+00:00"
+  },
+  "aes_byte_s01_after_commit": {
+    "seed": 198262814935577174265561079573408734409,
+    "initial_snapshot_sha256": "75b1be917968821ef29852e505a617d22291b93f937429644fd4c5dc43de74f2",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:05:52.962451+00:00"
+  },
+  "aes_byte_s02_before_begin": {
+    "seed": 263252323346787260083878841659683962038,
+    "initial_snapshot_sha256": "941b94ef64dace105d94005fa5e952c465b444f08e39db0a16cbf382c360084e",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:06:37.984047+00:00"
+  },
+  "aes_byte_s02_after_begin": {
+    "seed": 107910367205110218568643009342900242817,
+    "initial_snapshot_sha256": "941b94ef64dace105d94005fa5e952c465b444f08e39db0a16cbf382c360084e",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:07:03.243266+00:00"
+  },
+  "aes_byte_s02_before_commit": {
+    "seed": 90478565147308619486696688093907389850,
+    "initial_snapshot_sha256": "941b94ef64dace105d94005fa5e952c465b444f08e39db0a16cbf382c360084e",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:07:30.199159+00:00"
+  },
+  "aes_byte_s02_after_commit": {
+    "seed": 181477517224616670096230604286979979585,
+    "initial_snapshot_sha256": "0b4cca566df5616dba87816d24c6cfb653673bc7ab5f11ca389a332886fd69e9",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:07:55.206293+00:00"
+  },
+  "aes_byte_s03_before_begin": {
+    "seed": 83885173724177283069028889607151884806,
+    "initial_snapshot_sha256": "ca49b87fe6276f2a236146a4396b3264e562191bc9107062574112977ea65d2a",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:08:40.696161+00:00"
+  },
+  "aes_byte_s03_after_begin": {
+    "seed": 122038303522466121643379121051587830281,
+    "initial_snapshot_sha256": "ca49b87fe6276f2a236146a4396b3264e562191bc9107062574112977ea65d2a",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:09:05.252927+00:00"
+  },
+  "aes_byte_s03_before_commit": {
+    "seed": 311000556500823664075292799957198991532,
+    "initial_snapshot_sha256": "ca49b87fe6276f2a236146a4396b3264e562191bc9107062574112977ea65d2a",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:09:30.741489+00:00"
+  },
+  "aes_byte_s03_after_commit": {
+    "seed": 76290353527832220902666680000387658168,
+    "initial_snapshot_sha256": "0bb5ec90dc53252f747a6e276d7212bc071b737b5f0564c4268bc402cfd5c0c6",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:09:55.084621+00:00"
+  },
+  "aes_byte_s04_before_begin": {
+    "seed": 202593869368052755327590873238246489670,
+    "initial_snapshot_sha256": "9567ddaf1f54bfcaae42518f1e9095f0fdd7cf54be5419d338ad16cc15a2fd9e",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:10:40.646147+00:00"
+  },
+  "aes_byte_s04_after_begin": {
+    "seed": 58571199537689209877531349796527176183,
+    "initial_snapshot_sha256": "9567ddaf1f54bfcaae42518f1e9095f0fdd7cf54be5419d338ad16cc15a2fd9e",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:11:05.245876+00:00"
+  },
+  "aes_byte_s04_before_commit": {
+    "seed": 1410177516506806280910288420850574233,
+    "initial_snapshot_sha256": "9567ddaf1f54bfcaae42518f1e9095f0fdd7cf54be5419d338ad16cc15a2fd9e",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:11:30.879658+00:00"
+  },
+  "aes_byte_s04_after_commit": {
+    "seed": 24706270593614734054283567733991403839,
+    "initial_snapshot_sha256": "c0df942e3b2fab1f5387416e163b1a7b82839544e17d253dd15f9a699482d6fc",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:11:57.671215+00:00"
+  },
+  "aes_byte_s05_before_begin": {
+    "seed": 279269907180861820366718149039785362996,
+    "initial_snapshot_sha256": "0762daa2692a8c4b0c062645fd1acf4bd92f6efa7c2d731a0e8b71e7462afeec",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:12:43.568290+00:00"
+  },
+  "aes_byte_s05_after_begin": {
+    "seed": 133127097924754542636097113851043585396,
+    "initial_snapshot_sha256": "0762daa2692a8c4b0c062645fd1acf4bd92f6efa7c2d731a0e8b71e7462afeec",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:13:09.701452+00:00"
+  },
+  "aes_byte_s05_before_commit": {
+    "seed": 55293021923683838557088985464729595286,
+    "initial_snapshot_sha256": "0762daa2692a8c4b0c062645fd1acf4bd92f6efa7c2d731a0e8b71e7462afeec",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:13:36.258925+00:00"
+  },
+  "aes_byte_s05_after_commit": {
+    "seed": 117707894023833621225873977631855129987,
+    "initial_snapshot_sha256": "cd4827dc2edbbd60078da3dd60f609e19d632375a639868dd42587ab81bcbee2",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:14:00.813767+00:00"
+  },
+  "aes_byte_s06_before_begin": {
+    "seed": 285540578953343058243040682687383615140,
+    "initial_snapshot_sha256": "e49fe84af90bbbfde5f1a4086eb917c755c1eb08740023e4d8059b5bf0319594",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:14:45.198011+00:00"
+  },
+  "aes_byte_s06_after_begin": {
+    "seed": 131559137359812060257270807457773231038,
+    "initial_snapshot_sha256": "e49fe84af90bbbfde5f1a4086eb917c755c1eb08740023e4d8059b5bf0319594",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:15:11.257615+00:00"
+  },
+  "aes_byte_s06_before_commit": {
+    "seed": 141919149360028169015155198277733641339,
+    "initial_snapshot_sha256": "e49fe84af90bbbfde5f1a4086eb917c755c1eb08740023e4d8059b5bf0319594",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:15:37.576768+00:00"
+  },
+  "aes_byte_s06_after_commit": {
+    "seed": 297619826159936052203464051786841693326,
+    "initial_snapshot_sha256": "59f957ac44d367fb5bcbad071bea39000a4757ef83c80738187fe42b8fa53902",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:16:02.535458+00:00"
+  },
+  "aes_byte_s07_before_begin": {
+    "seed": 164266949882187293877957448667629748230,
+    "initial_snapshot_sha256": "9dd51c0a2e892b99cbcf79f70f909135318e7ab0d328d5a46ff7dca5c710ef44",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:16:46.598574+00:00"
+  },
+  "aes_byte_s07_after_begin": {
+    "seed": 160763785401327519834153067305812649713,
+    "initial_snapshot_sha256": "9dd51c0a2e892b99cbcf79f70f909135318e7ab0d328d5a46ff7dca5c710ef44",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:17:11.961684+00:00"
+  },
+  "aes_byte_s07_before_commit": {
+    "seed": 335304990416150575050524119160875731842,
+    "initial_snapshot_sha256": "9dd51c0a2e892b99cbcf79f70f909135318e7ab0d328d5a46ff7dca5c710ef44",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:17:37.726261+00:00"
+  },
+  "aes_byte_s07_after_commit": {
+    "seed": 210861656199608919232776158559982965515,
+    "initial_snapshot_sha256": "4c2ef04f258fda81ee6854da74260c7bd40cb360c65cf5dbd1d1fa6748367ba4",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:18:04.256726+00:00"
+  },
+  "aes_byte_s08_before_begin": {
+    "seed": 95873390125637124091025798273073639718,
+    "initial_snapshot_sha256": "38530d8a4bfd3f9349f423041c45b5b76b7163d01db7fde51884ef520f345011",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:18:44.284110+00:00"
+  },
+  "aes_byte_s08_after_begin": {
+    "seed": 61220003780152898662248609718819209501,
+    "initial_snapshot_sha256": "38530d8a4bfd3f9349f423041c45b5b76b7163d01db7fde51884ef520f345011",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:19:08.230473+00:00"
+  },
+  "aes_byte_s08_before_commit": {
+    "seed": 278948121465956937823911495850684309714,
+    "initial_snapshot_sha256": "38530d8a4bfd3f9349f423041c45b5b76b7163d01db7fde51884ef520f345011",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:19:33.010511+00:00"
+  },
+  "aes_byte_s08_after_commit": {
+    "seed": 184524106027203430505422262315904347908,
+    "initial_snapshot_sha256": "22dcb0f837e5316c066cf37ebd1941c95ef05947bd1518690a2841756c602e44",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:19:55.979583+00:00"
+  },
+  "aes_byte_s09_before_begin": {
+    "seed": 198201075598451358144937080505477439577,
+    "initial_snapshot_sha256": "65f106af3f4b518f866d43415e4c051cc2e5588252ceba3a9151f1a36838f601",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:20:38.600893+00:00"
+  },
+  "aes_byte_s09_after_begin": {
+    "seed": 39740460250977457216146845319610609316,
+    "initial_snapshot_sha256": "65f106af3f4b518f866d43415e4c051cc2e5588252ceba3a9151f1a36838f601",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:21:01.650414+00:00"
+  },
+  "aes_byte_s09_before_commit": {
+    "seed": 6622381338269014925380171847161240476,
+    "initial_snapshot_sha256": "65f106af3f4b518f866d43415e4c051cc2e5588252ceba3a9151f1a36838f601",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:21:26.305222+00:00"
+  },
+  "aes_byte_s09_after_commit": {
+    "seed": 176241993729556088864895742858874144809,
+    "initial_snapshot_sha256": "64890511519e98e798eda2aa29984a2944f104577b43c933234d5b11d7fca1e9",
+    "source": "fresh secrets.randbits(128) after snapshot freeze",
+    "recorded_utc": "2026-12-07T05:21:48.921893+00:00"
+  }
+}

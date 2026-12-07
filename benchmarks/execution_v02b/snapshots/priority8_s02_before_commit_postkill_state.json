@@ -1,0 +1,40 @@
+{
+  "expected": [
+    10,
+    1,
+    11
+  ],
+  "actual": [
+    10,
+    1,
+    11
+  ],
+  "target_event": {
+    "event_id": "priority8:site0024:stim192",
+    "selected_order": 10,
+    "verdict": null,
+    "payload": null,
+    "committed_attempt": null
+  },
+  "target_attempts": [
+    {
+      "attempt_id": "interrupted:10",
+      "event_id": "priority8:site0024:stim192",
+      "state": "running",
+      "started_utc": "2026-12-07T04:50:33.879756+00:00",
+      "finished_utc": null,
+      "reason": null,
+      "payload": null
+    }
+  ],
+  "target_transitions": [
+    {
+      "sequence": 21,
+      "attempt_id": "interrupted:10",
+      "event_id": "priority8:site0024:stim192",
+      "transition": "attempt_started",
+      "utc": "2026-12-07T04:50:33.880719+00:00",
+      "details": "{}"
+    }
+  ]
+}

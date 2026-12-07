@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "completed_utc": "2026-12-07T04:33:10.893869+00:00",
+  "protocol_sha256": "79c2df2cc165d3af6063b9eecf43b06aa1ed8c1c437a78527f5d819d4424a1dc",
+  "source_sha256": "8aed26710baf3ab934cfb8a65505bcfeb8dcc1b823f8a89d04b7eab296704c95",
+  "helper_sha256": "154237c49383d0d7b548f1f98d00f5b44db91923c1d384851cc1b597b1a79c41",
+  "selected_campaign_cases": 3000,
+  "paired_order_paths": 9000,
+  "snapshots_checked": 981939,
+  "summary_groups": 18,
+  "containment_or_nesting_failures": 0,
+  "elapsed_seconds": 30.250757699948736,
+  "outputs": {
+    "joint_path_details.csv.gz": "7af4429f6a11330e0c13a1672e792ef7ca7b057049f2c977e7f23ddf47c1d869",
+    "joint_path_summary.csv": "7aa7c3866c053aba9fe551517dead067433e27d83bfcec2327efd8f6ec722623",
+    "joint_paths.csv.gz": "8255958164a8af07b364c65c19fa0ec5675c42bc7f35aeba3eba348af6aad605",
+    "protocol.json": "79c2df2cc165d3af6063b9eecf43b06aa1ed8c1c437a78527f5d819d4424a1dc"
+  },
+  "limitations": [
+    "Alternative orders share original campaigns; do not pool them as independent replications",
+    "All-look coverage equals final coverage for these nested paths; this is an implementation check, not an extra independent empirical discovery",
+    "First precision qualification is not circuit acceptance or improved human decision quality",
+    "Census-label replay; not real runtime or new recovery execution"
+  ]
+}

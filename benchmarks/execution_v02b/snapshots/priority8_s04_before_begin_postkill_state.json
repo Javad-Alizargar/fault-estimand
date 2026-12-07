@@ -1,0 +1,21 @@
+{
+  "expected": [
+    12,
+    0,
+    12
+  ],
+  "actual": [
+    12,
+    0,
+    12
+  ],
+  "target_event": {
+    "event_id": "priority8:site0014:stim057",
+    "selected_order": 12,
+    "verdict": null,
+    "payload": null,
+    "committed_attempt": null
+  },
+  "target_attempts": [],
+  "target_transitions": []
+}

@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-07T04:45:08.311724+00:00",
+  "circuits": [
+    "priority8",
+    "aes_byte"
+  ],
+  "seeds": 10,
+  "sample_size": 64,
+  "recovery_size": 16,
+  "stages": [
+    "before_begin",
+    "after_begin",
+    "before_commit",
+    "after_commit"
+  ],
+  "target_index": "8 + replicate modulo 8",
+  "scope": "Exploratory controlled process-kill and recovery study; scalar evaluation, no census lookup",
+  "interrupted_processes": "Only children launched by this script",
+  "recovery_randomization": "Fresh secrets.randbits(128) seed after initial snapshot freeze; recorded for replay",
+  "replay_mode": false,
+  "single_worker": true,
+  "script_sha256": "ed835417d55adc5dcb2677e5380808a63a06ccf6e78cd5acb0d05af112b4f7ee",
+  "ledger_sha256": "27e321fba221d30af02ab064ebb8de4c0c5eed488d2e17e45884d38ea6e16945",
+  "source_hashes": {
+    "interruption_study.py": "ed835417d55adc5dcb2677e5380808a63a06ccf6e78cd5acb0d05af112b4f7ee",
+    "ledger.py": "27e321fba221d30af02ab064ebb8de4c0c5eed488d2e17e45884d38ea6e16945",
+    "campaign.py": "44782203b6e71256415bbc0e309a3000cb9b60c86020d9c673a3a4b7ac5eb9c2",
+    "exact.py": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+    "campaign_worker.py": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+    "run_census.py": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+  },
+  "no_claims": [
+    "natural missingness",
+    "power-loss durability",
+    "storage corruption",
+    "cross-platform validation",
+    "runtime advantage",
+    "human usability",
+    "physical radiation response"
+  ]
+}

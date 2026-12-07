@@ -1,0 +1,146 @@
+{
+  "schema": "faultestimand.width_decomposition.receipt.v02",
+  "status": "pass",
+  "completed_utc": "2026-12-07T05:10:19.346036+00:00",
+  "scope": "Post hoc explanatory reanalysis of frozen exploratory simulation; no new observations or new theorem",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "dependencies": "Python standard library and installed FaultEstimand only"
+  },
+  "source_sha256": "fa4f64e6e7f601a476e6b95c8fa19cf697601bfbf82ad102c41d1046ff588b13",
+  "engine_sha256": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+  "protocol_sha256": "5972a5e197fb0587008d79d5d0858b107748a788e473cea0ed9d67b24fa7c337",
+  "inputs": {
+    "paired_cases.csv.gz": "992a2af56687780911fa8c362c440b1563690c4fa025c6e56a5db7e1d09afd14",
+    "main_summary.csv": "8b7960d05225073a7bb581b5e6ccb46fb5c47707e9d7fb780faf345bd5ced630",
+    "receipt.json": "88f97e01bc4f8910141406c17f0df9a5232c40c337b22a96051a5deded600317"
+  },
+  "case_rows": 316000,
+  "summary_groups": 632,
+  "exact_identity_checks": 316000,
+  "same95_endpoint_comparisons": 316000,
+  "negative_restriction_or_budget_cost": 0,
+  "precomputation": [
+    {
+      "N": 9216,
+      "n": 32,
+      "unique_counts": 33,
+      "endpoint_pairs": 66,
+      "seconds": 0.06326050008647144
+    },
+    {
+      "N": 9216,
+      "n": 64,
+      "unique_counts": 63,
+      "endpoint_pairs": 126,
+      "seconds": 0.5088471999624744
+    },
+    {
+      "N": 9216,
+      "n": 128,
+      "unique_counts": 119,
+      "endpoint_pairs": 238,
+      "seconds": 4.762916199979372
+    },
+    {
+      "N": 9216,
+      "n": 256,
+      "unique_counts": 230,
+      "endpoint_pairs": 460,
+      "seconds": 47.23935670009814
+    },
+    {
+      "N": 178432,
+      "n": 32,
+      "unique_counts": 33,
+      "endpoint_pairs": 66,
+      "seconds": 0.12453819997608662
+    },
+    {
+      "N": 178432,
+      "n": 64,
+      "unique_counts": 61,
+      "endpoint_pairs": 122,
+      "seconds": 1.0526193000841886
+    },
+    {
+      "N": 178432,
+      "n": 128,
+      "unique_counts": 119,
+      "endpoint_pairs": 238,
+      "seconds": 9.9343781999778
+    },
+    {
+      "N": 178432,
+      "n": 256,
+      "unique_counts": 230,
+      "endpoint_pairs": 460,
+      "seconds": 99.53186600003392
+    }
+  ],
+  "whole_grid": {
+    "loss": 218379,
+    "win": 97435,
+    "tie": 186
+  },
+  "actual_boundary_flags": {
+    "r_equals_zero": 28480,
+    "r_equals_u": 101256,
+    "overlap_u_r_zero": 4520
+  },
+  "planned_q0_or_q1": {
+    "scenario_rows": 124000,
+    "loss": 124000
+  },
+  "minimum_main_coverage": 0.938,
+  "minimum_main_cells": 86,
+  "minimum_unique_method_cells": [
+    {
+      "circuit": "aes_byte",
+      "n": 256,
+      "method": "complete_sample95_reference",
+      "nominal_error": ".05",
+      "nominal_coverage": 0.95,
+      "covered": 469,
+      "replicates": 500,
+      "coverage": 0.938,
+      "coverage_mc_low": 0.9131474025208985,
+      "coverage_mc_high": 0.9574889387036145,
+      "undercoverage_p_one_sided": 0.1308522978953918,
+      "familywise_gate_failed": 0
+    },
+    {
+      "circuit": "aes_byte",
+      "n": 256,
+      "method": "same_labels95",
+      "nominal_error": ".05",
+      "nominal_coverage": 0.95,
+      "covered": 469,
+      "replicates": 500,
+      "coverage": 0.938,
+      "coverage_mc_low": 0.9131474025208985,
+      "coverage_mc_high": 0.9574889387036145,
+      "undercoverage_p_one_sided": 0.1308522978953918,
+      "familywise_gate_failed": 0
+    }
+  ],
+  "elapsed_seconds": 197.32834790006746,
+  "limitations": [
+    "Method and parameter choices remain separate precommitted procedures; never select a favorable interval after outcomes.",
+    "W25 is an explanatory common-base calculation, not an extra95% competitor.",
+    "Scenario rows reuse original plans across masks/budgets/visibility; aggregated win fractions are descriptive grid composition.",
+    "Cases with r=0 or r=u can overlap at u=r=0; disjoint classes and separate flags prevent silent double counting.",
+    "At r=0 or r=u, including unresolved recovery outputs, the restriction gain is zero: the common-base recovery interval equals same-label97.5 completion. The reserved-error cost still applies.",
+    "Worked cases are selected post hoc for explanation; they are not representative effect-size estimates.",
+    "The .938 empirical minimum is not an assertion of true undercoverage or a guarantee from a nonsignificant screen."
+  ],
+  "outputs": {
+    "cases.csv.gz": "41d3fad7ae0cc2e93771e288e6568b3f85a5c3af3a6332123260aea3ebc8aad4",
+    "minimum_coverage_cells.csv": "0c98b3c02bfaad42cc9440c417af95c231aeb1a5493b03ba53126075e37b6026",
+    "protocol.json": "5972a5e197fb0587008d79d5d0858b107748a788e473cea0ed9d67b24fa7c337",
+    "summary.csv": "53db7f6be6c785f280c170111e93e96d4fa0d374d7abcca359f39efb864a8ff8",
+    "win_tie_loss.csv": "45d5e393208501c761a4c95ebc973b16edbca23460c3cff3d3c99dee946f8c3b",
+    "worked_traces.json": "146cd8b639a2b75cb7792d193bf32b018fcc0dfb05c63fe34b371bd0a5a27123"
+  }
+}
