@@ -18,7 +18,7 @@ import sys
 import zipfile
 
 import faultestimand
-from faultestimand.campaign import make_plan
+from faultestimand.campaign import make_plan,make_recovery_plan
 from faultestimand.ledger import CampaignLedger,analyze_snapshot,analyze_recovery_snapshots
 
 
@@ -114,12 +114,26 @@ def run(repo,wheel,output,receipt):
         refuse('same IDs but wrong endpoint',lambda:analyze_snapshot(changed,first,binding))
         refuse('same IDs but wrong execution binding',lambda:analyze_snapshot(plan,first,dict(binding,importer_version='changed')))
         ledger.register_recovery(first['records'],recovery)
+        registration=ledger.export_registration()
         for index,row in enumerate(recovered,12):record(row,index)
         final=ledger.export_snapshot()
-        bound_final=analyze_recovery_snapshots(plan,first,recovery,final,binding)
+        refuse('missing registered-recovery receipt',lambda:analyze_recovery_snapshots(plan,first,recovery,final,binding))
+        refuse('mismatched registered-recovery receipt',lambda:analyze_recovery_snapshots(
+            plan,first,recovery,final,binding,registration=dict(registration,recovery_sha256='changed')))
+        bound_final=analyze_recovery_snapshots(plan,first,recovery,final,binding,registration=registration)
+        convenience=ledger.analyze_registered_recovery(first,final)
+        if convenience!=bound_final:raise AssertionError('Convenience and transferred registered reports differ')
         if bound_final['population_failure_total_limits']!=recovery_report['population_failure_total_limits']:
             raise AssertionError('Bound and CLI recovery interval differs')
         stats=ledger.stats()
+    with CampaignLedger(output/'stale-registration.sqlite',plan,binding) as stale:
+        stale.begin_attempt(initial[0]['event_id'],'first')
+        stale.commit_verdict('first',initial[0]['outcome'],{'source':'historical census import'})
+        frozen=stale.freeze_snapshot()
+        old_recovery=make_recovery_plan(plan,frozen['records'],16,7919)
+        stale.begin_attempt(initial[1]['event_id'],'second')
+        stale.commit_verdict('second',initial[1]['outcome'],{'source':'historical census import'})
+        refuse('stale snapshot at first recovery registration',lambda:stale.register_recovery(frozen['records'],old_recovery))
     installed_hashes={p.name:sha(p) for p in package.parent.glob('*.py')}
     source_hashes={p.name:sha(p) for p in (repo/'src/faultestimand').glob('*.py')}
     if installed_hashes!=source_hashes:raise AssertionError('Installed Python source differs from checkout snapshot')
@@ -132,7 +146,7 @@ def run(repo,wheel,output,receipt):
                 environment=dict(python=platform.python_version(),platform=platform.platform(),sqlite=sqlite3.sqlite_version,
                                  package_metadata_version=meta,package_attribute_version=faultestimand.__version__,
                                  packages={name:importlib.metadata.version(name) for name in ['pip','setuptools','wheel','faultestimand']},
-                                 isolated_import=True,package_location='<VENV>/Lib/site-packages/faultestimand/__init__.py'),
+                                 isolated_import=True,package_location='<VENV>/'+package.relative_to(Path(sys.prefix).resolve()).as_posix()),
                 source_state=dict(base_commit=subprocess.check_output(['git','-C',str(repo),'rev-parse','HEAD'],text=True).strip(),
                                   qualification='Working tree snapshot; base commit alone does not identify v02 changes',
                                   python_source_sha256=source_hashes,pyproject_sha256=sha(repo/'pyproject.toml'),
@@ -145,10 +159,12 @@ def run(repo,wheel,output,receipt):
                     recovery_limits=recovery_report['population_failure_total_limits'],
                     cli_refusals=[read(output/'foreign_report.json'),read(output/'ambiguous_report.json')],
                     bound_snapshot_refusals=refusals,ledger_stats=stats,duplicate='idempotent; state unchanged',
+                    registered_recovery='Explicit registration receipt and ledger convenience API agree; missing/mismatched receipts and stale first registration refused',
                     interpretation='Unresolved original IDs stay in n=64. Initial97.5 and combined recovery95 are different reserved stages, not interchangeable empirical success rates.'),
                 assistance_and_difficulties=[
                     'Evaluator had already inspected documentation and ledger API and was involved in numerical review; this is assisted developer reproduction.',
-                    'Pre-build inspection found pyproject version 0.0.2a1 but package __version__ 0.0.1a1. Maintainer corrected metadata before wheel creation; inference source was not changed.',
+                    'An earlier alpha1 preparation found inconsistent package version metadata, corrected before its build. This alpha2 exercise uses the newly hardened ledger and matching distribution/package metadata.',
+                    'After alpha2 added registered-recovery receipts, the evaluator consulted its API and updated this driver to supply the exported receipt and check the convenience method; the alpha1 driver would not exercise the required new path.',
                     'Existing CSV census rows required an explicit adapter from site/stimulus IDs and failed flag to event_id/outcome records; no claim of a native arbitrary CSV importer.',
                     'Bundled example and census come from the checkout; the wheel installs the library and CLI, not the entire research dataset.',
                     'All expected refusal commands return exit code2 and JSON diagnostics; these were planned probes, not unexpected installation failures.'],

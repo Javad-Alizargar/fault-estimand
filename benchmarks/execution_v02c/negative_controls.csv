@@ -1,0 +1,15 @@
+circuit,replicate,control,rejected,reason
+priority8,0,foreign_event,1,Foreign event ID is outside the fixed selected set
+priority8,0,conflicting_duplicate,1,Conflicting duplicate verdict or oracle evidence
+priority8,0,ambiguous_timeout,1,Only verified pass/fail verdicts may resolve an event; host failures are unknown
+priority8,0,changed_payload,1,Conflicting duplicate verdict or oracle evidence
+priority8,0,stale_endpoint,1,"Ledger protocol, plan, endpoint or execution binding differs"
+priority8,0,stale_engine,1,"Ledger protocol, plan, endpoint or execution binding differs"
+priority8,0,same_ids_wrong_endpoint_snapshot,1,"Snapshot plan, endpoint or execution binding differs"
+aes_byte,0,foreign_event,1,Foreign event ID is outside the fixed selected set
+aes_byte,0,conflicting_duplicate,1,Conflicting duplicate verdict or oracle evidence
+aes_byte,0,ambiguous_timeout,1,Only verified pass/fail verdicts may resolve an event; host failures are unknown
+aes_byte,0,changed_payload,1,Conflicting duplicate verdict or oracle evidence
+aes_byte,0,stale_endpoint,1,"Ledger protocol, plan, endpoint or execution binding differs"
+aes_byte,0,stale_engine,1,"Ledger protocol, plan, endpoint or execution binding differs"
+aes_byte,0,same_ids_wrong_endpoint_snapshot,1,"Snapshot plan, endpoint or execution binding differs"

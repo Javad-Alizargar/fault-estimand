@@ -87,6 +87,10 @@ def verify(run):
         require(row['outcome'] == truth[row['event_id']]['outcome'], 'Clean worker/census verdict disagreement')
     cases = rows(run/'execution_cases.csv'); seeds = read(run/'recovery_seed_manifest.json');receipt=read(run/'receipt.json')
     specification=read(run/'specification.json');n=specification['sample_size']
+    protocol=specification.get('execution_protocol','faultestimand.execution.v1')
+    require(protocol in {'faultestimand.execution.v1','faultestimand.execution.v2'},'Unsupported execution protocol')
+    current=protocol=='faultestimand.execution.v2'
+    if current:require(receipt.get('execution_protocol')==protocol,'Receipt execution protocol differs')
     expected_cases={(c,str(r),s) for c in specification['circuits'] for r in range(specification['seeds']) for s in specification['stages']}
     case_index=keyed(cases,['circuit','replicate','stage'],expected_cases,'case')
     expected_workers={key+(phase,) for key in expected_cases for phase in ['killed','recovery','resume','idempotent_resume']}
@@ -115,6 +119,8 @@ def verify(run):
             plan=database_plans[database.name]
             require(len(event_rows)==n and {row[0] for row in event_rows}==set(plan['selected_ids']), 'Database selected frame differs')
             metadata=dict(connection.execute('SELECT key,value FROM metadata'))
+            require(metadata['schema']==('faultestimand.sqlite.v2' if current else 'faultestimand.sqlite.v1'),
+                    'Ledger schema differs from execution protocol')
             require(metadata['plan_sha256']==plan['plan_sha256'] and metadata['endpoint_sha256']==digest(plan['endpoint']),
                     'Database bound to a different plan or endpoint')
             execution=json.loads(metadata['execution_binding'])
@@ -187,7 +193,25 @@ def verify(run):
         require(seed['seed']==recovery['seed'], 'Recovery seed receipt mismatch')
         require(random.Random(seed['seed']).sample(sorted(recovery['frozen_unknown_ids']),recovery['recovery_size'])==recovery['selected_ids'],
                 'Recorded recovery IDs do not replay')
+        if current:
+            registration=read(run/'snapshots'/f'{stem}_registration.json')
+            expected=dict(schema='faultestimand.registration.v1',ledger_schema='faultestimand.sqlite.v2',
+                plan_sha256=plan['plan_sha256'],endpoint_sha256=initial['endpoint_sha256'],
+                execution_sha256=initial['execution_sha256'],initial_envelope_sha256=initial['envelope_sha256'],
+                snapshot_sha256=initial['snapshot_sha256'],recovery_sha256=recovery['recovery_sha256'])
+            require(all(registration.get(k)==v for k,v in expected.items()),'Registered recovery binding differs')
+            require(registration['registration_sha256']==row['registration_sha256']==
+                    digest({k:v for k,v in registration.items() if k!='registration_sha256'}),
+                    'Registration receipt digest differs')
+            require(seed.get('initial_envelope_sha256')==initial['envelope_sha256'] and
+                    seed.get('parent_plan_sha256')==plan['plan_sha256'] and
+                    seed.get('execution_sha256')==initial['execution_sha256'] and
+                    seed.get('recovery_sha256')==recovery['recovery_sha256'],'Replay seed provenance differs')
     require(all(row['worker_pid']==row['popen_pid'] for row in worker_rows), 'Worker launch identity mismatch')
+    if current:
+        require(all(row.get('identity_handshake_verified') is True and row['identity_pid']==row['popen_pid'] and
+                    row['optimization_level']==row['child_optimization_level'] for row in worker_rows),
+                'Early identity or optimization receipt differs')
     require(all(row['exit_code']==0 and row['status']=='complete' for row in worker_rows if row['phase']!='killed'), 'Incomplete normal worker')
     controls=rows(run/'negative_controls.csv')
     names=['foreign_event','conflicting_duplicate','ambiguous_timeout','changed_payload','stale_endpoint','stale_engine','same_ids_wrong_endpoint_snapshot']
@@ -195,7 +219,7 @@ def verify(run):
     keyed(controls,['circuit','replicate','control'],expected_controls,'negative control')
     require(all(int(row['rejected'])==1 for row in controls), 'Accepted negative control')
     require(len(cases)==receipt['actual_killed_processes'], 'Kill receipt count mismatch')
-    return dict(run=run.name,artifact_files_verified=len(manifest),databases_verified=databases,
+    return dict(run=run.name,execution_protocol=protocol,artifact_files_verified=len(manifest),databases_verified=databases,
         clean_label_checks=len(clean),database_verdict_and_full_output_checks=payload_checks,
         corrected_process_kill_cases=len(cases),worker_receipts=len(worker_rows),
         exact_case_grid_verified=True,exact_phase_reveal_sets_verified=True,

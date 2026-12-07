@@ -26,17 +26,24 @@ def read_plan(path):
 
 def binding(graph):
     return {'circuit':graph['name'],'netlist_sha256':graph['json_sha256'],
-            'scalar_worker_sha256':sha(ROOT/'campaign_worker.py'),'oracle_engine_sha256':sha(ROOT/'run_census.py')}
+            'scalar_worker_sha256':sha(ROOT/'campaign_worker.py'),'oracle_engine_sha256':sha(ROOT/'run_census.py'),
+            'semantic_driver_sha256':sha(__file__)}
 
 def barrier(stage,index,target,executed,committed):
     print(json.dumps(dict(status='barrier_ready',stage=stage,index=index,target_id=target,
-        evaluated_jobs=executed,committed_jobs=committed,worker_pid=os.getpid(),parent_pid=os.getppid())),flush=True)
+        evaluated_jobs=executed,committed_jobs=committed,worker_pid=os.getpid(),parent_pid=os.getppid(),
+        optimization_level=sys.flags.optimize)),flush=True)
     # Parent waits for this exact readiness message, then terminates this process.
     # Reading stdin blocks without a timeout; the parent enforces a bounded wait.
     sys.stdin.readline()
     raise RuntimeError('Barrier process should be terminated, not released')
 
 def worker(args):
+    # No graph, plan or database is opened until the parent verifies this PID.
+    print(json.dumps(dict(status='worker_identity',worker_pid=os.getpid(),
+        optimization_level=sys.flags.optimize)),flush=True)
+    if sys.stdin.readline().strip()!='RUN':
+        raise RuntimeError('Worker identity was not acknowledged; no ledger work started')
     started=time.perf_counter();graph=load_graph(args.circuit);frame,endpoint=frame_definition(graph)
     plan=read_plan(args.plan)
     if plan['endpoint']!=endpoint or plan['population_ids']!=sorted(frame): raise ValueError('Worker circuit/endpoint/frame mismatch')
@@ -70,7 +77,7 @@ def worker(args):
         final=ledger.stats()
     print(json.dumps(dict(status='complete',executed_jobs=executed,committed_jobs=committed,
         compute_seconds=compute_seconds,commit_seconds=commit_seconds,worker_seconds=time.perf_counter()-started,
-        worker_pid=os.getpid(),parent_pid=os.getppid(),**final)),flush=True)
+        worker_pid=os.getpid(),parent_pid=os.getppid(),optimization_level=sys.flags.optimize,**final)),flush=True)
 
 def launch(circuit,plan,database,session,*,stage='none',target_index=0,recovery=False):
     # Windows venv python.exe can be a redirector spawning a second interpreter.
@@ -85,30 +92,61 @@ def launch(circuit,plan,database,session,*,stage='none',target_index=0,recovery=
     started=time.perf_counter()
     process=subprocess.Popen(command,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,
         text=True,env=environment,creationflags=flags)
-    output_queue=queue.Queue()
-    threading.Thread(target=lambda:output_queue.put(process.stdout.readline()),daemon=True).start()
-    try: line=output_queue.get(timeout=60)
-    except queue.Empty:
-        process.kill();process.wait(timeout=10);raise RuntimeError('Worker did not reach expected output within60seconds')
-    if not line:
-        process.wait(timeout=10);raise RuntimeError(process.stderr.read())
-    result=json.loads(line)
-    if result.get('worker_pid')!=process.pid:
-        process.kill();process.wait(timeout=10)
-        raise RuntimeError('Popen PID does not identify the actual worker; no valid termination experiment')
-    if stage!='none':
-        if result.get('status')!='barrier_ready' or result.get('stage')!=stage or result.get('index')!=target_index:
-            process.kill();process.wait(timeout=10);raise RuntimeError('Wrong barrier receipt')
-        process.kill();process.wait(timeout=10)
-        require(process.returncode!=0,'Killed interpreter unexpectedly returned success')
-        result['termination']='Popen.kill followed by confirmed process exit'
-    else:
-        process.wait(timeout=60)
-        if process.returncode: raise RuntimeError(process.stderr.read())
-    result['exit_code']=process.returncode;result['parent_wall_seconds']=time.perf_counter()-started
-    result['popen_pid']=process.pid;result['direct_interpreter']=Path(executable).name
-    for stream in [process.stdin,process.stdout,process.stderr]: stream.close()
-    return result
+    identified=False
+    def message():
+        output_queue=queue.Queue()
+        threading.Thread(target=lambda:output_queue.put(process.stdout.readline()),daemon=True).start()
+        try: line=output_queue.get(timeout=60)
+        except queue.Empty: raise RuntimeError('Worker did not reach expected output within60seconds')
+        if not line: raise RuntimeError('Worker ended before its expected receipt')
+        return json.loads(line)
+    try:
+        identity=message()
+        require(identity.get('status')=='worker_identity' and identity.get('worker_pid')==process.pid,
+                'Worker identity does not match Popen PID; case abandoned without an unverified kill')
+        identified=True
+        process.stdin.write('RUN\n');process.stdin.flush()
+        result=message()
+        require(result.get('worker_pid')==process.pid,'Completion/barrier PID differs from verified identity')
+        require(result.get('optimization_level')==identity['optimization_level'],'Worker optimization receipt changed')
+        if stage!='none':
+            require(result.get('status')=='barrier_ready' and result.get('stage')==stage and result.get('index')==target_index,
+                    'Wrong barrier receipt')
+            process.kill();process.wait(timeout=10)
+            require(process.returncode!=0,'Killed interpreter unexpectedly returned success')
+            result['termination']='Popen.kill after verified early identity and barrier; confirmed process exit'
+        else:
+            process.wait(timeout=60)
+            require(process.returncode==0,'Worker returned a nonzero exit status')
+        result['exit_code']=process.returncode;result['parent_wall_seconds']=time.perf_counter()-started
+        result['popen_pid']=process.pid;result['direct_interpreter']=Path(executable).name
+        result['identity_handshake_verified']=True;result['identity_pid']=identity['worker_pid']
+        result['child_optimization_level']=identity['optimization_level']
+        return result
+    except BaseException:
+        if identified and process.poll() is None:
+            process.kill();process.wait(timeout=10)
+        else:
+            # Unverified workers receive EOF, never a forced kill. They have not
+            # been authorized to open the ledger. Abandon rather than retire it.
+            process.stdin.close()
+            try: process.wait(timeout=5)
+            except subprocess.TimeoutExpired: pass
+        raise
+    finally:
+        if process.poll() is not None:
+            for stream in [process.stdin,process.stdout,process.stderr]:
+                if not stream.closed: stream.close()
+
+
+def validate_seed_record(record,initial,plan,recovery=None):
+    expected=dict(initial_snapshot_sha256=initial['snapshot_sha256'],
+        initial_envelope_sha256=initial['envelope_sha256'],parent_plan_sha256=plan['plan_sha256'],
+        execution_sha256=initial['execution_sha256'])
+    require(all(record.get(k)==v for k,v in expected.items()),
+            'Replay seed provenance differs or is legacy; reproduce a legacy run with its frozen producer')
+    if recovery is not None:
+        require(record.get('recovery_sha256')==recovery['recovery_sha256'],'Replay recovery-plan digest differs')
 
 def controls(ledger,plan,execution_binding,database):
     results=[]
@@ -168,6 +206,8 @@ def study(args):
     replay_seeds=json.loads(args.replay_recovery_seeds.read_text(encoding='utf-8')) if args.replay_recovery_seeds else None
     recovery_seeds={}
     specification=dict(created_utc=now(),circuits=['priority8','aes_byte'],seeds=args.seeds,
+        execution_protocol='faultestimand.execution.v2',package_version=__import__('faultestimand').__version__,
+        parent_optimization_level=sys.flags.optimize,
         sample_size=args.sample_size,recovery_size=16,stages=STAGES,
         target_index='8 + replicate modulo 8',
         scope='Exploratory controlled process-kill and recovery study; scalar evaluation, no census lookup',
@@ -207,22 +247,27 @@ def study(args):
                         recovery_seed=secrets.randbits(128)
                     else:
                         seed_record=replay_seeds[case_stem]
-                        require(seed_record['initial_snapshot_sha256']==initial['snapshot_sha256'],'Replay snapshot does not match original seed receipt')
+                        validate_seed_record(seed_record,initial,plan)
                         recovery_seed=seed_record['seed']
+                    recovery=make_recovery_plan(plan,initial['records'],min(16,postkill['unresolved']),recovery_seed)
+                    if replay_seeds is not None:validate_seed_record(seed_record,initial,plan,recovery)
                     recovery_seeds[case_stem]=dict(seed=recovery_seed,initial_snapshot_sha256=initial['snapshot_sha256'],
+                        initial_envelope_sha256=initial['envelope_sha256'],parent_plan_sha256=plan['plan_sha256'],
+                        execution_sha256=initial['execution_sha256'],recovery_sha256=recovery['recovery_sha256'],
                         source='replayed recorded draw' if replay_seeds is not None else 'fresh secrets.randbits(128) after snapshot freeze',recorded_utc=now())
                     write(output/'recovery_seed_manifest.json',recovery_seeds)
-                    recovery=make_recovery_plan(plan,initial['records'],min(16,postkill['unresolved']),recovery_seed)
                     registered=ledger.register_recovery(initial['records'],recovery)
                     duplicate=ledger.register_recovery(initial['records'],recovery)
                     require(registered is True and duplicate is False,'Recovery registration/idempotence failed')
                     try: ledger.register_recovery(initial['records'],make_recovery_plan(plan,initial['records'],recovery['recovery_size'],recovery_seed+1))
                     except ValueError: branch_rejected=True
                     else: raise RuntimeError('Alternative recovery plan was unexpectedly accepted')
+                    registration=ledger.export_registration()
                 write(output/'snapshots'/f'{case_stem}_initial.json',initial)
                 write(output/'snapshots'/f'{case_stem}_recovery_plan.json',recovery)
+                write(output/'snapshots'/f'{case_stem}_registration.json',registration)
                 initial_report=analyze_snapshot(plan,initial,execution_binding)
-                initial_joint=analyze_recovery_snapshots(plan,initial,recovery,initial,execution_binding)
+                initial_joint=analyze_recovery_snapshots(plan,initial,recovery,initial,execution_binding,registration=registration)
                 recovered=launch(circuit,plan_path,database,'recovery',recovery=True)
                 with CampaignLedger(database,plan,execution_binding) as ledger:
                     after_recovery=ledger.stats()
@@ -230,9 +275,16 @@ def study(args):
                     recovery_records=[r for r in after_records if r['event_id'] in set(recovery['selected_ids'])]
                     recovered_lookup={r['event_id']:r['outcome'] for r in recovery_records}
                     recovery_disagreements=sum(recovered_lookup[i]!=clean_lookup[i] for i in recovery['selected_ids'])
+                    before={r['event_id']:r['outcome'] for r in initial['records']}
+                    after={r['event_id']:r['outcome'] for r in after_records}
+                    require(set(after)==set(before)|set(recovery['selected_ids']) and
+                            all(after[event]==outcome for event,outcome in before.items()),
+                            'Recovery phase has missing/extra revelations or changed initial outcomes')
+                    require(recovered['executed_jobs']==recovered['committed_jobs']==recovery['recovery_size'],
+                            'Recovery worker did not execute exactly its registered sample')
                 write(output/'snapshots'/f'{case_stem}_after_recovery.json',after_envelope)
                 after_report=analyze_snapshot(plan,after_envelope,execution_binding)
-                joint_report=analyze_recovery_snapshots(plan,initial,recovery,after_envelope,execution_binding)
+                joint_report=analyze_recovery_snapshots(plan,initial,recovery,after_envelope,execution_binding,registration=registration)
                 resumed=launch(circuit,plan_path,database,'resume')
                 again=launch(circuit,plan_path,database,'idempotent_resume')
                 with CampaignLedger(database,plan,execution_binding) as ledger:
@@ -265,6 +317,7 @@ def study(args):
                 cases.append(dict(circuit=circuit,replicate=replicate,seed=seed,stage=stage,sample_size=args.sample_size,
                     target_index=target_index,evaluated_before_kill=killed['evaluated_jobs'],durable_at_kill=postkill['resolved'],
                     worker_pid=killed['worker_pid'],popen_pid=killed['popen_pid'],pid_verified=1,stage_state_verified=1,
+                    identity_handshake_verified=1,registration_sha256=registration['registration_sha256'],
                     initially_unknown=postkill['unresolved'],orphan_attempts=len(pending),
                     lost_evaluated_jobs=killed['evaluated_jobs']-postkill['resolved'],
                     recovery_selected=recovery['recovery_size'],recovery_executed=recovered['executed_jobs'],
@@ -289,6 +342,8 @@ def study(args):
     with (output/'worker_runs.jsonl').open('w',encoding='utf-8') as handle:
         for row in timings: handle.write(json.dumps(row,sort_keys=True,separators=(',',':'))+'\n')
     receipt=dict(created_utc=now(),python=sys.version,platform=platform.platform(),sqlite=sqlite3.sqlite_version,
+        execution_protocol=specification['execution_protocol'],package_version=specification['package_version'],
+        parent_optimization_level=sys.flags.optimize,
         journal_mode='DELETE',synchronous='FULL',actual_killed_processes=len(cases),clean_campaigns=2*args.seeds,
         final_label_comparisons=sum(r['final_resolved'] for r in cases),
         recovery_label_comparisons=sum(r['recovery_selected'] for r in cases),

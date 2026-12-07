@@ -1,0 +1,248 @@
+{
+  "schema": "faultestimand.installed_reproduction.v02",
+  "status": "pass",
+  "completed_utc": "2026-12-07T05:00:51.264752+00:00",
+  "evaluator": "AI developer subagent with repository and API assistance; not unfamiliar human usability evidence",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "sqlite": "3.49.1",
+    "package_metadata_version": "0.0.2a1",
+    "package_attribute_version": "0.0.2a1",
+    "packages": {
+      "pip": "25.0.1",
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1",
+      "faultestimand": "0.0.2a1"
+    },
+    "isolated_import": true,
+    "package_location": "<VENV>/Lib/site-packages/faultestimand/__init__.py"
+  },
+  "source_state": {
+    "base_commit": "c097db8119d3a176470c6917f467b39a052c7d72",
+    "qualification": "Working tree snapshot; base commit alone does not identify v02 changes",
+    "python_source_sha256": {
+      "campaign.py": "44782203b6e71256415bbc0e309a3000cb9b60c86020d9c673a3a4b7ac5eb9c2",
+      "cli.py": "b81a41a47dd9d23d1209ebe199bee3758de3627b6a4afcb0ce85a7e85b4b7d5c",
+      "exact.py": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+      "ledger.py": "27e321fba221d30af02ab064ebb8de4c0c5eed488d2e17e45884d38ea6e16945",
+      "__init__.py": "88b4f9e00c143ed78213370906611fde0bfa731ae4462794fe04c94527ca0f5d",
+      "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "pyproject_sha256": "b37da17121e8c7bc0a99c359bea79c79f742250cde6bcecdbb38389af4b7b7d8",
+    "bundled_example_sha256": "aae2cccad2aa130c640d50c77f6a9298ece8bbed9cd6d9841279bcd480af829e",
+    "census_sha256": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc"
+  },
+  "wheel": {
+    "filename": "faultestimand-0.0.2a1-py3-none-any.whl",
+    "sha256": "653c2700ac52b7823fed941affa8d90db49ca80105dc85b33c5c1d3474dbab03",
+    "bytes": 14236,
+    "installed_sources_match": true
+  },
+  "protocol": {
+    "fixed_original_sample": 64,
+    "seed": 42,
+    "initial_imported_labels": 12,
+    "recovery_size": 16,
+    "recovery_seed": 7919,
+    "census_population": 9216,
+    "method": "Import existing census labels, not new RTL execution or new statistical coverage experiment"
+  },
+  "commands": [
+    {
+      "argv": [
+        "<VENV>\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\python.exe",
+        "-I",
+        "<REPO>\\examples\\quickstart.py"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "3637a3adbe37e878854734c482dcdf104d9b61172f712de877fc31790ea81bc2",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "plan",
+        "<RUN>\\frame.json",
+        "--size",
+        "64",
+        "--seed",
+        "42",
+        "--endpoint",
+        "Frozen priority8 logical census: faulted 12-bit output differs from mathematical golden output",
+        "--output",
+        "<RUN>\\plan.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "4cd25f3dbdda75cc240f52c897f11c1fb42fab4d11c0f2a35d100f378cfa67de",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\initial.json",
+        "--output",
+        "<RUN>\\initial_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "8e69ea06b4a4ffc8c908132721211043d9a5e3262ec314ee4d9394cb2441a667",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\foreign.json",
+        "--output",
+        "<RUN>\\foreign_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout_sha256": "7f7bb8c22358818b22158aa63b636bbfc52c87ae79fd125c027111da7b29ae68",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\ambiguous.json",
+        "--output",
+        "<RUN>\\ambiguous_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout_sha256": "ac72a82782900898fcf56fbf2947691a7bbcd6ed44a78f7b33205c06b3dccb39",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "recover-plan",
+        "<RUN>\\plan.json",
+        "<RUN>\\initial.json",
+        "--size",
+        "16",
+        "--seed",
+        "7919",
+        "--output",
+        "<RUN>\\recovery.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "f43826c852c5f3f67a4f41ed33498c33dc6827503267794b08af4dc58936cc26",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "recover-analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\initial.json",
+        "<RUN>\\recovery.json",
+        "<RUN>\\recovered.json",
+        "--output",
+        "<RUN>\\recovery_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "17c74a8e5c55fb39b3a83bcdf0455b1c9a46935f14699df1a64e5ce64b6e8300",
+      "stderr": ""
+    }
+  ],
+  "results": {
+    "bundled_example": "executed; synthetic example and refusal present",
+    "initial_counts": {
+      "failures": 5,
+      "passes": 7,
+      "unresolved": 52
+    },
+    "initial_limits": [
+      201,
+      8853
+    ],
+    "recovery_limits": [
+      1630,
+      7347
+    ],
+    "cli_refusals": [
+      {
+        "status": "refused",
+        "reason": "Outcome ID is outside the fixed selected set"
+      },
+      {
+        "status": "refused",
+        "reason": "Use pass/fail/unknown after endpoint adjudication; generic timeout is ambiguous"
+      }
+    ],
+    "bound_snapshot_refusals": [
+      {
+        "probe": "foreign event ID",
+        "reason": "Foreign event ID is outside the fixed selected set"
+      },
+      {
+        "probe": "same IDs but wrong endpoint",
+        "reason": "Snapshot plan, endpoint or execution binding differs"
+      },
+      {
+        "probe": "same IDs but wrong execution binding",
+        "reason": "Snapshot plan, endpoint or execution binding differs"
+      }
+    ],
+    "ledger_stats": {
+      "selected": 64,
+      "resolved": 28,
+      "verified_pass": 15,
+      "verified_fail": 13,
+      "unresolved": 36,
+      "attempts": 28,
+      "attempt_states": {
+        "verified_fail": 13,
+        "verified_pass": 15
+      },
+      "sqlite_integrity": "ok"
+    },
+    "duplicate": "idempotent; state unchanged",
+    "interpretation": "Unresolved original IDs stay in n=64. Initial97.5 and combined recovery95 are different reserved stages, not interchangeable empirical success rates."
+  },
+  "assistance_and_difficulties": [
+    "Evaluator had already inspected documentation and ledger API and was involved in numerical review; this is assisted developer reproduction.",
+    "Pre-build inspection found pyproject version 0.0.2a1 but package __version__ 0.0.1a1. Maintainer corrected metadata before wheel creation; inference source was not changed.",
+    "Existing CSV census rows required an explicit adapter from site/stimulus IDs and failed flag to event_id/outcome records; no claim of a native arbitrary CSV importer.",
+    "Bundled example and census come from the checkout; the wheel installs the library and CLI, not the entire research dataset.",
+    "All expected refusal commands return exit code2 and JSON diagnostics; these were planned probes, not unexpected installation failures."
+  ],
+  "limitations": [
+    "Single Windows/Python environment; not cross-platform installation coverage.",
+    "No human task time, ease-of-use, adoption or decision-quality measurement.",
+    "Historical-label import does not validate the physical model or the local process-kill experiment.",
+    "Source-hash match and declared bindings do not authenticate a maliciously altered oracle."
+  ],
+  "script_sha256": "18b493d955cb485dd6439bd96b5f453646019e4780acd8fbc3984471f474b380"
+}

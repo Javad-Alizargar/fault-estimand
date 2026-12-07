@@ -129,7 +129,39 @@ class DurableLedger(unittest.TestCase):
         self.ledger.begin_attempt(self.event,'a');self.ledger.commit_verdict('a','pass',{})
         first=self.ledger.freeze_snapshot()
         recovery=make_recovery_plan(self.plan,first['records'],4,11)
-        with self.assertRaises(ValueError): analyze_recovery_snapshots(self.plan,first,recovery,empty,self.binding)
+        self.ledger.register_recovery(first['records'],recovery)
+        with self.assertRaisesRegex(ValueError,'changed or lost'):
+            analyze_recovery_snapshots(self.plan,first,recovery,empty,self.binding,registration=self.ledger.export_registration())
+
+    def test_first_registration_refuses_stale_snapshot(self):
+        initial=self.ledger.freeze_snapshot()
+        self.ledger.begin_attempt(self.event,'a');self.ledger.commit_verdict('a','pass',{})
+        with self.assertRaisesRegex(ValueError,'remain current'):
+            self.ledger.register_recovery(initial['records'],make_recovery_plan(self.plan,initial['records'],4,11))
+        self.assertIsNone(self.ledger.registered_recovery())
+
+    def test_analysis_uses_registered_plan_receipt(self):
+        initial=self.ledger.freeze_snapshot();recovery=make_recovery_plan(self.plan,initial['records'],4,11)
+        self.ledger.register_recovery(initial['records'],recovery)
+        registration=self.ledger.export_registration()
+        expected=analyze_recovery_snapshots(self.plan,initial,recovery,initial,self.binding,registration=registration)
+        self.assertEqual(self.ledger.analyze_registered_recovery(initial),expected)
+        with self.assertRaisesRegex(ValueError,'receipt is required'):
+            analyze_recovery_snapshots(self.plan,initial,recovery,initial,self.binding)
+        alternative=make_recovery_plan(self.plan,initial['records'],4,12)
+        with self.assertRaisesRegex(ValueError,'Registration receipt differs'):
+            analyze_recovery_snapshots(self.plan,initial,alternative,initial,self.binding,registration=registration)
+        damaged=dict(registration,registration_sha256='bad')
+        with self.assertRaisesRegex(ValueError,'digest differs'):
+            analyze_recovery_snapshots(self.plan,initial,recovery,initial,self.binding,registration=damaged)
+        self.ledger.begin_attempt(self.event,'a');self.ledger.commit_verdict('a','pass',{})
+        self.assertFalse(self.ledger.register_recovery(initial['records'],recovery))
+        self.assertEqual(self.ledger.export_registration(),registration)
+
+    def test_legacy_protocol_cannot_gain_new_registration_receipt(self):
+        self.ledger.connection.execute("UPDATE metadata SET value='faultestimand.sqlite.v1' WHERE key='schema'")
+        with self.assertRaisesRegex(ValueError,'protocol'):
+            CampaignLedger(self.path,self.plan,self.binding)
 
 
 if __name__=='__main__': unittest.main()

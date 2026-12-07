@@ -47,9 +47,24 @@ def analyze_snapshot(plan, envelope, execution_binding):
     return analyze(plan, validate_snapshot(plan, envelope, execution_binding))
 
 
-def analyze_recovery_snapshots(plan, initial, recovery, current, execution_binding):
+def analyze_recovery_snapshots(plan, initial, recovery, current, execution_binding, *, registration=None):
+    """Analyze a transferred registered recovery, with expected local receipt.
+
+    The receipt binds the recorded registration, not honest behavior outside the
+    ledger; hashes are not signatures or proof of outcome-independent sampling.
+    """
     first = validate_snapshot(plan, initial, execution_binding)
     latest = validate_snapshot(plan, current, execution_binding)
+    if not isinstance(registration,dict):
+        raise ValueError('A registered-recovery receipt is required')
+    expected=dict(schema='faultestimand.registration.v1',ledger_schema='faultestimand.sqlite.v2',
+        plan_sha256=plan['plan_sha256'],endpoint_sha256=digest(plan['endpoint']),
+        execution_sha256=digest(execution_binding),initial_envelope_sha256=initial['envelope_sha256'],
+        snapshot_sha256=initial['snapshot_sha256'],recovery_sha256=recovery['recovery_sha256'])
+    if any(registration.get(k)!=v for k,v in expected.items()):
+        raise ValueError('Registration receipt differs from the supplied recovery, snapshot or binding')
+    if registration.get('registration_sha256')!=digest({k:v for k,v in registration.items() if k!='registration_sha256'}):
+        raise ValueError('Registration receipt digest differs')
     lookup = {row['event_id']:row['outcome'] for row in latest}
     if any(lookup.get(row['event_id']) != row['outcome'] for row in first):
         raise ValueError('Current snapshot changed or lost an initial verdict')
@@ -105,13 +120,13 @@ class CampaignLedger:
                     recovery_sha256 TEXT UNIQUE NOT NULL,plan TEXT NOT NULL,utc TEXT NOT NULL);
             ''')
             summary = {key:plan[key] for key in ['schema','design','population_sha256','sample_size','seed','generator','selected_ids','endpoint','error_budget']}
-            expected = dict(schema='faultestimand.sqlite.v1',plan_sha256=plan['plan_sha256'],
+            expected = dict(schema='faultestimand.sqlite.v2',plan_sha256=plan['plan_sha256'],
                 endpoint_sha256=digest(plan['endpoint']),execution_sha256=digest(execution_binding),
                 plan_summary=_json(summary),execution_binding=_json(execution_binding))
             with self.transaction():
                 stored = dict(self.connection.execute('SELECT key,value FROM metadata').fetchall())
                 if stored and stored != expected:
-                    raise ValueError('Ledger plan, endpoint or execution binding differs')
+                    raise ValueError('Ledger protocol, plan, endpoint or execution binding differs')
                 if not stored:
                     self.connection.executemany('INSERT INTO metadata VALUES (?,?)',expected.items())
                     self.connection.executemany('INSERT INTO events(event_id,selected_order) VALUES (?,?)',
@@ -276,13 +291,41 @@ class CampaignLedger:
                 if existing['plan'] != _json(recovery_plan):
                     raise ValueError('A different recovery plan is already registered for this campaign')
                 return False
+            if self.export_records()!=initial_records:
+                raise ValueError('First recovery registration requires the frozen snapshot to remain current')
             self.connection.execute('INSERT INTO recovery VALUES (1,?,?,?,?)',
                 (snapshot_sha,recovery_plan['recovery_sha256'],_json(recovery_plan),_utc()))
             return True
 
     def registered_recovery(self):
+        self._check_binding()
         row = self.connection.execute('SELECT plan FROM recovery WHERE singleton=1').fetchone()
         return None if row is None else json.loads(row['plan'])
+
+    def export_registration(self):
+        """Export the expected registration binding from this v2 ledger."""
+        self._check_binding()
+        row=self.connection.execute('SELECT * FROM recovery WHERE singleton=1').fetchone()
+        if row is None:
+            raise ValueError('No recovery plan is registered')
+        records=json.loads(self.connection.execute('SELECT records FROM snapshots WHERE snapshot_sha256=?',
+            (row['snapshot_sha256'],)).fetchone()[0])
+        initial=dict(schema='faultestimand.snapshot.v1',plan_sha256=self._plan['plan_sha256'],
+            endpoint_sha256=digest(self._plan['endpoint']),execution_sha256=digest(self._binding),
+            snapshot_sha256=digest(records),records=records)
+        result=dict(schema='faultestimand.registration.v1',ledger_schema='faultestimand.sqlite.v2',
+            plan_sha256=self._plan['plan_sha256'],endpoint_sha256=digest(self._plan['endpoint']),
+            execution_sha256=digest(self._binding),initial_envelope_sha256=digest(initial),
+            snapshot_sha256=row['snapshot_sha256'],recovery_sha256=row['recovery_sha256'])
+        return dict(result,registration_sha256=digest(result))
+
+    def analyze_registered_recovery(self, initial, current=None):
+        recovery=self.registered_recovery()
+        if recovery is None:
+            raise ValueError('No recovery plan is registered')
+        return analyze_recovery_snapshots(self._plan,initial,recovery,
+            self.export_snapshot() if current is None else current,self._binding,
+            registration=self.export_registration())
 
     def stats(self):
         states = dict(self.connection.execute('SELECT state,COUNT(*) FROM attempts GROUP BY state').fetchall())

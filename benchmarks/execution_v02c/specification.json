@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-12-07T05:27:35.991115+00:00",
+  "circuits": [
+    "priority8",
+    "aes_byte"
+  ],
+  "seeds": 1,
+  "execution_protocol": "faultestimand.execution.v2",
+  "package_version": "0.0.2a2",
+  "parent_optimization_level": 0,
+  "sample_size": 64,
+  "recovery_size": 16,
+  "stages": [
+    "before_begin",
+    "after_begin",
+    "before_commit",
+    "after_commit"
+  ],
+  "target_index": "8 + replicate modulo 8",
+  "scope": "Exploratory controlled process-kill and recovery study; scalar evaluation, no census lookup",
+  "interrupted_processes": "Only children launched by this script",
+  "recovery_randomization": "Fresh secrets.randbits(128) seed after initial snapshot freeze; recorded for replay",
+  "replay_mode": false,
+  "single_worker": true,
+  "script_sha256": "11e5f9f6dd7c13b1099667afa7c3db31507bf571528c513304a18d2114f6ee9d",
+  "ledger_sha256": "13174d7ba70355c0dd56b44651653ed4944ea722d5e2e2dc1a2c252c57fe0e51",
+  "source_hashes": {
+    "interruption_study.py": "11e5f9f6dd7c13b1099667afa7c3db31507bf571528c513304a18d2114f6ee9d",
+    "ledger.py": "13174d7ba70355c0dd56b44651653ed4944ea722d5e2e2dc1a2c252c57fe0e51",
+    "campaign.py": "44782203b6e71256415bbc0e309a3000cb9b60c86020d9c673a3a4b7ac5eb9c2",
+    "exact.py": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+    "campaign_worker.py": "ae393aeb1004a527aa0c8805a44ab7c06fb7dfb13cb428c899c6db9a4a04d0e8",
+    "run_census.py": "980523de98564cde595676ff063022ef946843f756452a93e54910019ce9f755"
+  },
+  "no_claims": [
+    "natural missingness",
+    "power-loss durability",
+    "storage corruption",
+    "cross-platform validation",
+    "runtime advantage",
+    "human usability",
+    "physical radiation response"
+  ]
+}

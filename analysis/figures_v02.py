@@ -133,7 +133,7 @@ def figure3(base,out):
   ax[5].bar(np.arange(4)+(ci-.5)*.35,vals,width=.35,color=COL[c],label=NAME[c])
   ax[5].text(.02,.97-ci*.07,f'{NAME[c]}: {round(d[attainment].iloc[0]*500)}/500 attain',color=COL[c],transform=ax[5].transAxes,va='top',fontsize=6.7)
  ax[4].set_xticks(range(2),['Priority encoder','AES byte']);ax[4].axhline(.975,color='black',ls='--',lw=.8);ax[4].set(ylabel='Any-look coverage, fixed sample',ylim=(.93,1.005),xlim=(-.5,1.5));ax[4].text(.02,.05,'Same coverage event in all four orders\nDashed: nominal 0.975',transform=ax[4].transAxes,fontsize=6.5)
- ax[5].set_xticks(range(4),['Selection\norder','Failures\nfirst','Passes\nfirst','Site-ID\norder']);ax[5].set(ylabel='Mean first-hit reveal fraction | attained',ylim=(0,1.2));ax[5].text(.02,.06,'Width target = 0.20',transform=ax[5].transAxes,fontsize=6.7)
+ ax[5].set_xticks(range(4),['Selection\norder','Failures\nfirst','Passes\nfirst','Site-ID\norder']);ax[5].set(ylabel='Mean first-hit reveal fraction | attained',ylim=(0,1.2));ax[5].set_yticks(np.arange(0,1.01,.2));ax[5].text(.02,.06,'Width target = 0.20',transform=ax[5].transAxes,fontsize=6.7)
  finish(fig,out,3)
 
 def figure4(base,out):
@@ -216,7 +216,7 @@ def figure5(base,out):
   ax[1].bar_label(bars,padding=2,fontsize=7)
  ax[1].set_xticks(x,labels);ax[1].set_ylabel('Counts across both circuits and all seeds');ax[1].yaxis.set_major_locator(MaxNLocator(integer=True));ax[1].set_ylim(0,max(1,g.to_numpy().max())*1.4);ax[1].legend(frameon=False,fontsize=6.5)
  phase_order=['initial','after_recovery','final'];phase_labels=['After kill','After recovery','Fully resolved']
- methods=[('standalone_completion95','#009E73','Standalone 95%'),('planned_completion975','#0072B2','Planned 97.5%'),('precommitted_joint_recovery95','#D55E00','Joint recovery 95%')]
+ methods=[('standalone_completion95','#009E73','Standalone 95%'),('planned_completion975','#0072B2','Base completion 97.5%'),('precommitted_joint_recovery95','#D55E00','Joint recovery 95%')]
  for ci,c in enumerate(COL):
   d=selected(snap,circuit=c,replicate=0,stage='before_commit')
   for mi,(method,color,label) in enumerate(methods):
@@ -225,7 +225,7 @@ def figure5(base,out):
    ax[2+ci].errorbar(pos,mid,yerr=[mid-low,high-mid],fmt='none',color=color,capsize=3,label=label)
   truth=5536/9216 if c=='priority8' else 25940/178432
   ax[2+ci].axhline(truth,color='black',ls=':',lw=.9,label='Census truth')
-  ax[2+ci].set_xticks(range(3),phase_labels);ax[2+ci].set(ylabel='Population-fraction interval',ylim=(0,1.24));ax[2+ci].legend(loc='upper right',frameon=False,ncol=2,fontsize=5.5)
+  ax[2+ci].set_xticks(range(3),phase_labels);ax[2+ci].set(ylabel='Population-fraction interval',ylim=(0,1.24));ax[2+ci].set_yticks(np.arange(0,1.01,.2));ax[2+ci].legend(loc='upper right',frameon=False,ncol=2,fontsize=5.5)
  for ci,c in enumerate(COL):
   q=cases[cases.circuit==c].sort_values(['replicate','stage']);gain=q.after_recovery_standalone95_width-q.after_recovery_joint95_width
   jitter=np.linspace(-.17,.17,len(q));ax[4].scatter(ci+jitter,gain,s=10,color=COL[c],alpha=.75)
@@ -234,7 +234,7 @@ def figure5(base,out):
    q=workers[(workers.circuit==c)&(workers.phase==phase)&(workers.executed_jobs>0)].copy()
    per=q.parent_wall_seconds/q.executed_jobs
    ax[5].errorbar([pi+(ci-.5)*.16],[per.median()],yerr=[[per.median()-per.min()],[per.max()-per.median()]],fmt='o',color=COL[c],capsize=3,label=NAME[c] if pi==0 else None)
- ax[4].axhline(0,color='gray',ls='--',lw=.8);ax[4].set_xticks([0,1],['Priority encoder','AES byte']);ax[4].set_ylabel('Width gain: completion minus recovery');ax[4].text(.02,.10,'Points: execution cases; black line: mean',transform=ax[4].transAxes,fontsize=6)
+ ax[4].axhline(0,color='gray',ls='--',lw=.8);ax[4].set_xticks([0,1],['Priority encoder','AES byte']);ax[4].set_ylabel('Standalone 95% − recovery 95%\ninterval width (fraction units)');ax[4].text(.02,.10,'Points: execution cases; black line: mean',transform=ax[4].transAxes,fontsize=6)
  ax[5].set_xticks(range(3),['Uninterrupted','Recovery','Resume']);ax[5].set_ylabel('Parent wall seconds / executed event');ax[5].legend(frameon=False);ax[5].set_ylim(bottom=0)
  finish(fig,out,5)
 

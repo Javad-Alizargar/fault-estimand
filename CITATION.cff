@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Research alpha; please cite the exact commit used. No archival DOI exists yet."
 title: "FaultEstimand: fixed-plan logical fault-campaign analysis and randomized recovery"
-version: 0.0.2a1
+version: 0.0.2a2
 type: software
 license: MIT
 authors:

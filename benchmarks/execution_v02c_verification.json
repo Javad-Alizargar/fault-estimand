@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-07T05:31:54.247842+00:00",
+  "verifier_sha256": "904f49f1242bdecc6374174daa3320d76eeabde9494495a5061bfe16fa52eeec",
+  "verification": {
+    "run": "execution_v02c",
+    "execution_protocol": "faultestimand.execution.v2",
+    "artifact_files_verified": 84,
+    "databases_verified": 10,
+    "clean_label_checks": 128,
+    "database_verdict_and_full_output_checks": 640,
+    "corrected_process_kill_cases": 8,
+    "worker_receipts": 34,
+    "exact_case_grid_verified": true,
+    "exact_phase_reveal_sets_verified": true,
+    "census_sha256": {
+      "priority8": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc",
+      "aes_byte": "d8e20cae693cee0dbcdf5d169189eaad06fe70691b10819efd3e96f33121324c"
+    },
+    "run_manifest_sha256": "59819403801cc3882022371bca50a90e1949b268e6992ded71e702e8d93d9abb",
+    "scope": "Post hoc scalar execution versus frozen bit-sliced census; repeated events are not independent observations",
+    "mismatches": 0
+  }
+}

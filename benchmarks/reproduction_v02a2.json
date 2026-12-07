@@ -1,0 +1,262 @@
+{
+  "schema": "faultestimand.installed_reproduction.v02",
+  "status": "pass",
+  "completed_utc": "2026-12-07T05:30:12.903501+00:00",
+  "evaluator": "AI developer subagent with repository and API assistance; not unfamiliar human usability evidence",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "sqlite": "3.49.1",
+    "package_metadata_version": "0.0.2a2",
+    "package_attribute_version": "0.0.2a2",
+    "packages": {
+      "pip": "25.0.1",
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1",
+      "faultestimand": "0.0.2a2"
+    },
+    "isolated_import": true,
+    "package_location": "<VENV>/Lib/site-packages/faultestimand/__init__.py"
+  },
+  "source_state": {
+    "base_commit": "8b42d812111d77d460209cc04a9c9f84aff3393d",
+    "qualification": "Working tree snapshot; base commit alone does not identify v02 changes",
+    "python_source_sha256": {
+      "campaign.py": "44782203b6e71256415bbc0e309a3000cb9b60c86020d9c673a3a4b7ac5eb9c2",
+      "cli.py": "b81a41a47dd9d23d1209ebe199bee3758de3627b6a4afcb0ce85a7e85b4b7d5c",
+      "exact.py": "1b988d5b3ca69bb8ba7e7528052b0fb2e09ffbc679346af11fa0d871298af1ec",
+      "ledger.py": "13174d7ba70355c0dd56b44651653ed4944ea722d5e2e2dc1a2c252c57fe0e51",
+      "__init__.py": "4de88c18f2ac15717a51564293aed384e8ea61981a69f25781a4cf91a7b3df4e",
+      "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "pyproject_sha256": "5dc6e422e5151355611d71a95498f89d265ca1cabe62838d11703f8997ab6473",
+    "bundled_example_sha256": "aae2cccad2aa130c640d50c77f6a9298ece8bbed9cd6d9841279bcd480af829e",
+    "census_sha256": "05869f83e008f2f3c8e398be393e9e3859ee4c041e4797bbf370fe33bcc5fabc"
+  },
+  "wheel": {
+    "filename": "faultestimand-0.0.2a2-py3-none-any.whl",
+    "sha256": "143593cf5eb4fceda087469a84e730c9a5617280b41b115a62500c4c68bb9006",
+    "bytes": 14755,
+    "installed_sources_match": true
+  },
+  "protocol": {
+    "fixed_original_sample": 64,
+    "seed": 42,
+    "initial_imported_labels": 12,
+    "recovery_size": 16,
+    "recovery_seed": 7919,
+    "census_population": 9216,
+    "method": "Import existing census labels, not new RTL execution or new statistical coverage experiment"
+  },
+  "commands": [
+    {
+      "argv": [
+        "<VENV>\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\python.exe",
+        "-I",
+        "<REPO>\\examples\\quickstart.py"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "3637a3adbe37e878854734c482dcdf104d9b61172f712de877fc31790ea81bc2",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "plan",
+        "<RUN>\\frame.json",
+        "--size",
+        "64",
+        "--seed",
+        "42",
+        "--endpoint",
+        "Frozen priority8 logical census: faulted 12-bit output differs from mathematical golden output",
+        "--output",
+        "<RUN>\\plan.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "b5634a5bf8f2e5dcbecba4f547d86ffd299def956136322b660d095bdc22c408",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\initial.json",
+        "--output",
+        "<RUN>\\initial_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "0e2f529f99a90716a567f375d5988c061cd2a9d9380955efe6e93d69d4f20433",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\foreign.json",
+        "--output",
+        "<RUN>\\foreign_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout_sha256": "6d12b0d6624acc639c686367ef95686288dc252a19f13a5f39b16879d68877e9",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\ambiguous.json",
+        "--output",
+        "<RUN>\\ambiguous_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout_sha256": "2ac06b6180c36b7933eb18934ae7ecf13b3f8ea47f20e67d953d5eb384713bc8",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "recover-plan",
+        "<RUN>\\plan.json",
+        "<RUN>\\initial.json",
+        "--size",
+        "16",
+        "--seed",
+        "7919",
+        "--output",
+        "<RUN>\\recovery.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "642fd22a3ba84fe208e677613a6c7470783617dcd4738fa07114e6f1d9ab93c3",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "<VENV>\\Scripts\\faultestimand.exe",
+        "recover-analyze",
+        "<RUN>\\plan.json",
+        "<RUN>\\initial.json",
+        "<RUN>\\recovery.json",
+        "<RUN>\\recovered.json",
+        "--output",
+        "<RUN>\\recovery_report.json"
+      ],
+      "working_directory": "<RUN>",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout_sha256": "92d20497af88341fe26b09ba8a8fa91d7960ce21fbf3cefd5424fc45af9387e3",
+      "stderr": ""
+    }
+  ],
+  "results": {
+    "bundled_example": "executed; synthetic example and refusal present",
+    "initial_counts": {
+      "failures": 5,
+      "passes": 7,
+      "unresolved": 52
+    },
+    "initial_limits": [
+      201,
+      8853
+    ],
+    "recovery_limits": [
+      1630,
+      7347
+    ],
+    "cli_refusals": [
+      {
+        "status": "refused",
+        "reason": "Outcome ID is outside the fixed selected set"
+      },
+      {
+        "status": "refused",
+        "reason": "Use pass/fail/unknown after endpoint adjudication; generic timeout is ambiguous"
+      }
+    ],
+    "bound_snapshot_refusals": [
+      {
+        "probe": "foreign event ID",
+        "reason": "Foreign event ID is outside the fixed selected set"
+      },
+      {
+        "probe": "same IDs but wrong endpoint",
+        "reason": "Snapshot plan, endpoint or execution binding differs"
+      },
+      {
+        "probe": "same IDs but wrong execution binding",
+        "reason": "Snapshot plan, endpoint or execution binding differs"
+      },
+      {
+        "probe": "missing registered-recovery receipt",
+        "reason": "A registered-recovery receipt is required"
+      },
+      {
+        "probe": "mismatched registered-recovery receipt",
+        "reason": "Registration receipt differs from the supplied recovery, snapshot or binding"
+      },
+      {
+        "probe": "stale snapshot at first recovery registration",
+        "reason": "First recovery registration requires the frozen snapshot to remain current"
+      }
+    ],
+    "ledger_stats": {
+      "selected": 64,
+      "resolved": 28,
+      "verified_pass": 15,
+      "verified_fail": 13,
+      "unresolved": 36,
+      "attempts": 28,
+      "attempt_states": {
+        "verified_fail": 13,
+        "verified_pass": 15
+      },
+      "sqlite_integrity": "ok"
+    },
+    "duplicate": "idempotent; state unchanged",
+    "registered_recovery": "Explicit registration receipt and ledger convenience API agree; missing/mismatched receipts and stale first registration refused",
+    "interpretation": "Unresolved original IDs stay in n=64. Initial97.5 and combined recovery95 are different reserved stages, not interchangeable empirical success rates."
+  },
+  "assistance_and_difficulties": [
+    "Evaluator had already inspected documentation and ledger API and was involved in numerical review; this is assisted developer reproduction.",
+    "An earlier alpha1 preparation found inconsistent package version metadata, corrected before its build. This alpha2 exercise uses the newly hardened ledger and matching distribution/package metadata.",
+    "After alpha2 added registered-recovery receipts, the evaluator consulted its API and updated this driver to supply the exported receipt and check the convenience method; the alpha1 driver would not exercise the required new path.",
+    "Existing CSV census rows required an explicit adapter from site/stimulus IDs and failed flag to event_id/outcome records; no claim of a native arbitrary CSV importer.",
+    "Bundled example and census come from the checkout; the wheel installs the library and CLI, not the entire research dataset.",
+    "All expected refusal commands return exit code2 and JSON diagnostics; these were planned probes, not unexpected installation failures."
+  ],
+  "limitations": [
+    "Single Windows/Python environment; not cross-platform installation coverage.",
+    "No human task time, ease-of-use, adoption or decision-quality measurement.",
+    "Historical-label import does not validate the physical model or the local process-kill experiment.",
+    "Source-hash match and declared bindings do not authenticate a maliciously altered oracle."
+  ],
+  "script_sha256": "fcdca395d7a4f3590f5daccacac061e6857889c8e831a4536af73ea0998d59a2"
+}

@@ -175,30 +175,52 @@ is Python-traced allocation, excluding native memory and whole-process RSS.
 Generate figures from bundled frozen numeric data into a directory you choose:
 
 ```text
-python analysis/figures_v02.py --data benchmarks --output YOUR_ARTWORK_DIRECTORY --only 1 2 3 4 6
+python analysis/figures_v02.py --data benchmarks --output YOUR_ARTWORK_DIRECTORY --only 1 2 3 4 5 6 --execution-subdir execution_v02b
 ```
 
 `YOUR_ARTWORK_DIRECTORY` is a path you supply, outside the public repository
-when producing publication artwork. This generator currently covers the
-listed figures; the process-experiment figure belongs to its separate final
-workflow. No manuscript or publication artwork is distributed here. A new
+when producing publication artwork. Figure 5 uses the frozen producer's
+80-case v02b data; current alpha2 checks are separately documented. No
+manuscript or publication artwork is distributed here. A new
 complete data tree can replace `benchmarks` after corresponding regenerated
 `census_v02`, `expanded_v02` and `runtime_v02` folders are arranged together.
 
 ## 6. Controlled process termination and recovery
 
-The corrected v02b final receipt is pending at this documentation update.
-The actual experiment command is:
+Two software versions have different execution evidence. The completed
+**alpha1 producer** is commit
+`8b42d812111d77d460209cc04a9c9f84aff3393d`, tag `v0.0.2a1`.
+Its corrected v02b receipt reports 80 PID-verified terminations, 20 clean
+comparison campaigns, 5,120 final-label and 1,280 recovery-label comparisons
+with no disagreement, 80 matched numerical reports and 140/140 expected
+refusals. There were 20 lost evaluated jobs and 40 infrastructure-unknown
+attempts. The independent verifier checked 688 artifacts, 100 databases,
+340 worker receipts, the exact grid/recovery sets and 6,400 full-output census
+comparisons. These repeated events and checks are not independent physical
+observations or a measured runtime advantage.
+
+Create a separate producer checkout without changing your current checkout:
 
 ```text
+git worktree add --detach ../faultestimand-producer-v02b 8b42d812111d77d460209cc04a9c9f84aff3393d
+cd ../faultestimand-producer-v02b
+```
+
+Create and activate a separate Python 3.12 environment for that checkout, then
+install its package. Do not mix it with the current alpha2 environment.
+
+```text
+python -m pip install .
+python pilot/check_execution.py --run benchmarks/execution_v02b --output v02b-verification-new.json
 python pilot/interruption_study.py run --output reproduction/execution_v02b --seeds 10 --sample-size 64
 ```
 
 The study uses the installed package and standard-library SQLite with the
 frozen synthesized netlists; it does not rerun Yosys or read census labels as
 worker outcomes. It launches and terminates only its own child processes.
-The intended grid is two circuits, ten seeds and four explicit kill barriers.
-Verify the final receipt before reporting completed kills or agreement.
+The completed grid is two circuits, ten seeds and four explicit kill barriers.
+The first checker command inspects saved artifacts; the run command executes
+fresh processes and generates new recovery selections.
 
 Recovery seeds are drawn after the initial snapshot is frozen. To replay the
 saved recovery selections into another new output directory:
@@ -213,6 +235,40 @@ barriers, same-outcome recovery, recovery-plan locking and limitations. Earlier
 `execution_v02` and smoke directories are development history, not substitutes
 for corrected v02b evidence. This is controlled process termination, not a test
 of power loss, disk corruption, network filesystems or concurrent writers.
+
+Return to the **current alpha2 checkout and its own environment** for new
+ledger-v2 execution. Alpha2 rejects legacy ledger-v1 databases; do not use the
+old v02b recovery manifest as if it bound the new semantic driver. Current
+targeted checks use a separate v02c manifest and fresh databases:
+
+```text
+python -m pip install .
+python pilot/check_execution.py --run benchmarks/execution_v02c --output v02c-verification-new.json
+python pilot/interruption_study.py run --output reproduction/execution_v02c --seeds 1 --sample-size 64
+```
+
+The completed alpha2 v02c receipt reports eight PID-verified terminations, two
+clean campaigns, 512 final-label and 128 recovery-label comparisons with no
+disagreement, eight matched numerical reports and 14/14 expected refusals.
+It records two lost evaluated jobs and four infrastructure-unknown attempts.
+The separate checker verifies 84 artifacts, ten databases, 34 worker receipts
+and 640 full-output census comparisons. Both the parent and actual workers
+used optimization level zero. Unit-test runs under `-O` are separate evidence;
+they do not make this an optimized-worker experiment.
+
+For an exact logical replay of the current source-bound recovery selections:
+
+```text
+python pilot/interruption_study.py run --output reproduction/execution_v02c_replay --seeds 1 --sample-size 64 --replay-recovery-seeds benchmarks/execution_v02c/recovery_seed_manifest.json
+python pilot/check_execution.py --run benchmarks/execution_v02c --compare reproduction/execution_v02c_replay --output v02c-replay-verification-new.json
+```
+
+The exact inference module is unchanged; the changed ledger/controller modules
+are covered by their own current-release checks. The refreshed
+alpha2 installed-wheel exercise has completed: `benchmarks/reproduction_v02a2.json`
+records eight installed commands and six bound refusal probes, including the
+new registered-recovery path. `benchmarks/reproduction_v02a1.json` preserves
+the historical alpha1 exercise. Neither is an unfamiliar-human user study.
 
 ## 7. What should and should not match
 

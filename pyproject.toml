@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "faultestimand"
-version = "0.0.2a1"
+version = "0.0.2a2"
 description = "Research prototype for fixed-plan inference from incomplete fault campaigns"
 requires-python = ">=3.11"
 license = "MIT"

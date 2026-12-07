@@ -1,6 +1,6 @@
 # FaultEstimand
 
-**Research alpha (0.0.2a1).** Fixed-plan analysis and randomized recovery of
+**Research alpha (0.0.2a2).** Fixed-plan analysis and randomized recovery of
 incomplete logical fault-injection campaigns, with exact inference, provenance
 checks and a local event/attempt ledger. The repository contains reproducible
 computational studies; it is not a physical radiation-reliability certificate
@@ -180,15 +180,29 @@ The SQLite adapter distinguishes logical events from execution attempts, binds
 endpoint/execution metadata and registers one recovery plan per ledger. See
 [`pilot/LEDGER_README.txt`](pilot/LEDGER_README.txt) for its API and limits.
 
-The corrected v02b process study is run with:
+The completed v02b study used producer version **0.0.2a1**, frozen at
+[`8b42d812111d77d460209cc04a9c9f84aff3393d`](https://github.com/Javad-Alizargar/fault-estimand/commit/8b42d812111d77d460209cc04a9c9f84aff3393d)
+and tag `v0.0.2a1`. It records 80 PID-verified terminations, 20 uninterrupted
+comparison campaigns and zero label disagreements in the reported comparisons.
+Replay it from that producer checkout and a separate environment, as described
+in [REPRODUCE_V02.md](REPRODUCE_V02.md).
+
+The current alpha2 adapter uses ledger schema v2 and rejects legacy ledger-v1
+databases. It strengthens first-registration freshness and bound recovery
+analysis. Current-release execution checks use new databases and a separate
+v02c recovery manifest:
 
 ```sh
-python pilot/interruption_study.py run --output execution-v02b-new --seeds 10 --sample-size 64
+python pilot/interruption_study.py run --output execution-v02c-new --seeds 1 --sample-size 64
 ```
 
-Its final receipt is pending at this documentation update. Earlier
-`execution_v02` and smoke artifacts are development history and must not be
-substituted as final evidence. The study kills only child processes it creates;
+The alpha2 v02c receipt records eight verified terminations and two clean
+comparison campaigns, with zero disagreements in 512 final-label and 128
+recovery-label comparisons. All 14 expected refusals occurred; the separate
+checker verified 84 artifacts, ten databases and 640 full-output comparisons.
+The historical 80-case run must not be described as execution of alpha2. Earlier
+`execution_v02` and obsolete smoke artifacts are development history and must
+not be substituted for the corrected evidence. The study kills only child processes it creates;
 it is not a power-loss, disk-corruption or concurrent-writer test. Recovery
 keeps the same event/oracle. A saved recovery-seed manifest supports replay;
 see the full reproduction guide.

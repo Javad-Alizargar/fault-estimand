@@ -1,0 +1,11 @@
+{
+  "schema": "faultestimand.registration.v1",
+  "ledger_schema": "faultestimand.sqlite.v2",
+  "plan_sha256": "fc0b29e4bf5412fca777f7fd2baf11ea3ac56894657fce4440e832f47373cc15",
+  "endpoint_sha256": "0b4b802ea90136e7e1665dc5a299b0eaa610521953dcf576e602f86038fb690a",
+  "execution_sha256": "41d886a2c96951beddce0109caac501656a458b97ade1f68333c11b00753a808",
+  "initial_envelope_sha256": "9a89c1ebf9df30eae5f8aacdf702f7795b14688c3e0d91c0a7e714c532d592ab",
+  "snapshot_sha256": "41985c67b646849f4edaecbc7fe5df6eb9e243d3426fedc303ebcd1b4544e5fd",
+  "recovery_sha256": "c4d906b7200aafb1443aff5f79fad000bafa58dfc1c49787b0a7767ff193b455",
+  "registration_sha256": "5b33c0d43588f2870eae0a4d58833dade92f39b3104aa2e4877abc1fc912e101"
+}

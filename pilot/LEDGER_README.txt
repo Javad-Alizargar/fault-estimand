@@ -17,7 +17,15 @@ Install the containing package, then run from its root directory:
 
 To replay the recorded recovery selections instead of drawing new ones, add:
 
-    --replay-recovery-seeds benchmarks/execution_v02b/recovery_seed_manifest.json
+    --replay-recovery-seeds benchmarks/execution_v02c/recovery_seed_manifest.json
+
+Version 0.0.2a2 uses the v2 ledger/execution protocol and the eight-case v02c
+current-release validation run. The 80-case v02b scientific study is frozen at
+producer commit 8b42d812111d77d460209cc04a9c9f84aff3393d (tag v0.0.2a1).
+To regenerate that historical study with its recorded draws, use a separate
+checkout of that entire commit and its v02b manifest. Current v2 code refuses
+legacy v1 ledger reopening and legacy seed receipts; no automatic migration
+retrospectively certifies registration timing.
 
 After a completed run, check hashes, ledger states and full scalar outputs
 against the previously frozen bit-sliced census, without changing run files:
@@ -49,8 +57,9 @@ THE FOUR KILL BARRIERS
 4. after_commit: terminate after COMMIT returns. That resolved event must be
    retained and skipped on resume.
 
-The parent launches the real base interpreter, checks that its reported PID
-equals Popen.pid, waits for an explicit barrier-ready message, calls Popen.kill(),
+The parent launches the real base interpreter and verifies an early identity
+handshake before authorizing graph or database access. It checks that the
+barrier-reported PID equals Popen.pid, then calls Popen.kill(),
 waits for process exit, then reopens the database. It marks orphan running
 attempts as infrastructure_unknown only after confirming that worker exit.
 No missing verdict is silently assigned a verified failure. A new attempt can
@@ -132,19 +141,36 @@ under the fixed endpoint before commit_verdict is called.
 freeze_snapshot saves the current resolved event labels. register_recovery uses
 the original plan and frozen snapshot to verify the random selection. It locks
 one recovery plan for the entire campaign; re-registering the identical plan is
-idempotent, and changing the seed, size or snapshot is refused. Application-level
+idempotent, and changing the seed, size or snapshot is refused. First registration
+also requires the frozen labels still to be current inside the transaction;
+previously unobserved verdicts cannot be added before that registration.
+Application-level
 bindings and hashes are not authentication against someone editing the database
 directly, and cannot prove that an experimenter avoided prior outcome inspection.
 
 export_snapshot returns an envelope binding the plan, endpoint, execution engine
 and records by hash. analyze_snapshot(plan, envelope, expected_execution_binding)
-checks those bindings before invoking inference. analyze_recovery_snapshots also
-requires that the current envelope preserves every initial verdict. Use these
+checks those bindings before invoking inference. For recovery, obtain the
+expected local receipt with ledger.export_registration() and pass it as
+registration=receipt to analyze_recovery_snapshots. The method
+ledger.analyze_registered_recovery(initial, current=None) obtains that receipt
+and the registered plan directly. The transfer function rejects missing or
+different registration bindings and requires the current envelope to preserve
+every initial verdict. Receipt hashes are not signatures or proof of behavior
+outside the ledger. Use these
 paths for transferred ledger results. export_records and generic campaign
 analysis accepting bare event_id/outcome rows remain trusted-caller interfaces;
 bare IDs cannot prove which endpoint produced a result. Plan/binding properties
 return defensive copies, and mutation of the original caller dictionaries cannot
 rebind an open ledger. Direct SQL changes are outside the supported API.
+
+The v2 execution binding includes the semantic driver that decodes event IDs and
+adjudicates the binary verdict, as well as the netlist, scalar evaluator and
+mathematical oracle engine. Replay manifests bind the initial full envelope,
+parent plan, execution binding and resulting recovery-plan digest. Intentional
+seed reuse under changed code is distinct from exact bound replay and is refused
+by this replay interface. Parent and child optimization levels are recorded
+separately; a parent -O flag does not by itself optimize the child interpreter.
 
 DATABASE CHOICE AND LIMITS
 
